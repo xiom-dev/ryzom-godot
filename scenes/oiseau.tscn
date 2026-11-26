@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/oiseau.gd" id="1_oiseau"]
+[ext_resource type="PackedScene" path="res://modeles/dragon_glace.gltf" id="2_dragon"]
+
+[node name="Oiseau" type="Node3D"]
+script = ExtResource("1_oiseau")
+
+[node name="Assiette" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.45, 0)
+
+[node name="Dragon" parent="Assiette" instance=ExtResource("2_dragon")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.45, 0)

@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/silan_village.tscn" id="1_village"]
+[ext_resource type="Script" path="res://scripts/inspection_murs_silan.gd" id="2_murs"]
+
+[node name="InspectionMursSilan" instance=ExtResource("1_village")]
+script = ExtResource("2_murs")

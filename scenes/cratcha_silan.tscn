@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/plante_silan.gd" id="1"]
+[ext_resource type="PackedScene" path="res://modeles/silan/creatures/cratcha/cratcha.gltf" id="2"]
+
+[node name="Cratcha" type="CharacterBody3D"]
+script = ExtResource("1")
+nom_affiche = "Cratcha soumis"
+modele = ExtResource("2")
+rayon_collision = 0.9
+graine = 3102

@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "chcfa1.creature",
+  "sheet_id": 102441,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/capryni/capryni.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_capryni.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "tr_mo_capryni.shape",
+      "sha256": "fad886fafc44317f9e49a1d373064486bad0cfa34c54db91c7623007ebc4c726",
+      "octets": 144909
+    },
+    "tr_mo_capryni.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_Capryni.skel",
+      "sha256": "bf40de38390b177b7c08d73f18ae24b8b58496744d13ccc1ce22a9c057240ee6",
+      "octets": 6569
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_coureur_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Coureur_idle.anim",
+      "sha256": "7c55678bf473d0371c19ff2e96257f8f133d027e5bdbc0645da8b0054e7d8fbe",
+      "octets": 8607
+    },
+    "tr_mo_coureur_trot.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Coureur_trot.anim",
+      "sha256": "1b50fa894db7b01659c18275bf37f24223c387ffd10e36101fd7789d92aba963",
+      "octets": 11914
+    },
+    "tr_mo_coureur_gallop.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Coureur_gallop.anim",
+      "sha256": "1c5db3aa7e02edb625a7d9e42f9418189ae564cb414198e2c29f457447c0f488",
+      "octets": 7642
+    },
+    "ju_mo_capryni.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_capryni.dds",
+      "sha256": "80b60a8ff516d394a41d929c381c1e03374a94869144639235afa61495f1a167",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "capryni_heavy_slashing_piercing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "tr_mo_capryni.shape"
+    },
+    "legs": {
+      "id_item": "heavy_slashing_piercing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "heavy_slashing_piercing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "heavy_slashing_piercing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "heavy_slashing_piercing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "heavy_slashing_piercing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 0.800000011920929,
+  "jeu_animations": "capryni_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Coureur_idle.anim",
+      "duree": 3.0
+    },
+    "marche": {
+      "source": "TR_MO_Coureur_trot.anim",
+      "duree": 1.0
+    },
+    "course": {
+      "source": "TR_MO_Coureur_gallop.anim",
+      "duree": 0.5666666626930237
+    }
+  },
+  "os": 37,
+  "palette_maillage": 27,
+  "sommets": 786,
+  "triangles": 1248,
+  "materiaux": 1,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 786,
+    "erreur_max_metres": 3.1039591484347226e-07,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "capryni.gltf": {
+      "sha256": "eff304f58ae872051eda05907c3a383f52a034a381bc4f5594c460cc3aa48bf1",
+      "octets": 165933
+    },
+    "capryni.bin": {
+      "sha256": "97c04faa930ab5290c9c18e5a3c59ce5603e19caf9206c4e9c5fee69280b69a9",
+      "octets": 1684788
+    },
+    "ju_mo_capryni.png": {
+      "sha256": "26cb725e3451d904a816e5717721ed56dec1fb63fe9a751a061e32d6475f90e6",
+      "octets": 292130
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

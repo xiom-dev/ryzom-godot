@@ -1,0 +1,201 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="1_joueur"]
+[ext_resource type="Material" path="res://materiaux/sol.tres" id="2_sol"]
+[ext_resource type="Script" path="res://scripts/terrain.gd" id="3_terrain"]
+[ext_resource type="Script" path="res://scripts/eau.gd" id="4_eau"]
+[ext_resource type="Shader" path="res://shaders/eau.gdshader" id="5_eau"]
+[ext_resource type="Script" path="res://scripts/reperes.gd" id="6_reperes"]
+[ext_resource type="PackedScene" path="res://scenes/oiseau.tscn" id="7_oiseau"]
+[ext_resource type="Script" path="res://scripts/decors.gd" id="8_decors"]
+[ext_resource type="Script" path="res://scripts/village.gd" id="9_village"]
+[ext_resource type="Texture2D" path="res://textures/ciel/nuages.png" id="10_nuages"]
+[ext_resource type="Script" path="res://scripts/interface.gd" id="11_interface"]
+[ext_resource type="Shader" path="res://shaders/ciel.gdshader" id="12_ciel"]
+[ext_resource type="Script" path="res://scripts/ciel.gd" id="13_ciel"]
+[ext_resource type="Script" path="res://scripts/faune.gd" id="14_faune"]
+[ext_resource type="Script" path="res://scripts/flore.gd" id="15_flore"]
+[ext_resource type="Script" path="res://scripts/forage.gd" id="16_forage"]
+[ext_resource type="Script" path="res://scripts/saisons.gd" id="17_saisons"]
+[ext_resource type="Script" path="res://scripts/habitants.gd" id="18_habitants"]
+[ext_resource type="Script" path="res://scripts/sauvegarde.gd" id="19_sauvegarde"]
+[ext_resource type="Script" path="res://scripts/ambiance.gd" id="20_ambiance"]
+[ext_resource type="Script" path="res://scripts/graphismes.gd" id="21_graphismes"]
+[ext_resource type="Script" path="res://scripts/herbe.gd" id="22_herbe"]
+[ext_resource type="PackedScene" path="res://scenes/ile_depart.tscn" id="23_ile_depart"]
+
+[sub_resource type="ShaderMaterial" id="mat_ciel"]
+shader = ExtResource("12_ciel")
+shader_parameter/nuages = ExtResource("10_nuages")
+
+[sub_resource type="Sky" id="ciel"]
+sky_material = SubResource("mat_ciel")
+process_mode = 2
+
+[sub_resource type="Environment" id="ambiance"]
+background_mode = 2
+sky = SubResource("ciel")
+ambient_light_source = 3
+tonemap_mode = 3
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 1.5
+ssao_intensity = 1.5
+glow_enabled = true
+glow_intensity = 0.4
+fog_enabled = true
+fog_light_color = Color(0.72, 0.8, 0.88, 1)
+fog_density = 0.0015
+fog_aerial_perspective = 0.5
+fog_sky_affect = 0.0
+adjustment_enabled = true
+adjustment_saturation = 1.1
+
+[sub_resource type="FastNoiseLite" id="bruit_rides"]
+frequency = 0.02
+
+[sub_resource type="NoiseTexture2D" id="rides_eau"]
+width = 512
+height = 512
+seamless = true
+as_normal_map = true
+bump_strength = 6.0
+noise = SubResource("bruit_rides")
+
+[sub_resource type="ShaderMaterial" id="mat_eau"]
+shader = ExtResource("5_eau")
+shader_parameter/rides = SubResource("rides_eau")
+
+[sub_resource type="PlaneMesh" id="maillage_eau"]
+material = SubResource("mat_eau")
+size = Vector2(1600, 1600)
+subdivide_width = 400
+subdivide_depth = 400
+
+[sub_resource type="BoxShape3D" id="forme_eau"]
+size = Vector3(3000, 40, 3000)
+
+[node name="Monde" type="Node3D"]
+
+[node name="Ambiance" type="WorldEnvironment" parent="."]
+environment = SubResource("ambiance")
+
+[node name="Soleil" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.307934, 0.394117, 0, 0.788011, 0.615661, -0.5, -0.533354, 0.682631, 0, 10, 0)
+light_color = Color(1, 0.96, 0.9, 1)
+light_energy = 1.2
+light_angular_distance = 0.5
+shadow_enabled = true
+shadow_blur = 1.5
+directional_shadow_max_distance = 200.0
+
+[node name="Terrain" type="StaticBody3D" parent="."]
+script = ExtResource("3_terrain")
+materiau = ExtResource("2_sol")
+
+[node name="Eau" type="Area3D" parent="." node_paths=PackedStringArray("ambiance")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+collision_layer = 2
+script = ExtResource("4_eau")
+ambiance = NodePath("../Ambiance")
+
+[node name="Volume" type="CollisionShape3D" parent="Eau"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20, 0)
+shape = SubResource("forme_eau")
+
+[node name="Surface" type="MeshInstance3D" parent="Eau"]
+cast_shadow = 0
+gi_mode = 0
+mesh = SubResource("maillage_eau")
+
+[node name="Decors" type="Node3D" parent="." node_paths=PackedStringArray("terrain")]
+script = ExtResource("8_decors")
+terrain = NodePath("../Terrain")
+
+[node name="Village" type="Node3D" parent="." node_paths=PackedStringArray("terrain")]
+script = ExtResource("9_village")
+terrain = NodePath("../Terrain")
+
+[node name="Reperes" type="Node3D" parent="."]
+script = ExtResource("6_reperes")
+
+[node name="Flore" type="Node3D" parent="." node_paths=PackedStringArray("terrain")]
+script = ExtResource("15_flore")
+terrain = NodePath("../Terrain")
+
+[node name="Herbe" type="MultiMeshInstance3D" parent="." node_paths=PackedStringArray("terrain", "joueur", "oiseau", "village", "saisons")]
+script = ExtResource("22_herbe")
+terrain = NodePath("../Terrain")
+joueur = NodePath("../Joueur")
+oiseau = NodePath("../Oiseau")
+village = NodePath("../Village")
+saisons = NodePath("../Saisons")
+
+[node name="Forage" type="Node3D" parent="." node_paths=PackedStringArray("terrain", "saisons")]
+script = ExtResource("16_forage")
+terrain = NodePath("../Terrain")
+saisons = NodePath("../Saisons")
+
+[node name="Oiseau" parent="." instance=ExtResource("7_oiseau")]
+
+[node name="Joueur" parent="." node_paths=PackedStringArray("oiseau") instance=ExtResource("1_joueur")]
+oiseau = NodePath("../Oiseau")
+
+[node name="Faune" type="Node3D" parent="." node_paths=PackedStringArray("terrain", "joueur", "saisons")]
+script = ExtResource("14_faune")
+terrain = NodePath("../Terrain")
+joueur = NodePath("../Joueur")
+saisons = NodePath("../Saisons")
+
+[node name="Ciel" type="Node" parent="." node_paths=PackedStringArray("soleil", "ambiance", "eau")]
+script = ExtResource("13_ciel")
+soleil = NodePath("../Soleil")
+ambiance = NodePath("../Ambiance")
+eau = NodePath("../Eau")
+
+[node name="Saisons" type="Node" parent="." node_paths=PackedStringArray("ciel", "joueur", "flore")]
+script = ExtResource("17_saisons")
+ciel = NodePath("../Ciel")
+joueur = NodePath("../Joueur")
+flore = NodePath("../Flore")
+
+[node name="Habitants" type="Node3D" parent="." node_paths=PackedStringArray("village", "joueur")]
+script = ExtResource("18_habitants")
+village = NodePath("../Village")
+joueur = NodePath("../Joueur")
+
+[node name="Interface" type="CanvasLayer" parent="." node_paths=PackedStringArray("joueur", "terrain", "ciel", "saisons", "habitants")]
+script = ExtResource("11_interface")
+joueur = NodePath("../Joueur")
+terrain = NodePath("../Terrain")
+ciel = NodePath("../Ciel")
+saisons = NodePath("../Saisons")
+habitants = NodePath("../Habitants")
+
+[node name="Graphismes" type="Node" parent="." node_paths=PackedStringArray("joueur", "environnement", "soleil", "ciel", "saisons", "decors", "flore", "herbe")]
+script = ExtResource("21_graphismes")
+joueur = NodePath("../Joueur")
+environnement = NodePath("../Ambiance")
+soleil = NodePath("../Soleil")
+ciel = NodePath("../Ciel")
+saisons = NodePath("../Saisons")
+decors = NodePath("../Decors")
+flore = NodePath("../Flore")
+herbe = NodePath("../Herbe")
+
+[node name="Sons" type="Node" parent="." node_paths=PackedStringArray("joueur", "terrain", "ciel", "saisons", "eau")]
+script = ExtResource("20_ambiance")
+joueur = NodePath("../Joueur")
+terrain = NodePath("../Terrain")
+ciel = NodePath("../Ciel")
+saisons = NodePath("../Saisons")
+eau = NodePath("../Eau")
+
+[node name="Sauvegarde" type="Node" parent="." node_paths=PackedStringArray("joueur", "habitants", "ciel", "saisons")]
+script = ExtResource("19_sauvegarde")
+joueur = NodePath("../Joueur")
+habitants = NodePath("../Habitants")
+ciel = NodePath("../Ciel")
+saisons = NodePath("../Saisons")
+
+[node name="IleDepart" parent="." instance=ExtResource("23_ile_depart")]

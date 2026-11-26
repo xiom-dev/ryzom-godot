@@ -1,0 +1,26 @@
+# Cache de Godot : il se refait tout seul a l'ouverture du projet.
+.godot/
+
+# Essais et captures (essai.sh) : tout ce qui commence par _ a la racine.
+/_*
+
+# Python
+__pycache__/
+
+# Paquets construits (exports Linux / Windows)
+/export/
+
+# Dragon noir de 3DHaupt : licence CC BY-NC (pas d'usage commercial),
+# incompatible avec la CC BY-SA de la demo. Reste sur le disque, hors depot.
+/blender/dragon_source/
+/modeles/dragon.glb
+/modeles/dragon.glb.import
+/materiaux/dragon.tres
+/textures/dragon/
+
+# Clone du depot public ryzomcore (leveldesign), pour les recherches : hors depot.
+/collaboration/ryzomcore_leveldesign/
+
+# Donnees locales, jamais publiees
+/scenes/ile_depart/newbieland/
+/outils/exclusions_privees.json

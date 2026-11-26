@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/yubo_silan.gd" id="1"]
+[ext_resource type="PackedScene" path="res://modeles/silan/creatures/ocyx/ocyx.gltf" id="2"]
+
+[node name="Ocyx" type="CharacterBody3D"]
+script = ExtResource("1")
+nom_affiche = "Jeune Ocyx"
+modele = ExtResource("2")
+deplacements = "res://donnees/silan/deplacements_ocyx.json"
+utiliser_complements_yubo = false
+rayon_collision = 0.6
+graine = 3001
+rayon_promenade = 3.0

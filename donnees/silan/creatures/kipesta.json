@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "ckjfx4.creature",
+  "sheet_id": 8975657,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/kipesta/kipesta.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_kitikil.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "tr_mo_kitikil.shape",
+      "sha256": "03a96152693c17004ab74e9607a008274b4a2097a9144a2807a81bd556616670",
+      "octets": 167526
+    },
+    "tr_mo_kitikil.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "tr_mo_Kitikil.skel",
+      "sha256": "0366ee51d35f938639a26226d18992305febecf5ff5d4df55d4ec0c424c5ba50",
+      "octets": 7350
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_kitin_volant_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_volant_idle.anim",
+      "sha256": "1b847c0a6d76bf359be6cbf7ac019304f3521447828c616e378d04709eb82114",
+      "octets": 22332
+    },
+    "tr_mo_kitin_volant_vol.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_volant_vol.anim",
+      "sha256": "a3238ccf643b2673510ccae3070a56f9ce0c41b520764351f86d05a60534d933",
+      "octets": 16147
+    },
+    "tr_mo_kitin_volant_vol_rapide.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_volant_vol_rapide.anim",
+      "sha256": "1eba252499a1b6c5e1fe557566c4994cba62fa420e21d397861a0ec69bfe92b7",
+      "octets": 16927
+    },
+    "fy_mo_kitikil.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fy_mo_kitikil.dds",
+      "sha256": "d5133d603751c9ea12c20b790ca7f34bc37a409ee2a7c6aefbfc558ffa1a9b32",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "kitikil_medium_slashing_piercing_chest.item",
+      "texture": 1,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "tr_mo_kitikil.shape"
+    },
+    "legs": {
+      "id_item": "medium_slashing_piercing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "medium_slashing_piercing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "medium_slashing_piercing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "medium_slashing_piercing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "medium_slashing_piercing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 1.2999999523162842,
+  "jeu_animations": "kitikil_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Kitin_volant_idle.anim",
+      "duree": 3.0333333015441895
+    },
+    "marche": {
+      "source": "TR_MO_Kitin_volant_vol.anim",
+      "duree": 1.9666666984558105
+    },
+    "course": {
+      "source": "TR_MO_Kitin_volant_vol_rapide.anim",
+      "duree": 1.9666666984558105
+    }
+  },
+  "os": 42,
+  "palette_maillage": 24,
+  "sommets": 962,
+  "triangles": 1426,
+  "materiaux": 1,
+  "texture_variante": 1,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 480 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 962,
+    "erreur_max_metres": 8.134783283917973e-07,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "kipesta.gltf": {
+      "sha256": "870265c47b6fda8eef13a3df55ed8cea4894b656dc6ccd4b1d3b8537e4d2a0c6",
+      "octets": 188436
+    },
+    "kipesta.bin": {
+      "sha256": "a552f3c3f1882b4a7b95e0b3f040c06490f7408d3acd39a03a12fa81390286bb",
+      "octets": 5701464
+    },
+    "fy_mo_kitikil.png": {
+      "sha256": "4c1888e586ba0b3c8dd49911eb32e06306d2533bfbf0a2c66bdd24790f14a097",
+      "octets": 338784
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

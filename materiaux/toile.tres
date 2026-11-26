@@ -1,0 +1,20 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://textures/toile/rough_linen_gris_1k.jpg" id="1_couleur"]
+[ext_resource type="Texture2D" path="res://textures/toile/rough_linen_nor_gl_1k.jpg" id="2_relief"]
+[ext_resource type="Texture2D" path="res://textures/toile/rough_linen_arm_1k.jpg" id="3_arm"]
+
+[resource]
+resource_name = "toile"
+albedo_color = Color(1, 0.97, 0.9, 1)
+albedo_texture = ExtResource("1_couleur")
+orm_texture = ExtResource("3_arm")
+normal_enabled = true
+normal_texture = ExtResource("2_relief")
+ao_enabled = true
+ao_light_affect = 0.3
+uv1_scale = Vector3(1.0, 1.0, 1.0)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 2.0
+texture_filter = 5
+vertex_color_use_as_albedo = true

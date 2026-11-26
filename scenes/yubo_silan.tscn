@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/yubo_silan.gd" id="1"]
+
+[node name="Yubo" type="CharacterBody3D"]
+script = ExtResource("1")

@@ -1,0 +1,1004 @@
+{
+  "version": 1,
+  "fiche": "company_of_the_drill_loge_master_z_h_b1.creature",
+  "scene": "res://modeles/silan/personnages/gabarit_zorai/gabarit_zorai.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "zo_hom_skel.skel": {
+      "archive": "characters_skeletons.bnp",
+      "entree": "ZO_HOM_skel.skel",
+      "sha256": "74b15f7ced681eb61294c3c1a541d9f04c2ec626d1bf5088d0f787da4cc79b03",
+      "octets": 14871
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "fy_hom_idle.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "FY_HOM_idle.anim",
+      "sha256": "87cc471bf520c3e4a749b990fc5158cd7b550f9e34882b0fecfe2d71898d8591",
+      "octets": 12128
+    },
+    "fy_hom_marche.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_marche.anim",
+      "sha256": "eead393729cc371678c2f0a01b4d67034f37a88856ebe810562915575cf7a045",
+      "octets": 16617
+    },
+    "fy_hom_course.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_course.anim",
+      "sha256": "0fddeddd1cd183afd0d6a6d0fc9582f157f3ed6480ba6c0c2e14b6e6736c349f",
+      "octets": 11880
+    },
+    "fy_hom_strafe_gauche.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_strafe_gauche.anim",
+      "sha256": "670179e879550e7579a7179612a155894adc233cba61e7a86c43ca3f4f154209",
+      "octets": 11989
+    },
+    "fy_hom_strafe_droite.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_strafe_droite.anim",
+      "sha256": "e015f47626ec216a214f17a7880491e71cde1adc84c1076fe1fbe5696aa411cd",
+      "octets": 11998
+    },
+    "fy_hom_marche_arriere.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "FY_HOM_marche_arriere.anim",
+      "sha256": "17c5d41ae02f2e7fea89d83d981abf96b8f8a218bf6e4102460f6c7436b9fcd1",
+      "octets": 14004
+    },
+    "fy_hom_swim_idle.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_swim_idle.anim",
+      "sha256": "f6fde2b8bdcef8ed220243fb2d5047509c54390e3adae602eeffc00ea1ca69a0",
+      "octets": 23715
+    },
+    "fy_hom_swim_front.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_swim_front.anim",
+      "sha256": "7e4650b7d99b2ad32aff7eef462819780b78c5e092d01799dae28c14dc61aeed",
+      "octets": 21128
+    },
+    "fy_hom_swim_front_speed.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_swim_front_speed.anim",
+      "sha256": "576fc67e00023d3d255a00e9847fac6fec5ee55a0789cbf3e8fac41490c3b762",
+      "octets": 14463
+    },
+    "fy_hom_swim_back.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_swim_back.anim",
+      "sha256": "94d00f8343a9b61b5a1c66edda9d2bfd57278fbe2115447372752c738d3a3430",
+      "octets": 26621
+    },
+    "fy_hom_jumpinwater.anim": {
+      "archive": "characters_animations.bnp",
+      "entree": "fy_hom_jumpinwater.anim",
+      "sha256": "b274f0deb89117ec7bde815fa5717dc7c7c6c8a4f377eb217c54a9b5705579fd",
+      "octets": 15112
+    },
+    "tr_hom_civil01_gilet.shape": {
+      "archive": "characters_shapes.bnp",
+      "entree": "TR_HOM_civil01_gilet.shape",
+      "sha256": "1e5b282280356ed63f9987a4afa2fab4c9efd6493f0d12a0d122be688aa1198c",
+      "octets": 98442
+    },
+    "tr_hom_civil01_torso_c3_zo_u5.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_torso_c3_zo_u5.dds",
+      "sha256": "e570a1e3af7100bc90d735b1cea35b71308b82f89a487621bd03bae30dfbe102",
+      "octets": 174928
+    },
+    "tr_hom_civil01_dos_c3_zo_u5.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_dos_c3_zo_u5.dds",
+      "sha256": "8f5456b082d43ffd5504d9a0d00186d7d2334eecdbb3aa97c6a9cc6a580be2ba",
+      "octets": 174928
+    },
+    "tr_hom_civil01_pantabottes.shape": {
+      "archive": "characters_shapes.bnp",
+      "entree": "TR_HOM_civil01_pantabottes.shape",
+      "sha256": "c4605087b15a0cba40d165b7653fe02c9e056ca4a5fb29d6c589abd3c57732fe",
+      "octets": 115316
+    },
+    "tr_hom_civil01_cuisse_avt_c3_zo_u5.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_cuisse_avt_c3_zo_u5.dds",
+      "sha256": "d8cfc6658fcb2de5d6c8e78aefd33c06f5aacb4913608234bb60047c061f44a9",
+      "octets": 174928
+    },
+    "tr_hom_civil01_cuisse_arr_c3_zo_u5.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_cuisse_arr_c3_zo_u5.dds",
+      "sha256": "b6ed8467560c6e7e0c40a2874b5291d2ee47d3be4054843d51ba828b4ff01fa7",
+      "octets": 174928
+    },
+    "tr_hom_civil01_armpad.shape": {
+      "archive": "characters_shapes.bnp",
+      "entree": "TR_HOM_civil01_armpad.shape",
+      "sha256": "0471c0430f28e48a21934f4c71625af5bfb181e3ddcc1c9552a4e137405b4b47",
+      "octets": 89929
+    },
+    "tr_hom_underwear_epaule_zo.dds": {
+      "archive": "characters_maps_tr_hom_underwear_hr.bnp",
+      "entree": "tr_hom_underwear_epaule_zo.dds",
+      "sha256": "073b5d789bb91bdab8981f0ba18dbcada4e00108605db4c75c3b5ff623c7d700",
+      "octets": 87528
+    },
+    "tr_hom_civil01_avtbras_c3_u2.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_avtbras_c3_u2.dds",
+      "sha256": "88fb96fad2509669d310db314c5ed70601f1b9fb435a6a12362530fed4e964ec",
+      "octets": 174928
+    },
+    "tr_hom_civil01_hand.shape": {
+      "archive": "characters_shapes.bnp",
+      "entree": "TR_HOM_civil01_hand.shape",
+      "sha256": "d5d291619bda03a3ecc91a78cd29c48c162cf2ca90e69770ab3277a02fe80568",
+      "octets": 58850
+    },
+    "tr_hom_civil01_hand_c3_zo_u2.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_hand_c3_zo_u2.dds",
+      "sha256": "86368a46aecee14b24643780705148243ac16489501ca607438a655a8e80d4bf",
+      "octets": 22000
+    },
+    "tr_hom_civil01_palm_c3_zo_u2.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_palm_c3_zo_u2.dds",
+      "sha256": "1626de37d3e992c12ebf1e9d98798d56a8af2c0de900946a86e54c8f894743cf",
+      "octets": 22000
+    },
+    "tr_hom_civil01_bottes.shape": {
+      "archive": "characters_shapes.bnp",
+      "entree": "TR_HOM_civil01_bottes.shape",
+      "sha256": "dec1e0227d0dd087ae34bf09922bf784ea072a1b371e8808b47fad0a4e9f15cd",
+      "octets": 89944
+    },
+    "tr_hom_civil01_molet_c3_u5.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_molet_c3_u5.dds",
+      "sha256": "106630c89d35f87f0846fe8817d043264757b7060e8c42f6da45c18ad2ce3d3a",
+      "octets": 174928
+    },
+    "tr_hom_civil01_pied_c3_u5.dds": {
+      "archive": "characters_maps_tr_hom_civil01_hr.bnp",
+      "entree": "tr_hom_civil01_pied_c3_u5.dds",
+      "sha256": "cb93fb4d894aa4abae668eee2056b10426c17d8223d17371b935ed86604c294a",
+      "octets": 21992
+    },
+    "zo_hom_cheveux_shave01.shape": {
+      "archive": "characters_shapes.bnp",
+      "entree": "ZO_HOM_cheveux_shave01.shape",
+      "sha256": "2226e7e2d6de8691bcc4388fafdd410c7762c4ea1b50428a0652c8c4a8a4173d",
+      "octets": 18873
+    },
+    "zo_hom_cheveux_shave01_zo.dds": {
+      "archive": "characters_maps_zo_hom_cheveux_hr.bnp",
+      "entree": "zo_hom_cheveux_shave01_zo.dds",
+      "sha256": "e7bcbc15ad99e6bdcecd68d538946292ce0a1329dbb8351a51dd0cdaf6df68df",
+      "octets": 87536
+    },
+    "zo_hom_visage.shape": {
+      "archive": "characters_shapes.bnp",
+      "entree": "ZO_HOM_VISAGE.shape",
+      "sha256": "bb90641c151281a00a1e8e3b4158c2c6b1a0bc57bbe774bc95741a879c8ee807",
+      "octets": 333058
+    },
+    "zo_hom_visage_c1_zo.dds": {
+      "archive": "characters_maps_zo_hom_visage_hr.bnp",
+      "entree": "zo_hom_visage_c1_zo.dds",
+      "sha256": "9761951d5460ea28fa3120640821c7e94f60d188341c7e5d8b8c408ccdba6113",
+      "octets": 349680
+    },
+    "spec_luxe.dds": {
+      "archive": "characters_maps_hr.bnp",
+      "entree": "spec_luxe.dds",
+      "sha256": "267f5c7be2aee4a9c6aa8e2ce539d4692f9e857357381bbf8e0faea91d39be58",
+      "octets": 5616
+    },
+    "spec_base.dds": {
+      "archive": "characters_maps_hr.bnp",
+      "entree": "spec_base.dds",
+      "sha256": "59c23a67812f1ebf8b14e1e43baa9b1da5a10ca0f912a3d878aa679809ba4a5f",
+      "octets": 2872
+    },
+    "spec_eye_tryker.dds": {
+      "archive": "characters_maps_hr.bnp",
+      "entree": "spec_eye_tryker.dds",
+      "sha256": "a9e7302c6cf615bead93a66e08df8e7b22e378675ca995cfea878bc6b64a8f85",
+      "octets": 2872
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "tr_civil01_gilet.item",
+      "texture": 2,
+      "color": 4,
+      "id_bind_point": "",
+      "shape": "TR_HOM_civil01_gilet.shape"
+    },
+    "legs": {
+      "id_item": "tr_civil01_pantabotte.item",
+      "texture": 2,
+      "color": 4,
+      "id_bind_point": "",
+      "shape": "TR_HOM_civil01_pantabottes.shape"
+    },
+    "arms": {
+      "id_item": "tr_civil01_armpad.item",
+      "texture": 2,
+      "color": 1,
+      "id_bind_point": "",
+      "shape": "TR_HOM_civil01_armpad.shape"
+    },
+    "hands": {
+      "id_item": "tr_civil01_hand.item",
+      "texture": 2,
+      "color": 1,
+      "id_bind_point": "",
+      "shape": "TR_HOM_civil01_hand.shape"
+    },
+    "feet": {
+      "id_item": "tr_civil01_bottes.item",
+      "texture": 2,
+      "color": 4,
+      "id_bind_point": "",
+      "shape": "TR_HOM_civil01_bottes.shape"
+    },
+    "head": {
+      "id_item": "zo_cheveux_shave01.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "slot_fiche": {
+        "id_item": "",
+        "texture": 2,
+        "color": 4,
+        "id_bind_point": ""
+      },
+      "origine": "HairItemList : variante rasee choisie pour inspection",
+      "shape": "ZO_HOM_cheveux_shave01.shape"
+    },
+    "face": {
+      "id_item": "zo_visage.item",
+      "texture": 0,
+      "color": 1,
+      "id_bind_point": "",
+      "shape": "ZO_HOM_VISAGE.shape"
+    }
+  },
+  "textures": [
+    {
+      "slot": "body",
+      "base": "tr_hom_civil01_torso_c3.tga",
+      "dds": "tr_hom_civil01_torso_c3_zo_u5.dds",
+      "variante": 2,
+      "couleur_fiche": 4,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "body",
+      "base": "tr_hom_civil01_dos_c3.tga",
+      "dds": "tr_hom_civil01_dos_c3_zo_u5.dds",
+      "variante": 2,
+      "couleur_fiche": 4,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "legs",
+      "base": "tr_hom_civil01_cuisse_avt_c3.tga",
+      "dds": "tr_hom_civil01_cuisse_avt_c3_zo_u5.dds",
+      "variante": 2,
+      "couleur_fiche": 4,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "legs",
+      "base": "tr_hom_civil01_cuisse_arr_c3.tga",
+      "dds": "tr_hom_civil01_cuisse_arr_c3_zo_u5.dds",
+      "variante": 2,
+      "couleur_fiche": 4,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "arms",
+      "base": "tr_hom_underwear_epaule.tga",
+      "dds": "tr_hom_underwear_epaule_zo.dds",
+      "variante": 2,
+      "couleur_fiche": 1,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "arms",
+      "base": "tr_hom_civil01_avtbras_c3.tga",
+      "dds": "tr_hom_civil01_avtbras_c3_u2.dds",
+      "variante": 2,
+      "couleur_fiche": 1,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "hands",
+      "base": "tr_hom_civil01_hand_c3.tga",
+      "dds": "tr_hom_civil01_hand_c3_zo_u2.dds",
+      "variante": 2,
+      "couleur_fiche": 1,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "hands",
+      "base": "tr_hom_civil01_palm_c3.tga",
+      "dds": "tr_hom_civil01_palm_c3_zo_u2.dds",
+      "variante": 2,
+      "couleur_fiche": 1,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "feet",
+      "base": "tr_hom_civil01_molet_c3.tga",
+      "dds": "tr_hom_civil01_molet_c3_u5.dds",
+      "variante": 2,
+      "couleur_fiche": 4,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "feet",
+      "base": "tr_hom_civil01_pied_c3.tga",
+      "dds": "tr_hom_civil01_pied_c3_u5.dds",
+      "variante": 2,
+      "couleur_fiche": 4,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "head",
+      "base": "zo_hom_cheveux_shave01.tga",
+      "dds": "zo_hom_cheveux_shave01_zo.dds",
+      "variante": 0,
+      "couleur_fiche": -1,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "face",
+      "base": "zo_hom_visage_c1.tga",
+      "dds": "zo_hom_visage_c1_zo.dds",
+      "variante": 0,
+      "couleur_fiche": 1,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    },
+    {
+      "slot": "face",
+      "base": "zo_hom_visage_c1.tga",
+      "dds": "zo_hom_visage_c1_zo.dds",
+      "variante": 0,
+      "couleur_fiche": 1,
+      "convention": "suffixes panoply, indices couleur +1 ; a confirmer en client"
+    }
+  ],
+  "reflets": {
+    "version": 1,
+    "description": "Reflets natifs du gabarit zorai ; alpha diffus = poids du reflet",
+    "modeles": {
+      "res://modeles/silan/personnages/gabarit_zorai/gabarit_zorai.gltf": {
+        "sha256_gltf": "f4463e8e9ab2fb2ba4a87d4d7e67ce8907c212f9d84ff7d15f3faa94b78b0d15",
+        "materiaux": {
+          "body_0": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_torso_c3_zo_u5.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "body_1": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_dos_c3_zo_u5.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "legs_0": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_base.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_base.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_base.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_base.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_base.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_base.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_cuisse_avt_c3_zo_u5.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "legs_1": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_cuisse_arr_c3_zo_u5.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "arms_1": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_avtbras_c3_u2.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "hands_0": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_hand_c3_zo_u2.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "hands_1": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_palm_c3_zo_u2.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "feet_0": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/tr_hom_civil01_molet_c3_u5.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 2
+          },
+          "face_0": {
+            "faces": [
+              "res://modeles/silan/personnages/gabarit_zorai/spec_eye_tryker.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_eye_tryker.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_eye_tryker.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_eye_tryker.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_eye_tryker.png",
+              "res://modeles/silan/personnages/gabarit_zorai/spec_eye_tryker.png"
+            ],
+            "diffuse": "res://modeles/silan/personnages/gabarit_zorai/zo_hom_visage_c1_zo.png",
+            "double_face": false,
+            "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+            "coordonnees": "vecteur de reflexion en espace vue",
+            "variante_fiche": 0
+          }
+        }
+      }
+    },
+    "textures": {
+      "res://modeles/silan/personnages/gabarit_zorai/spec_luxe.png": {
+        "archive": "characters_maps_hr.bnp",
+        "entree": "spec_luxe.dds",
+        "sha256_source": "267f5c7be2aee4a9c6aa8e2ce539d4692f9e857357381bbf8e0faea91d39be58",
+        "taille": [
+          64,
+          64
+        ]
+      },
+      "res://modeles/silan/personnages/gabarit_zorai/spec_base.png": {
+        "archive": "characters_maps_hr.bnp",
+        "entree": "spec_base.dds",
+        "sha256_source": "59c23a67812f1ebf8b14e1e43baa9b1da5a10ca0f912a3d878aa679809ba4a5f",
+        "taille": [
+          64,
+          64
+        ]
+      },
+      "res://modeles/silan/personnages/gabarit_zorai/spec_eye_tryker.png": {
+        "archive": "characters_maps_hr.bnp",
+        "entree": "spec_eye_tryker.dds",
+        "sha256_source": "a9e7302c6cf615bead93a66e08df8e7b22e378675ca995cfea878bc6b64a8f85",
+        "taille": [
+          64,
+          64
+        ]
+      }
+    }
+  },
+  "animations": {
+    "repos": {
+      "source": "FY_HOM_idle.anim",
+      "duree": 2.6666667461395264,
+      "boucle": true,
+      "etat_nel": 0,
+      "etat_nom": "idle",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        2.0231867208311567e-10,
+        -3.826884963434307e-10
+      ],
+      "vitesse_m_s": 1.6232923105159785e-10,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "delta depuis t=0 ; axe NeL Z -> Godot Y",
+        "min_metres": 0.0,
+        "max_metres": 0.0,
+        "amplitude_metres": 0.0
+      }
+    },
+    "marche": {
+      "source": "fy_hom_marche.anim",
+      "duree": 1.0,
+      "boucle": true,
+      "etat_nel": 2,
+      "etat_nom": "walk",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        0.001920436043292284,
+        -1.6673574447631836
+      ],
+      "vitesse_m_s": 1.6673585507268103,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "delta depuis t=0 ; axe NeL Z -> Godot Y",
+        "min_metres": -0.024221680558782044,
+        "max_metres": 0.018624918146061042,
+        "amplitude_metres": 0.042846598704843086
+      }
+    },
+    "course": {
+      "source": "fy_hom_course.anim",
+      "duree": 0.8666666746139526,
+      "boucle": true,
+      "etat_nel": 1,
+      "etat_nom": "run",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        -1.3991044570723504e-09,
+        -5.199999567958441
+      ],
+      "vitesse_m_s": 5.999999446470842,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "delta depuis t=0 ; axe NeL Z -> Godot Y",
+        "min_metres": -0.06460553216049536,
+        "max_metres": 0.19335435428268788,
+        "amplitude_metres": 0.25795988644318324
+      }
+    },
+    "pas_gauche": {
+      "source": "fy_hom_strafe_gauche.anim",
+      "duree": 0.5,
+      "boucle": true,
+      "etat_nel": 129,
+      "etat_nom": "strafe_left",
+      "fps": 960,
+      "deplacement_horizontal_nel": [
+        1.2099999906614927,
+        -3.3574788407618027e-06
+      ],
+      "vitesse_m_s": 2.4199999813323014,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "delta depuis t=0 ; axe NeL Z -> Godot Y",
+        "min_metres": 0.0,
+        "max_metres": 0.0884243540846561,
+        "amplitude_metres": 0.0884243540846561
+      }
+    },
+    "pas_droite": {
+      "source": "fy_hom_strafe_droite.anim",
+      "duree": 0.5,
+      "boucle": true,
+      "etat_nel": 130,
+      "etat_nom": "strafe_right",
+      "fps": 960,
+      "deplacement_horizontal_nel": [
+        -1.209999983210912,
+        -9.924140855887414e-10
+      ],
+      "vitesse_m_s": 2.419999966421824,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "delta depuis t=0 ; axe NeL Z -> Godot Y",
+        "min_metres": 0.0,
+        "max_metres": 0.08842429696357001,
+        "amplitude_metres": 0.08842429696357001
+      }
+    },
+    "marche_arriere": {
+      "source": "FY_HOM_marche_arriere.anim",
+      "duree": 0.8333333134651184,
+      "boucle": true,
+      "etat_nel": 146,
+      "etat_nom": "backward",
+      "fps": 960,
+      "deplacement_horizontal_nel": [
+        0.0,
+        1.350000023841858
+      ],
+      "vitesse_m_s": 1.6200000672340409,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "delta depuis t=0 ; axe NeL Z -> Godot Y",
+        "min_metres": 0.0,
+        "max_metres": 0.04014092611416087,
+        "amplitude_metres": 0.04014092611416087
+      }
+    },
+    "nage_repos": {
+      "source": "fy_hom_swim_idle.anim",
+      "duree": 2.0,
+      "boucle": true,
+      "etat_nel": 0,
+      "etat_nom": "idle",
+      "jeu_nel": "fy_hom_swim__.animation_set",
+      "instance": "pos.Z et rotquat natifs inclus dans les poses ; racines natives explicites ; trajet horizontal fourni par la capsule",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        0.0,
+        0.0
+      ],
+      "vitesse_m_s": 0.0,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "incluse dans les poses avec rotquat",
+        "min_metres": 0.0,
+        "max_metres": 0.0,
+        "amplitude_metres": 0.0
+      }
+    },
+    "nage_avant": {
+      "source": "fy_hom_swim_front.anim",
+      "duree": 2.0,
+      "boucle": true,
+      "etat_nel": 2,
+      "etat_nom": "walk",
+      "jeu_nel": "fy_hom_swim__.animation_set",
+      "instance": "pos.Z et rotquat natifs inclus dans les poses ; racines natives explicites ; trajet horizontal fourni par la capsule",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        0.0,
+        -2.200000044630447
+      ],
+      "vitesse_m_s": 1.1000000223152235,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "incluse dans les poses avec rotquat",
+        "min_metres": 0.0,
+        "max_metres": 0.0,
+        "amplitude_metres": 0.0
+      }
+    },
+    "nage_rapide": {
+      "source": "fy_hom_swim_front_speed.anim",
+      "duree": 1.0,
+      "boucle": true,
+      "etat_nel": 1,
+      "etat_nom": "run",
+      "jeu_nel": "fy_hom_swim__.animation_set",
+      "instance": "pos.Z et rotquat natifs inclus dans les poses ; racines natives explicites ; trajet horizontal fourni par la capsule",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        0.0,
+        -2.200000047683716
+      ],
+      "vitesse_m_s": 2.200000047683716,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "incluse dans les poses avec rotquat",
+        "min_metres": 0.0,
+        "max_metres": 0.0,
+        "amplitude_metres": 0.0
+      }
+    },
+    "nage_arriere": {
+      "source": "fy_hom_swim_back.anim",
+      "duree": 2.0,
+      "boucle": true,
+      "etat_nel": 146,
+      "etat_nom": "backward",
+      "jeu_nel": "fy_hom_swim__.animation_set",
+      "instance": "pos.Z et rotquat natifs inclus dans les poses ; racines natives explicites ; trajet horizontal fourni par la capsule",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        0.0,
+        1.3229999522742457
+      ],
+      "vitesse_m_s": 0.6614999761371229,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "incluse dans les poses avec rotquat",
+        "min_metres": 0.0,
+        "max_metres": 0.0,
+        "amplitude_metres": 0.0
+      }
+    },
+    "saut": {
+      "source": "fy_hom_jumpinwater.anim",
+      "duree": 0.8999999761581421,
+      "boucle": false,
+      "origine": "Poses natives entree dans l eau ; adaptation de demonstration au saut terrestre",
+      "lecture": "Aller-retour sinusoidal selon la vitesse verticale normalisee ; tangente nulle au sommet",
+      "trajectoire": "Capsule du joueur ; translation native pos supprimee sur les trois axes",
+      "fps": 480,
+      "deplacement_horizontal_nel": [
+        0.036420054733753204,
+        -0.7206196784973145
+      ],
+      "vitesse_m_s": 0.801710493148504,
+      "verticale_instance": {
+        "piste": "pos",
+        "reference": "supprimee : saut deplace par la physique",
+        "min_metres": 0.0,
+        "max_metres": 0.0,
+        "amplitude_metres": 0.0
+      }
+    }
+  },
+  "os_natifs": 79,
+  "os_exportes": 53,
+  "parents_natifs": {
+    "Bip01": -1,
+    "Bip01 Footsteps": 0,
+    "Bip01 Pelvis": 0,
+    "Bip01 Spine": 2,
+    "Bip01 Spine1": 3,
+    "Bip01 Spine2": 4,
+    "Bip01 Neck": 5,
+    "Bip01 Head": 6,
+    "Dummy05": 7,
+    "Bip01 Ponytail1": 7,
+    "Bip01 Ponytail11": 9,
+    "Bip01 Ponytail12": 10,
+    "Bip01 Ponytail1_Second": 11,
+    "cheveux_dr": 7,
+    "Dummy15": 13,
+    "cheveux_go": 7,
+    "Dummy06": 15,
+    "Bip01 L Clavicle": 6,
+    "Bip01 L UpperArm": 17,
+    "Bip01 L Forearm": 18,
+    "Bip01 L Hand": 19,
+    "Bip01 L Finger0": 20,
+    "Bip01 L Finger01": 21,
+    "Bip01 L Finger02": 22,
+    "Dummy02": 23,
+    "Bip01 L Finger1": 20,
+    "Bip01 L Finger11": 25,
+    "Bip01 L Finger12": 26,
+    "Dummy08": 27,
+    "Bip01 L Finger2": 20,
+    "Bip01 L Finger21": 29,
+    "Bip01 L Finger22": 30,
+    "Dummy10": 31,
+    "Bip01 L Finger3": 20,
+    "Bip01 L Finger31": 33,
+    "Bip01 L Finger32": 34,
+    "Dummy12": 35,
+    "Bip01 L Finger4": 20,
+    "Bip01 L Finger41": 37,
+    "Bip01 L Finger42": 38,
+    "Dummy14": 39,
+    "box_arme_gauche": 20,
+    "Box_bouclier": 19,
+    "Bip01 R Clavicle": 6,
+    "Bip01 R UpperArm": 43,
+    "Bip01 R Forearm": 44,
+    "Bip01 R Hand": 45,
+    "Bip01 R Finger0": 46,
+    "Bip01 R Finger01": 47,
+    "Bip01 R Finger02": 48,
+    "Dummy01": 49,
+    "Bip01 R Finger1": 46,
+    "Bip01 R Finger11": 51,
+    "Bip01 R Finger12": 52,
+    "Dummy07": 53,
+    "Bip01 R Finger2": 46,
+    "Bip01 R Finger21": 55,
+    "Bip01 R Finger22": 56,
+    "Dummy09": 57,
+    "Bip01 R Finger3": 46,
+    "Bip01 R Finger31": 59,
+    "Bip01 R Finger32": 60,
+    "Dummy11": 61,
+    "Bip01 R Finger4": 46,
+    "Bip01 R Finger41": 63,
+    "Bip01 R Finger42": 64,
+    "Dummy13": 65,
+    "box_arme": 46,
+    "Bip01 L Thigh": 2,
+    "Bip01 L Calf": 68,
+    "Bip01 L Foot": 69,
+    "Bip01 L Toe0": 70,
+    "Dummy04": 71,
+    "Bip01 R Thigh": 2,
+    "Bip01 R Calf": 73,
+    "Bip01 R Foot": 74,
+    "Bip01 R Toe0": 75,
+    "Dummy03": 76,
+    "name": 0
+  },
+  "pieces": [
+    "body",
+    "legs",
+    "arms",
+    "hands",
+    "feet",
+    "head",
+    "face"
+  ],
+  "inspection": {
+    "minima_pieds": {
+      "repos": -0.2748026534943883,
+      "marche": -0.2974785400019785,
+      "course": -0.2122785206494987,
+      "pas_gauche": -0.26507526069474197,
+      "pas_droite": -0.265111511205562,
+      "marche_arriere": -0.2587724779413314,
+      "nage_repos": -0.8195291424569618,
+      "nage_avant": 0.26661909891502433,
+      "nage_rapide": 0.3201024298338768,
+      "nage_arriere": -0.5659219218631265,
+      "saut": -0.4781759281550614
+    },
+    "rehaussement": 0.2768026534943883,
+    "rehaussements": {
+      "repos": 0.2768026534943883,
+      "marche": 0.2994785400019785,
+      "course": 0.2142785206494987,
+      "pas_gauche": 0.26707526069474197,
+      "pas_droite": 0.267111511205562,
+      "marche_arriere": 0.2607724779413314,
+      "nage_repos": 0.8215291424569618,
+      "nage_avant": 0.002,
+      "nage_rapide": 0.002,
+      "nage_arriere": 0.5679219218631265,
+      "saut": 0.4801759281550614
+    },
+    "origine": "Minimum des semelles sur toutes les images exportees, marge 2 mm ; presentation uniquement"
+  },
+  "skin": "poses globales natives a 480 Hz, pas chasses/recul a 960 Hz ; hierarchie a plat pour UnheritScale ; os hors palettes exclus",
+  "erreur_max_metres": 5.951363191019348e-05,
+  "fichiers": {
+    "gabarit_zorai.gltf": {
+      "sha256": "f4463e8e9ab2fb2ba4a87d4d7e67ce8907c212f9d84ff7d15f3faa94b78b0d15",
+      "octets": 834080
+    },
+    "gabarit_zorai.bin": {
+      "sha256": "ff36cf6ce74b6e476efa3496b5dcef1c50692770ec869fe0fff99e9336833f20",
+      "octets": 16779484
+    },
+    "tr_hom_civil01_torso_c3_zo_u5.png": {
+      "sha256": "82c725845b71323d48a02281f605a7190400e8d7acdc0feb996dc4f2b5764be2",
+      "octets": 201670
+    },
+    "tr_hom_civil01_dos_c3_zo_u5.png": {
+      "sha256": "df1a13187aa633f8cf56b449cc81ab33ff04e98b0cc6c521ed215304d3c7ed71",
+      "octets": 191548
+    },
+    "tr_hom_civil01_cuisse_avt_c3_zo_u5.png": {
+      "sha256": "d310e9caf96ba559507b23540257f6e54d8a2b43cac4ddc2bbe7ddb279313bfc",
+      "octets": 130316
+    },
+    "tr_hom_civil01_cuisse_arr_c3_zo_u5.png": {
+      "sha256": "5aafa5df6f1052d35837475ebb60ea81fb3f26e360e3fe473b0c4a3299b0e319",
+      "octets": 136230
+    },
+    "tr_hom_underwear_epaule_zo.png": {
+      "sha256": "2bf1ce85e445fe8d92302cf288d3ba16d5d46a7bff1aa12ca2f81510b3907af6",
+      "octets": 58971
+    },
+    "tr_hom_civil01_avtbras_c3_u2.png": {
+      "sha256": "e38c05177f2e60bff7f6b7e3ee67e8a0c45bc1de1cd62f74a925ff265f879bea",
+      "octets": 190436
+    },
+    "tr_hom_civil01_hand_c3_zo_u2.png": {
+      "sha256": "4a7000752201fe3355cdb476300b7bb539f64cc960dce52876e2bdc84268dce8",
+      "octets": 22893
+    },
+    "tr_hom_civil01_palm_c3_zo_u2.png": {
+      "sha256": "888a121ec2584a7b0da37fbe15863ab089075cdf7c716ed7509390ac100f28ec",
+      "octets": 23275
+    },
+    "tr_hom_civil01_molet_c3_u5.png": {
+      "sha256": "16790d8a309642939504cf3f255dec6307fb21b1f59b29c9afbec4cb115dcef3",
+      "octets": 241439
+    },
+    "tr_hom_civil01_pied_c3_u5.png": {
+      "sha256": "b7d9c7844573286c9ceecb1019bd1d4d9d1c9f65b4381137f88b0258fefbc251",
+      "octets": 31468
+    },
+    "zo_hom_cheveux_shave01_zo.png": {
+      "sha256": "f72347ab6d83fdcbb0f4f0366246fa199ef07519c94f357ac10698e3d2f76573",
+      "octets": 17440
+    },
+    "zo_hom_visage_c1_zo.png": {
+      "sha256": "7213616e58ddb9d12aa526c640e81656bdadef5e0c5d98dca06af1eb90ec1bea",
+      "octets": 177394
+    },
+    "spec_luxe.png": {
+      "sha256": "2b811bf2c010407b8b10f677ad7565f971ee6b340605f52f5f786782e5dd487e",
+      "octets": 3737
+    },
+    "spec_base.png": {
+      "sha256": "546386bd640f348f84d8f66cb81c010286bd801d463742c1c8e8bf7338c66268",
+      "octets": 2510
+    },
+    "spec_eye_tryker.png": {
+      "sha256": "2abfccb32b27d4b8d56e4e28e49806e8cda737900fb328458997d2bba315dc9d",
+      "octets": 3019
+    }
+  },
+  "limites": [
+    "Gabarit de reference, pas une identite de PNJ ou apparence serveur confirmee",
+    "Teintes panoply interpretees : validation client necessaire",
+    "Reflets natifs : comparaison au client a confirmer ; maquillage et morphs du visage non portes",
+    "Nage de surface native adaptee a la physique et aux plongees 3D du prototype ; pas de comportement serveur affirme",
+    "Aucun placement dans la carte ni remplacement de l avatar"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

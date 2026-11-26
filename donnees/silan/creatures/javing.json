@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "fiche": "ccjja1.creature",
+  "sheet_id": 2815529,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/javing/javing.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_c01.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "TR_MO_C01.shape",
+      "sha256": "822486d0635666ba065ef54cde6197141646490260b1e2418ced44af6fa3f148",
+      "octets": 137038
+    },
+    "tr_mo_c01.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_C01.skel",
+      "sha256": "80d51ee87218e2fa2f3dba5f06f8e310c965c1b97a450d993c54a905e3728e5e",
+      "octets": 9284
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_yber_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Yber_idle.anim",
+      "sha256": "4555899cff96535b862aeb010adfcc5feb0cdda21dac08b75eb9140dd0de5a32",
+      "octets": 11109
+    },
+    "tr_mo_yber_avance.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Yber_Avance.anim",
+      "sha256": "1eaa0db051aa6d5f46fe17c4a61354ac9a74225703f8c5ea1642bc1ccf1c2f7a",
+      "octets": 11109
+    },
+    "ju_mo_c01.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_c01.dds",
+      "sha256": "dc290051fc4d8779aff27b1edb00d1048c225c58338a8bec645f1ab8b67f61e7",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "c1_light_slashing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "TR_MO_C01.shape"
+    },
+    "legs": {
+      "id_item": "light_slashing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "light_slashing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "light_slashing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "light_slashing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "light_slashing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 0.800000011920929,
+  "jeu_animations": "c01_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Yber_idle.anim",
+      "duree": 0.6666666865348816
+    },
+    "marche": {
+      "source": "TR_MO_Yber_Avance.anim",
+      "duree": 0.6666666865348816
+    },
+    "course": {
+      "source": "TR_MO_Yber_Avance.anim",
+      "duree": 0.6666666865348816
+    }
+  },
+  "os": 50,
+  "palette_maillage": 26,
+  "sommets": 795,
+  "triangles": 1096,
+  "materiaux": 2,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 795,
+    "erreur_max_metres": 1.385208064519899e-06,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "javing.gltf": {
+      "sha256": "041e7f48be15cc741e1b4ac2efd011e6e8b32e4a32536929c648c198db9104f8",
+      "octets": 223344
+    },
+    "javing.bin": {
+      "sha256": "6c3fbdb9d712ea11d7b27cb83d2a6886f12f722656f166d0b8b6cb7e0ec528c1",
+      "octets": 1022228
+    },
+    "ju_mo_c01.png": {
+      "sha256": "f7138ab8b6f376cf49d0a283dbf50fcc9bcda27ba1ab56ab40f337aaa3a90e49",
+      "octets": 377967
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

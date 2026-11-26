@@ -1,0 +1,125 @@
+{
+ "version": 1,
+ "familles": [
+  "crevassejungle"
+ ],
+ "parametres": {
+  "flou_fond": 0.125,
+  "flou_grain": 0.8,
+  "amplitude": 0.8
+ },
+ "tuiles": [
+  {
+   "numero": 0,
+   "nom": "j-crevassejungle-128-a-01",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-128-a-01.png",
+   "sha256_origine": "e49f9d02af0a1a0389fce1c8b62cdb3e135a70e39ca9e471fcd0b1a0a5ac27af",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-128-a-01.png",
+   "sha256_personnalisee": "a87ba574c6fd4a0c852a41938a62cc1ef31783d406587c449672966f0668ab8e"
+  },
+  {
+   "numero": 1,
+   "nom": "j-crevassejungle-128-a-02",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-128-a-02.png",
+   "sha256_origine": "08b36a479a6b2acd4d6372dff7dcf26d58d258a98120e1cadc1b3f6ff9520c3b",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-128-a-02.png",
+   "sha256_personnalisee": "b7676a25d0ef1adb64bd434c59f6c136c291a45e60b6574afe0538f374e96341"
+  },
+  {
+   "numero": 2,
+   "nom": "j-crevassejungle-128-a-03",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-128-a-03.png",
+   "sha256_origine": "1aa26a15a4890754aec295607c4203964c661ece400b1e4f4412b57dec408bc0",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-128-a-03.png",
+   "sha256_personnalisee": "82dffe3f8160513e7c9680b2f7578535282a75b559347bd1c3571e59e30cbad7"
+  },
+  {
+   "numero": 3,
+   "nom": "j-crevassejungle-128-a-04",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-128-a-04.png",
+   "sha256_origine": "7e4c9506b9ee352be565704079e71c82a50c8e1a451ef74784d47cf53f9a4194",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-128-a-04.png",
+   "sha256_personnalisee": "1ad8fe69f8826cd12a23368b7a033087039014c50168117ccca10207c0c6649b"
+  },
+  {
+   "numero": 4,
+   "nom": "j-crevassejungle-256-a-01",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-01.png",
+   "sha256_origine": "e8cd8584f2c94b4dde3d2aba04d848140b6185717e9926532c405aca72b6f000",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-01.png",
+   "sha256_personnalisee": "5bd1099298ce49ab02882a39960195807a5c2327268d5b8bce8803bb804dcdc2"
+  },
+  {
+   "numero": 5,
+   "nom": "j-crevassejungle-256-a-02",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-02.png",
+   "sha256_origine": "db9fc7f411c7f5fd491f962241539b8cc2d41ac55a3bcd28baa190567dc9cdf6",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-02.png",
+   "sha256_personnalisee": "78d9a4d769b9d1a154605d5a932ec6deec594d1d8ca0340ccfbf43664b2e324b"
+  },
+  {
+   "numero": 6,
+   "nom": "j-crevassejungle-256-a-03",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-03.png",
+   "sha256_origine": "1f140ca4ae2bf673c6e78b51de3f5655938e08f942c1887ffc71bc1b9df32484",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-03.png",
+   "sha256_personnalisee": "10dab64bb5b720cafb88964fe039adb3c7e318f44bc70b53acf15b94717b932e"
+  },
+  {
+   "numero": 7,
+   "nom": "j-crevassejungle-256-a-04",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-04.png",
+   "sha256_origine": "3f0b7fe59123802167d366770fb1aee8f9f205f570e8d0cfd160abf40aed48f0",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-04.png",
+   "sha256_personnalisee": "9817ede0546b0c989fadc99884b1b3d599a6374ff527c810c10256cb2080a699"
+  },
+  {
+   "numero": 8,
+   "nom": "j-crevassejungle-256-a-05",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-05.png",
+   "sha256_origine": "53ed4cc2dcd4813bb18bba37f95ab3d5ba9ab0ffbb1f96a6fe438dd8e09d4c43",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-05.png",
+   "sha256_personnalisee": "78598de1f6e4f85e1bd2f60e99a736528bb91ad718edbb5575844105f6e205d2"
+  },
+  {
+   "numero": 9,
+   "nom": "j-crevassejungle-256-a-06",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-06.png",
+   "sha256_origine": "e5451ea719115c590c874687658348b817c19a6741e95650e2425c17785cda1f",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-06.png",
+   "sha256_personnalisee": "6a9f5069a81c0dcccf764999dbf42e8305901c2127b8d883599d80cb4dc585df"
+  },
+  {
+   "numero": 10,
+   "nom": "j-crevassejungle-256-a-07",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-07.png",
+   "sha256_origine": "35d5e7e056a4b3fa12e998405b3ef2537cd230d7f98cb07b7d0f7178dced3bfd",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-07.png",
+   "sha256_personnalisee": "a664c78f244ea9edc687f965b36040bc5edb40cf5e45c9451271d61fdf426dd1"
+  },
+  {
+   "numero": 11,
+   "nom": "j-crevassejungle-256-a-08",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-08.png",
+   "sha256_origine": "6971ce5724be459c6786b5e9ec611b4929fa61f94542e00629cafd1b2d5652b8",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-08.png",
+   "sha256_personnalisee": "7c132bb8337b36fb247c4b65f38442e9d716e05a12f7c12132778ac8359ebc97"
+  },
+  {
+   "numero": 12,
+   "nom": "j-crevassejungle-256-a-09",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-09.png",
+   "sha256_origine": "b92aafc5bf9b1367cf4b9d67bcf4a7f833171759569f4124c9cacce4e7034f09",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-09.png",
+   "sha256_personnalisee": "829c9747894ab3fd6096d507ee96cffdf751b6da3f2c3bd5f6e5c7c672014952"
+  },
+  {
+   "numero": 13,
+   "nom": "j-crevassejungle-256-a-10",
+   "hauteur_origine": "res://modeles/silan/sol_detail/relief_origine/j-crevassejungle-256-a-10.png",
+   "sha256_origine": "75a693ca70d4581ee1de30bb4cb8f28f0c6d3c937ebc42955f89b887f392222a",
+   "hauteur_personnalisee": "res://modeles/silan/sol_detail/relief_personnalise/j-crevassejungle-256-a-10.png",
+   "sha256_personnalisee": "18ab7d1638f7c50b06a3108c42e1d8ae1b81f5ea08b9bacec877e11b99a4914a"
+  }
+ ]
+}

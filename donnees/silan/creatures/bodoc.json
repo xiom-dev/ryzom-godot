@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "chbfa1.creature",
+  "sheet_id": 98089,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/bodoc/bodoc.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_bul.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "tr_mo_bul.shape",
+      "sha256": "40be8f1fcd42eb7eb6b046097fefd0c1caed97179843a72ff65bec050482ccea",
+      "octets": 175034
+    },
+    "tr_mo_bul.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_bul.skel",
+      "sha256": "d1a89d82a577b55f164b8bfe62100fd3707e8d22cba6ec04d0681417e5b4341c",
+      "octets": 6585
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_pachyderme_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Pachyderme_idle.anim",
+      "sha256": "d08a8742dd45f84da6df769398c73fc7cb5860c329ff7fb7a77c5e792ab0aa9d",
+      "octets": 8707
+    },
+    "tr_mo_pachyderme_marche.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Pachyderme_marche.anim",
+      "sha256": "4cb30b75ded34c5d653b724ee39f936e79091925ff3b8869264de14d8ca03334",
+      "octets": 14863
+    },
+    "tr_mo_pachyderme_course.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Pachyderme_course.anim",
+      "sha256": "5b38ee9d40a429eb91964b06f0999120b5c4b005dec26b5f923c815e1caebae8",
+      "octets": 12224
+    },
+    "ju_mo_bulred.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_bulred.dds",
+      "sha256": "bbcc1a3eff3059aec5140fd2a17e6a1ea1dc2abff548cbda3aceaeba5e600a2e",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "bul_heavy_blunt_piercing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "tr_mo_bul.shape"
+    },
+    "legs": {
+      "id_item": "heavy_blunt_piercing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "heavy_blunt_piercing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "heavy_blunt_piercing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "heavy_blunt_piercing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "heavy_blunt_piercing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 0.800000011920929,
+  "jeu_animations": "bul_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Pachyderme_idle.anim",
+      "duree": 2.0
+    },
+    "marche": {
+      "source": "TR_MO_Pachyderme_marche.anim",
+      "duree": 1.3333333730697632
+    },
+    "course": {
+      "source": "TR_MO_Pachyderme_course.anim",
+      "duree": 1.0
+    }
+  },
+  "os": 37,
+  "palette_maillage": 26,
+  "sommets": 1008,
+  "triangles": 1448,
+  "materiaux": 3,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 1008,
+    "erreur_max_metres": 2.7422805528553218e-06,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "bodoc.gltf": {
+      "sha256": "5a4ab64c2bc79c0dd154dc5351f022695654f6b27a2d53110b813edba4498d41",
+      "octets": 167455
+    },
+    "bodoc.bin": {
+      "sha256": "a9939108ab890cf66e88d8513e4f2d88f7a10ba417a4ae53fdb70df95c790600",
+      "octets": 1615316
+    },
+    "ju_mo_bulred.png": {
+      "sha256": "311c4cba4fcdffca36505a3753d69cedd2453f56ae13510c9ba5e371dce2882a",
+      "octets": 418992
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

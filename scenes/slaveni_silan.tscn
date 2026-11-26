@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/plante_silan.gd" id="1"]
+[ext_resource type="PackedScene" path="res://modeles/silan/creatures/slaveni/slaveni.gltf" id="2"]
+
+[node name="Slaveni" type="CharacterBody3D"]
+script = ExtResource("1")
+nom_affiche = "Slaveni placide"
+modele = ExtResource("2")
+rayon_collision = 0.6
+graine = 3101

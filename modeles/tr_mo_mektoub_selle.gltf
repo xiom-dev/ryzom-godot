@@ -1,0 +1,958 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "ryzom_arbres/convertir.py"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ],
+      "extras": {
+        "nel_shape": {
+          "_DefaultPos": [
+            -0.02147870883345604,
+            -0.593429684638977,
+            1.3124756813049316
+          ],
+          "_DefaultPivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotEuler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotQuat": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "_DefaultScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "_AnimatedMaterials": {
+            "NelType": "TAnimatedMaterialMap"
+          },
+          "_LightInfos": [],
+          "_IsLightable": true,
+          "_UseLightingLocalAttenuation": false,
+          "_AutoAnim": false,
+          "_DistMax": 1000.0,
+          "_LodCharacterTexture": null,
+          "_CollisionMeshGeneration": "AutoCameraCol",
+          "NelType": "CMesh",
+          "NelName": "tr_mo_mektoub_selle.shape"
+        },
+        "source": "tr_mo_mektoub_selle.shape"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "name": "niveau0",
+      "mesh": 0,
+      "extras": {}
+    }
+  ],
+  "meshes": [
+    {
+      "name": "niveau0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 6,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 7,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 8,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 9,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 10,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 11,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 12,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 13,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 14,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "tr_mo_mektoub-selle",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 532,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileNames": [
+                "TR_MO_mektoub-selle.tga",
+                "FY_MO_mektoub-selle.tga",
+                "JU_MO_mektoub-selle.tga",
+                "",
+                "TR_MO_mektoubcompet.tga"
+              ],
+              "_CurrSelectedTexture": 0,
+              "NelType": "CTextureMultiFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "tr_mo_mektoub_arnachement",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 532,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "_Shininess": 22.627416610717773,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileNames": [
+                "TR_MO_mektoub_arnachement.tga",
+                "TR_MO_mektoub_arnachement.tga",
+                "TR_MO_mektoub_arnachement.tga"
+              ],
+              "_CurrSelectedTexture": 0,
+              "NelType": "CTextureMultiFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "tr_mo_mektoub_arnachement#2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 788,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "_Shininess": 22.627416610717773,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileNames": [
+                "TR_MO_mektoub_arnachement.tga",
+                "TR_MO_mektoub_arnachement.tga",
+                "TR_MO_mektoub_arnachement.tga"
+              ],
+              "_CurrSelectedTexture": 0,
+              "NelType": "CTextureMultiFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "ge_christmas_dag2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Specular",
+          "_Flags": 8212,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileNames": [
+                "GE_Christmas_Dag2.tga",
+                "GE_Christmas_Dag2.tga",
+                "GE_Christmas_Dag2.tga",
+                "GE_Christmas_Dag2.tga"
+              ],
+              "_CurrSelectedTexture": 0,
+              "NelType": "CTextureMultiFile"
+            },
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_Textures": [
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_luxe.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_luxe.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_luxe.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_luxe.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_luxe.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_luxe.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                }
+              ],
+              "NelType": "CTextureCube"
+            },
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "./_textures/tr_mo_mektoub-selle.png"
+    },
+    {
+      "uri": "./_textures/tr_mo_mektoub_arnachement.png"
+    }
+  ],
+  "samplers": [
+    {}
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1537,
+      "type": "VEC3",
+      "min": [
+        -1.130838394165039,
+        0.03974449634552002,
+        -1.0696544647216797
+      ],
+      "max": [
+        1.089318037033081,
+        2.8196468353271484,
+        2.372856616973877
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1537,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1537,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 855,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5125,
+      "count": 768,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5125,
+      "count": 30,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 246,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 741,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5125,
+      "count": 228,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5125,
+      "count": 1278,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5125,
+      "count": 432,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5125,
+      "count": 528,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5125,
+      "count": 522,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5125,
+      "count": 426,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18444,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18444,
+      "byteLength": 18444,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36888,
+      "byteLength": 12296,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 49184,
+      "byteLength": 3420,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 52604,
+      "byteLength": 3072,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 55676,
+      "byteLength": 120,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 55796,
+      "byteLength": 984,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 56780,
+      "byteLength": 2964,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 59744,
+      "byteLength": 912,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 60656,
+      "byteLength": 144,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 60800,
+      "byteLength": 5112,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 65912,
+      "byteLength": 1728,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 67640,
+      "byteLength": 2112,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 69752,
+      "byteLength": 2088,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 71840,
+      "byteLength": 1704,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "tr_mo_mektoub_selle.bin",
+      "byteLength": 73544
+    }
+  ]
+}

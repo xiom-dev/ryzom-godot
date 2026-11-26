@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "description": "Reflets Specular des objets du camp ; alpha diffus = poids du reflet",
+  "reference": "https://github.com/ryzom/ryzomcore/blob/core4/nel/include/nel/3d/material.h",
+  "modeles": {
+    "res://modeles/silan/ge_mission_tente_karavan.gltf": {
+      "sha256_gltf": "1159ea1dc925a85296e531beb689b30cef6405c5dfdf46bcfbd5f4cf609f5bd7",
+      "materiaux": {
+        "ge_mission_tente_karavan": {
+          "faces": [
+            "res://modeles/silan/reflets_camp/spec_caravan.png",
+            "res://modeles/silan/reflets_camp/spec_caravan.png",
+            "res://modeles/silan/reflets_camp/spec_caravan.png",
+            "res://modeles/silan/reflets_camp/spec_caravan.png",
+            "res://modeles/silan/reflets_camp/spec_caravan.png",
+            "res://modeles/silan/reflets_camp/spec_caravan.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/ge_mission_tente_karavan.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        }
+      }
+    }
+  },
+  "textures": {
+    "res://modeles/silan/reflets_camp/spec_caravan.png": {
+      "archive": "characters_maps_hr.bnp",
+      "entree": "spec_caravan.dds",
+      "sha256_source": "eb6ec8108a8942f068e3c51115097c3892b133a44a619683d73d7e231b4fe2c5",
+      "taille": [
+        64,
+        64
+      ]
+    }
+  }
+}

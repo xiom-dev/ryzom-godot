@@ -1,0 +1,2209 @@
+{
+  "version": 1,
+  "description": "Objets de camp candidats, pas une liste de placements de Silan",
+  "lecteur_pynel": "/home/ludo/.local/share/Ryztart/lib/python3.12/site-packages/pynel/ryzom_packed_sheets.py",
+  "alias": {
+    "object_campfire.creature": {
+      "modele": "ge_feudecamp.ps",
+      "sheet_id": 3191849,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 1.399999976158142,
+        "hauteur": 0.6000000238418579,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent.creature": {
+      "modele": "ge_mission_tente.shape",
+      "sheet_id": 3195177,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.25,
+        "hauteur": 4.599999904632568,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_watch_tower.creature": {
+      "modele": "ge_mission_tourgarde.shape",
+      "sheet_id": 3215913,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 7.800000190734863,
+        "hauteur": 15.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_campfire_out.creature": {
+      "modele": "ge_mission_feu_off.shape",
+      "sheet_id": 3218473,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 1.399999976158142,
+        "hauteur": 0.6000000238418579,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_79_b.creature": {
+      "modele": "ge_mission_tente_zo_rescuer.shape",
+      "sheet_id": 3376169,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.0,
+        "hauteur": 4.599999904632568,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_79_c.creature": {
+      "modele": "ge_mission_tente.shape",
+      "sheet_id": 3376425,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.25,
+        "hauteur": 4.599999904632568,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_79_d.creature": {
+      "modele": "ge_mission_tente.shape",
+      "sheet_id": 3376681,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.25,
+        "hauteur": 4.599999904632568,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_79_e.creature": {
+      "modele": "ge_mission_tente.shape",
+      "sheet_id": 3376937,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.25,
+        "hauteur": 4.599999904632568,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_79_f.creature": {
+      "modele": "ge_mission_tente.shape",
+      "sheet_id": 3377193,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.25,
+        "hauteur": 4.599999904632568,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_fyros.creature": {
+      "modele": "ge_mission_tente_fy.shape",
+      "sheet_id": 3412009,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 4.5,
+        "longueur": 10.0,
+        "largeur": 6.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_matis.creature": {
+      "modele": "ge_mission_tente_ma.shape",
+      "sheet_id": 3412265,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.25,
+        "hauteur": 9.5,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_tryker.creature": {
+      "modele": "ge_mission_tente_tr.shape",
+      "sheet_id": 3412521,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.5,
+        "hauteur": 9.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_zorai.creature": {
+      "modele": "ge_mission_tente_zo.shape",
+      "sheet_id": 3412777,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 6.5,
+        "longueur": 7.0,
+        "largeur": 7.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_cosmetics.creature": {
+      "modele": "ge_mission_stand.shape",
+      "sheet_id": 4655913,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.5,
+        "longueur": 4.800000190734863,
+        "largeur": 4.800000190734863
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_tent.creature": {
+      "modele": "ge_mission_tente_karavan.shape",
+      "sheet_id": 6013737,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 5.0,
+        "longueur": 4.5,
+        "largeur": 9.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_tent_92_b.creature": {
+      "modele": "ge_mission_tente_karavan.shape",
+      "sheet_id": 6022185,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 5.0,
+        "longueur": 4.5,
+        "largeur": 9.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_tent_92_c.creature": {
+      "modele": "ge_mission_tente_karavan.shape",
+      "sheet_id": 6022441,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 5.0,
+        "longueur": 4.5,
+        "largeur": 9.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_tent_92_d.creature": {
+      "modele": "ge_mission_tente_karavan.shape",
+      "sheet_id": 6022697,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 5.0,
+        "longueur": 4.5,
+        "largeur": 9.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_tent_92_e.creature": {
+      "modele": "ge_mission_tente_karavan.shape",
+      "sheet_id": 6022953,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 5.0,
+        "longueur": 4.5,
+        "largeur": 9.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_tent_92_f.creature": {
+      "modele": "ge_mission_tente_karavan.shape",
+      "sheet_id": 6023209,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 5.0,
+        "longueur": 4.5,
+        "largeur": 9.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_device_neutrl_sel.creature": {
+      "modele": "ge_mission_ringate_teleport.ps",
+      "sheet_id": 8993577,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.800000011920929,
+        "hauteur": 2.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_lesson.creature": {
+      "modele": "ge_mission_lesson.shape",
+      "sheet_id": 9551657,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 8.0,
+        "longueur": 5.699999809265137,
+        "largeur": 5.699999809265137
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_fyros_sel_nocollision.creature": {
+      "modele": "ge_mission_tente_fy.shape",
+      "sheet_id": 9568041,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 0.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_matis_sel_nocollision.creature": {
+      "modele": "ge_mission_tente_ma.shape",
+      "sheet_id": 9568297,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 0.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_sel_nocollision.creature": {
+      "modele": "ge_mission_tente.shape",
+      "sheet_id": 9568553,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 0.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_tryker_sel_nocollision.creature": {
+      "modele": "ge_mission_tente_tr.shape",
+      "sheet_id": 9568809,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 0.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tent_zorai_sel_nocollision.creature": {
+      "modele": "ge_mission_tente_zo.shape",
+      "sheet_id": 9569065,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 0.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_barrier.creature": {
+      "modele": "ge_mission_barriere.shape",
+      "sheet_id": 3191337,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.2999999523162842,
+        "longueur": 0.4000000059604645,
+        "largeur": 3.5999999046325684
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_street_lamp.creature": {
+      "modele": "ge_mission_reverbere.shape",
+      "sheet_id": 3194665,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.30000001192092896,
+        "hauteur": 3.5999999046325684,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_spot_goo.creature": {
+      "modele": "ge_mission_spot_goo.shape",
+      "sheet_id": 3226665,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.0,
+        "hauteur": 1.2000000476837158,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_1_crate.creature": {
+      "modele": "ge_mission_1_caisse.shape",
+      "sheet_id": 3190569,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.0,
+        "longueur": 1.2000000476837158,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_fo_s3_buissonaepine.creature": {
+      "modele": "fo_s3_buissonaepine.shape",
+      "sheet_id": 8527145,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.0,
+        "hauteur": 2.0,
+        "longueur": 4.0,
+        "largeur": 4.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_totem_kami.creature": {
+      "modele": "ge_mission_totem_kamik.shape",
+      "sheet_id": 3196969,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 1.7000000476837158,
+        "hauteur": 12.100000381469727,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_bones.creature": {
+      "modele": "ge_mission_ossement.shape",
+      "sheet_id": 3191593,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 2.799999952316284,
+        "longueur": 6.800000190734863,
+        "largeur": 6.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_fo_s3_fougere.creature": {
+      "modele": "fo_s3_fougere.shape",
+      "sheet_id": 8527913,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.0,
+        "hauteur": 2.0,
+        "longueur": 4.0,
+        "largeur": 4.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_house_ruin.creature": {
+      "modele": "ge_mission_maison_ruine.shape",
+      "sheet_id": 3193129,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 4.0,
+        "longueur": 12.0,
+        "largeur": 15.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_chest_wisdom_std_sel.creature": {
+      "modele": "ge_treasure_box_gen.shape",
+      "sheet_id": 8984617,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.0,
+        "longueur": 1.0,
+        "largeur": 1.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_milestone.creature": {
+      "modele": "ge_mission_borne.shape",
+      "sheet_id": 3224617,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.3499999940395355,
+        "hauteur": 0.800000011920929,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_landslide_desert.creature": {
+      "modele": "ge_mission_eboulis_fy.shape",
+      "sheet_id": 3222313,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 8.5,
+        "hauteur": 6.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_ju_s1_bamboo.creature": {
+      "modele": "ju_s1_bamboo.shape",
+      "sheet_id": 8535593,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 5.0,
+        "hauteur": 2.0,
+        "longueur": 10.0,
+        "largeur": 10.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_landslide_jungle.creature": {
+      "modele": "ge_mission_eboulis_ju.shape",
+      "sheet_id": 3222569,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 10.5,
+        "hauteur": 6.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_paddock.creature": {
+      "modele": "ge_mission_enclos.shape",
+      "sheet_id": 3193897,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 4.400000095367432,
+        "hauteur": 6.300000190734863,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_1_crate_15_a.creature": {
+      "modele": "ge_mission_1_caisse.shape",
+      "sheet_id": 8980521,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.0,
+        "longueur": 1.2000000476837158,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "kami_guardian_2_b.creature": {
+      "modele": "tr_mo_kami_guide_2.shape",
+      "sheet_id": 2524201,
+      "echelle_sheet": 1.2999999523162842,
+      "traversable": true,
+      "collision_sheet": {
+        "rayon": 1.5,
+        "hauteur": 2.6500000953674316,
+        "longueur": 2.4000000953674316,
+        "largeur": 2.799999952316284
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_1_barrel.creature": {
+      "modele": "ge_mission_1_tonneau.shape",
+      "sheet_id": 3190313,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6000000238418579,
+        "hauteur": 1.2999999523162842,
+        "longueur": 0.0,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_3_barrels.creature": {
+      "modele": "ge_mission_3_tonneaux.shape",
+      "sheet_id": 3190825,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 2.5999999046325684,
+        "longueur": 1.2999999523162842,
+        "largeur": 2.299999952316284
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_carrion_mammal.creature": {
+      "modele": "ge_mission_charognemammal.shape",
+      "sheet_id": 3192361,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.399999976158142,
+        "longueur": 2.4000000953674316,
+        "largeur": 1.7999999523162842
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_info_stele.creature": {
+      "modele": "ge_mission_outpost_infostele.shape",
+      "sheet_id": 8904745,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.8999999761581421,
+        "hauteur": 22.0,
+        "longueur": 2.200000047683716,
+        "largeur": 5.5
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_jar_46_b.creature": {
+      "modele": "ge_mission_jarre.shape",
+      "sheet_id": 3335209,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.30000001192092896,
+        "hauteur": 1.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_jar_fallen.creature": {
+      "modele": "ge_mission_jarre_couchee.shape",
+      "sheet_id": 3221545,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.5,
+        "hauteur": 0.699999988079071,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_ju_s3_bamboo.creature": {
+      "modele": "ju_s3_bamboo.shape",
+      "sheet_id": 8536617,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.800000011920929,
+        "hauteur": 2.0,
+        "longueur": 1.600000023841858,
+        "largeur": 1.600000023841858
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_kami_hut.creature": {
+      "modele": "ge_mission_tente_kamique.shape",
+      "sheet_id": 6012457,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.5,
+        "hauteur": 14.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_pack_3.creature": {
+      "modele": "ge_mission_objet_pack_3.shape",
+      "sheet_id": 3231273,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.299999952316284,
+        "hauteur": 2.299999952316284,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_pack_4.creature": {
+      "modele": "ge_mission_objet_pack_4.shape",
+      "sheet_id": 3231529,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.5,
+        "hauteur": 2.0999999046325684,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_spot_goo_sel.creature": {
+      "modele": "ge_mission_spot_goo.shape",
+      "sheet_id": 8982057,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.5,
+        "hauteur": 1.2000000476837158,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tomb_2.creature": {
+      "modele": "ge_mission_tombe_b.shape",
+      "sheet_id": 3195689,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.5,
+        "hauteur": 1.100000023841858,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tomb_4.creature": {
+      "modele": "ge_mission_tombe_d.shape",
+      "sheet_id": 3196201,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6000000238418579,
+        "hauteur": 1.5,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_counter.creature": {
+      "modele": "ge_mission_comptoir.shape",
+      "sheet_id": 3219753,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.2000000476837158,
+        "longueur": 2.0,
+        "largeur": 3.200000047683716
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_pack_2.creature": {
+      "modele": "ge_mission_objet_pack_2.shape",
+      "sheet_id": 3231017,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 2.299999952316284,
+        "longueur": 3.4000000953674316,
+        "largeur": 2.5999999046325684
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_pack_5.creature": {
+      "modele": "ge_mission_objet_pack_5.shape",
+      "sheet_id": 3231785,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.799999952316284,
+        "hauteur": 3.0999999046325684,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tomb_3.creature": {
+      "modele": "ge_mission_tombe_c.shape",
+      "sheet_id": 3195945,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6000000238418579,
+        "hauteur": 1.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tower_ruin.creature": {
+      "modele": "ge_mission_ruine_tour.shape",
+      "sheet_id": 3197737,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 7.5,
+        "hauteur": 15.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "ka_ship_1.creature": {
+      "modele": "ca_ship.shape",
+      "sheet_id": 294953,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 2.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "kami_altar.creature": {
+      "modele": "ge_mission_borne_teleport_kami.shape",
+      "sheet_id": 2982185,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.0,
+        "hauteur": 11.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "kami_guide_k_g.creature": {
+      "modele": "tr_mo_kamiforet.shape",
+      "sheet_id": 2443305,
+      "echelle_sheet": 1.2999999523162842,
+      "traversable": true,
+      "collision_sheet": {
+        "rayon": 0.550000011920929,
+        "hauteur": 1.0,
+        "longueur": 0.5,
+        "largeur": 1.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "karavan_altar.creature": {
+      "modele": "ge_mission_borne_teleport_caravan.shape",
+      "sheet_id": 2982441,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 9.5,
+        "longueur": 6.0,
+        "largeur": 4.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "marauder_acc_citybanner.creature": {
+      "modele": "marauder_acc_citybanner.shape",
+      "sheet_id": 9205801,
+      "echelle_sheet": 1.7000000476837158,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.20000000298023224,
+        "hauteur": 22.0,
+        "longueur": 0.4000000059604645,
+        "largeur": 0.4000000059604645
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_bones_b.creature": {
+      "modele": "ge_mission_ossements_b.shape",
+      "sheet_id": 3217705,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 4.0,
+        "hauteur": 2.799999952316284,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_chariot_working.creature": {
+      "modele": "ge_mission_charette_ok.shape",
+      "sheet_id": 3219241,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.7000000476837158,
+        "longueur": 4.199999809265137,
+        "largeur": 2.200000047683716
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_fo_s3_birch.creature": {
+      "modele": "fo_s3_birch.shape",
+      "sheet_id": 8526889,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.25,
+        "hauteur": 2.0,
+        "longueur": 0.5,
+        "largeur": 0.5
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_hut.creature": {
+      "modele": "ge_mission_hut.shape",
+      "sheet_id": 3193385,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 4.800000190734863,
+        "hauteur": 4.5,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_jar_3.creature": {
+      "modele": "ge_mission_3_jarres.shape",
+      "sheet_id": 3221289,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6000000238418579,
+        "hauteur": 1.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_karavan_device.creature": {
+      "modele": "ge_mission_machine_karavan.shape",
+      "sheet_id": 3221801,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 1.2999999523162842,
+        "hauteur": 4.5,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_focus_tryker.creature": {
+      "modele": "ge_mission_tr_paneau_focus.shape",
+      "sheet_id": 3394601,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.5999999046325684,
+        "longueur": 0.4000000059604645,
+        "largeur": 1.600000023841858
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tomb_1.creature": {
+      "modele": "ge_mission_tombe_a.shape",
+      "sheet_id": 3195433,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.699999988079071,
+        "hauteur": 1.399999976158142,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_tomb_5.creature": {
+      "modele": "ge_mission_tombe_e.shape",
+      "sheet_id": 3196457,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6000000238418579,
+        "hauteur": 1.100000023841858,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_1_barrel_13_f.creature": {
+      "modele": "ge_mission_1_tonneau.shape",
+      "sheet_id": 3292713,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6000000238418579,
+        "hauteur": 1.2999999523162842,
+        "longueur": 0.0,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_3_crate.creature": {
+      "modele": "ge_mission_3_caisses.shape",
+      "sheet_id": 3191081,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 2.0,
+        "longueur": 1.399999976158142,
+        "largeur": 2.5999999046325684
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_bag_a.creature": {
+      "modele": "ge_mission_sac_a.shape",
+      "sheet_id": 3216425,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6000000238418579,
+        "hauteur": 0.5,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_bag_b.creature": {
+      "modele": "ge_mission_sac_b.shape",
+      "sheet_id": 3216681,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.6499999761581421,
+        "hauteur": 1.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_chariot.creature": {
+      "modele": "ge_mission_charette.shape",
+      "sheet_id": 3192617,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 1.7000000476837158,
+        "longueur": 4.199999809265137,
+        "largeur": 2.200000047683716
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_chest.creature": {
+      "modele": "ge_mission_coffre.shape",
+      "sheet_id": 3192873,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 0.800000011920929,
+        "longueur": 0.800000011920929,
+        "largeur": 1.399999976158142
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_chest_old_37_b.creature": {
+      "modele": "ge_mission_coffre_old.shape",
+      "sheet_id": 3322409,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 0.800000011920929,
+        "longueur": 0.800000011920929,
+        "largeur": 1.399999976158142
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_fo_s2_arbragrelot.creature": {
+      "modele": "fo_s2_arbragrelot.shape",
+      "sheet_id": 8525097,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.5,
+        "hauteur": 2.0,
+        "longueur": 5.0,
+        "largeur": 5.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_fo_s2_big_tree.creature": {
+      "modele": "fo_s2_big_tree.shape",
+      "sheet_id": 8525353,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 2.0,
+        "hauteur": 2.0,
+        "longueur": 4.0,
+        "largeur": 4.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_giant_skull.creature": {
+      "modele": "ge_mission_crane.shape",
+      "sheet_id": 3220009,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 3.5999999046325684,
+        "hauteur": 5.599999904632568,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_armor_matis.creature": {
+      "modele": "ge_mission_ma_paneau_armor.shape",
+      "sheet_id": 3393321,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.4000000953674316,
+        "longueur": 0.20000000298023224,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_bijoux_tryker.creature": {
+      "modele": "ge_mission_tr_paneau_bijoux.shape",
+      "sheet_id": 4655401,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.5999999046325684,
+        "longueur": 0.4000000059604645,
+        "largeur": 1.600000023841858
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_focus_matis.creature": {
+      "modele": "ge_mission_ma_paneau_focus.shape",
+      "sheet_id": 3394345,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.4000000953674316,
+        "longueur": 0.20000000298023224,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_focus_zorai.creature": {
+      "modele": "ge_mission_zo_paneau_focus.shape",
+      "sheet_id": 3394857,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.5999999046325684,
+        "longueur": 0.4000000059604645,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_melee_fyros.creature": {
+      "modele": "ge_mission_fy_paneau_melee.shape",
+      "sheet_id": 3395113,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.299999952316284,
+        "longueur": 0.6000000238418579,
+        "largeur": 2.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_rm_tryker.creature": {
+      "modele": "ge_mission_tr_paneau_raw.shape",
+      "sheet_id": 9551145,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.5999999046325684,
+        "longueur": 0.4000000059604645,
+        "largeur": 1.600000023841858
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_merchant_tool_matis.creature": {
+      "modele": "ge_mission_ma_paneau_tools.shape",
+      "sheet_id": 3398441,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 3.4000000953674316,
+        "longueur": 0.20000000298023224,
+        "largeur": 1.2000000476837158
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_pack_1.creature": {
+      "modele": "ge_mission_objet_pack_1.shape",
+      "sheet_id": 3230761,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 1.600000023841858,
+        "hauteur": 2.5999999046325684,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_roadsign_67_b.creature": {
+      "modele": "ge_mission_panneau.shape",
+      "sheet_id": 3360809,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 0.0,
+        "hauteur": 2.0,
+        "longueur": 0.4000000059604645,
+        "largeur": 1.7999999523162842
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    },
+    "object_runic_circle.creature": {
+      "modele": "ge_mission_cercle_runique.shape",
+      "sheet_id": 3226409,
+      "echelle_sheet": 1.0,
+      "traversable": false,
+      "collision_sheet": {
+        "rayon": 9.0,
+        "hauteur": 18.0,
+        "longueur": 0.0,
+        "largeur": 0.0
+      },
+      "preuve": {
+        "archive": "leveldesign.bnp",
+        "entree": "sheet_id.bin",
+        "packed_sheets": "creature.packed_sheets",
+        "lecteur": "pynel.ryzom_packed_sheets"
+      },
+      "placement": "non fourni par cette sheet ; consulter les primitives de placement"
+    }
+  },
+  "modeles": {
+    "ca_ship.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ca_ship.gltf",
+      "textures_absentes": []
+    },
+    "fo_s2_arbragrelot.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/fo_s2_arbragrelot.gltf",
+      "textures_absentes": []
+    },
+    "fo_s2_big_tree.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/fo_s2_big_tree.gltf",
+      "textures_absentes": []
+    },
+    "fo_s3_birch.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/fo_s3_birch.gltf",
+      "textures_absentes": []
+    },
+    "fo_s3_buissonaepine.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/fo_s3_buissonaepine.gltf",
+      "textures_absentes": []
+    },
+    "fo_s3_fougere.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/fo_s3_fougere.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_1_caisse.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_1_caisse.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_1_tonneau.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_1_tonneau.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_3_caisses.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_3_caisses.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_3_jarres.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_3_jarres.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_3_tonneaux.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_3_tonneaux.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_barriere.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_barriere.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_borne.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_borne.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_borne_teleport_caravan.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_borne_teleport_caravan.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_borne_teleport_kami.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_borne_teleport_kami.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_cercle_runique.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_cercle_runique.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_charette.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_charette.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_charette_ok.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_charette_ok.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_charognemammal.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_charognemammal.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_coffre.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_coffre.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_coffre_old.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_coffre_old.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_comptoir.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_comptoir.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_crane.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_crane.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_eboulis_fy.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_eboulis_fy.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_eboulis_ju.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_eboulis_ju.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_enclos.shape": {
+      "etat": "conversion a implementer",
+      "detail": "428\n849\n1179\n1537\n1915\n2265\n2482\n2687\n2994\n3256\n3538\n3851\nPas un CMeshMultiLod : CMeshMRM\n"
+    },
+    "ge_mission_feu_off.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_feu_off.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_fy_paneau_melee.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_fy_paneau_melee.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_hut.shape": {
+      "etat": "conversion a implementer",
+      "detail": "676\n1354\n1917\n2376\n2817\n3280\n3771\n4326\n4844\n5225\n5512\n6146\nPas un CMeshMultiLod : CMeshMRM\n"
+    },
+    "ge_mission_jarre.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_jarre.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_jarre_couchee.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_jarre_couchee.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_lesson.shape": {
+      "etat": "source absente"
+    },
+    "ge_mission_ma_paneau_armor.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_ma_paneau_armor.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_ma_paneau_focus.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_ma_paneau_focus.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_ma_paneau_tools.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_ma_paneau_tools.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_machine_karavan.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_machine_karavan.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_maison_ruine.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_maison_ruine.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_objet_pack_1.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_objet_pack_1.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_objet_pack_2.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_objet_pack_2.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_objet_pack_3.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_objet_pack_3.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_objet_pack_4.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_objet_pack_4.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_objet_pack_5.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_objet_pack_5.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_ossement.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_ossement.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_ossements_b.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_ossements_b.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_outpost_infostele.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_outpost_infostele.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_panneau.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_panneau.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_reverbere.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_reverbere.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_ruine_tour.shape": {
+      "etat": "conversion a implementer",
+      "detail": "233\n483\n650\n861\n1043\n1275\n1487\n1715\n1869\n2087\n2264\nPas un CMeshMultiLod : CMeshMRM\n"
+    },
+    "ge_mission_sac_a.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_sac_a.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_sac_b.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_sac_b.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_spot_goo.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_spot_goo.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_stand.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_stand.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente_fy.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente_fy.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente_kamique.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente_kamique.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente_karavan.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente_karavan.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente_ma.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente_ma.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente_tr.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente_tr.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente_zo.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente_zo.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tente_zo_rescuer.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tente_zo_rescuer.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tombe_a.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tombe_a.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tombe_b.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tombe_b.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tombe_c.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tombe_c.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tombe_d.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tombe_d.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tombe_e.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tombe_e.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_totem_kamik.shape": {
+      "etat": "conversion a implementer",
+      "detail": "492\n956\n1404\n1761\n2088\n2339\n2631\n2874\n3035\n3242\n3415\n3605\nPas un CMeshMultiLod : CMeshMRM\n"
+    },
+    "ge_mission_tourgarde.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tourgarde.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tr_paneau_bijoux.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tr_paneau_bijoux.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_tr_paneau_focus.shape": {
+      "etat": "conversion a implementer",
+      "detail": "47\n89\n118\n156\n185\n197\n227\n270\n290\n299\n341\nPas un CMeshMultiLod : CMeshMRM\n"
+    },
+    "ge_mission_tr_paneau_raw.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_tr_paneau_raw.gltf",
+      "textures_absentes": []
+    },
+    "ge_mission_zo_paneau_focus.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_mission_zo_paneau_focus.gltf",
+      "textures_absentes": []
+    },
+    "ge_treasure_box_gen.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ge_treasure_box_gen.gltf",
+      "textures_absentes": []
+    },
+    "ju_s1_bamboo.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ju_s1_bamboo.gltf",
+      "textures_absentes": []
+    },
+    "ju_s3_bamboo.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/ju_s3_bamboo.gltf",
+      "textures_absentes": []
+    },
+    "marauder_acc_citybanner.shape": {
+      "etat": "converti",
+      "scene": "res://modeles/silan/marauder_acc_citybanner.gltf",
+      "textures_absentes": []
+    },
+    "tr_mo_kami_guide_2.shape": {
+      "etat": "conversion a implementer",
+      "detail": "Pas un CMeshMultiLod : CMeshMRMSkinned\n"
+    },
+    "tr_mo_kamiforet.shape": {
+      "etat": "conversion a implementer",
+      "detail": "Pas un CMeshMultiLod : CMeshMRMSkinned\n"
+    }
+  }
+}

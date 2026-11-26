@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "chefx7.creature",
+  "scene": "res://modeles/silan/creatures/cray_dominant/cray_dominant.gltf",
+  "echelle_graphique": 2.0999999046325684,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Crustace_marche.anim",
+      "sha256": "26ef23c0821790e699ce9cbefa4335b5771f728f857fed50a6ba4a37023c0467",
+      "piste": "pos",
+      "duree": 1.2999999523162842,
+      "deplacement_cycle_nel": [
+        0.00042604862314908794,
+        -2.130000084522772,
+        -3.3610845218134955e-09
+      ],
+      "vitesse_m_s": 3.4407694060878984
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Crustace_course.anim",
+      "sha256": "56746920739c0474664f0665554abe65143346e8b159a80001766348407fba1d",
+      "piste": "pos",
+      "duree": 1.0666667222976685,
+      "deplacement_cycle_nel": [
+        0.0,
+        -3.8335251808166504,
+        0.0
+      ],
+      "vitesse_m_s": 7.547251963369058
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

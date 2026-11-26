@@ -1,0 +1,3762 @@
+{
+  "version": 1,
+  "description": "Textures HD et creatives du decor ; terrain et lightmaps exclus",
+  "source_utilisateur": "/home/ludo/.local/share/Ryzom/0/user",
+  "index_paquets": "/home/ludo/jeu/ryzom/xiom-dev/site-domaine/padui/textures/textures.json",
+  "sha256_index": "abd7ec94d2afb925703dcc449fb86f040cdc6f84562448a8ba070d8bf2887b25",
+  "version_index": "202611130925",
+  "jeu_actif_client": "creatif",
+  "textures": {
+    "res://modeles/silan/textures/canope_matis_trunk_detail.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/canope_matis_trunk_detail.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/canope_matis_trunk_detail.dds",
+      "sha256_source": "92a3709d0c26ce0a044eaf7ebdd7df8fb2da481dbab16503b89f5f8a790d36a6",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "879167c5933388a981f74047a3fe9fdf6a208fac69c7b37528939b55afd008c2"
+    },
+    "res://modeles/silan/textures/fo_arbragrelot_feuillage_light_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_arbragrelot_feuillage_light_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_arbragrelot_feuillage_light_sp.dds",
+      "sha256_source": "513e202b384f1fbd50f77019b7ff8fb8e2fb59c62341d8dc9a06194af7095e1b",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "333717dae94a08afd805cfa7490b22e1ecbd7d78d0081167a08677581b5cae85"
+    },
+    "res://modeles/silan/textures/fo_arbragrelot_feuillage_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_arbragrelot_feuillage_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_arbragrelot_feuillage_sp.dds",
+      "sha256_source": "e0ab87035d4710841d8c67d5a5709965891da0637de0cf25986fc6d66bae3693",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "08feb2dadbf365a35978efe2b5298a3d96ee080d44d4d358936344022fe0ea86"
+    },
+    "res://modeles/silan/textures/fo_arbragrelot_sp_x_f.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_arbragrelot_sp_x_f.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_arbragrelot_sp_x_f.dds",
+      "sha256_source": "28110e7af095e99a547fdf652ff77658f1bcc4ba62ad24940632bbf32faab9c7",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "1eddbd0dd893a10cb2a04cb8b4122849132faee81973d5cf1a9d058d97ce55b1"
+    },
+    "res://modeles/silan/textures/fo_arbragrelot_sp_x_l.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_arbragrelot_sp_x_l.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_arbragrelot_sp_x_l.dds",
+      "sha256_source": "b378209d2bcf2109b8a69fc0f880807f69de4715b3b944bbba8460ae89446699",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "6cc227b38ad6c1d01325c3c05c1cecf45ebab30590b4f2d99efa93503866faaa"
+    },
+    "res://modeles/silan/textures/fo_arbragrelot_tronc_moss_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_arbragrelot_tronc_moss_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_arbragrelot_tronc_moss_sp.dds",
+      "sha256_source": "0f83d226dc09ae55d0e793b9413df95b80cae1e6010a317ac7376293f58694bf",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "b6c51ffa7ce6e55705d7727220eda0ccbc753107edef22462f0ad15ce9b91e8a"
+    },
+    "res://modeles/silan/textures/fo_arbragrelot_tronc_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_arbragrelot_tronc_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_arbragrelot_tronc_sp.dds",
+      "sha256_source": "fb7fbe2bf1328521582cda2f24f7a8c19455d0931f5a4fce0dce3c55493b7537",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "4e008d202cc9769e4bf78632c94d4aa02dff6f2d1b9ccfe29b058a225be7b154"
+    },
+    "res://modeles/silan/textures/fo_bigroot_branche_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_bigroot_branche_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_bigroot_branche_sp.dds",
+      "sha256_source": "27d04e8f20930faa00e1866ef62e165a4fa08f20b853d7d3d7d37468fefa921e",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "551218af330062e8fa99e3cc345ecd332a25264f6ed6177dcbdb3930763ccdb7"
+    },
+    "res://modeles/silan/textures/fo_bigroot_branche_sp_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_bigroot_branche_sp_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_bigroot_branche_sp_x.dds",
+      "sha256_source": "735a52c8e2fb6d052cda7f02589be360446297134717df68b9f8199e1243b457",
+      "taille_originale": [
+        32,
+        64
+      ],
+      "taille_personnalisee": [
+        64,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "2ffe3e563576e04cbac1f04da2215575df94d8bc6afb4ea1b37bee02a1944cda"
+    },
+    "res://modeles/silan/textures/fo_bigroot_feuillage_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_bigroot_feuillage_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_bigroot_feuillage_sp.dds",
+      "sha256_source": "7d0208a07150b4b60b97ec2ae5286f1caaa1e6be928778fa2761ae236425c5d3",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "572f106222c2e99fddfb2db5b61b68befc821b59cc164717edbf0e326809fb6c"
+    },
+    "res://modeles/silan/textures/fo_bigroot_poils_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_bigroot_poils_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_bigroot_poils_sp.dds",
+      "sha256_source": "3f037d9606f2db524ee7ba209244bab6ec2030c27e2777b2ecbb2784f9e4edcb",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "6977a3ad367b86a4181a00acc99d13bb96edf3ca12f19ace0d8cdf16a74774b5"
+    },
+    "res://modeles/silan/textures/fo_bigroot_trunk_moss_sp_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_bigroot_trunk_moss_sp_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_bigroot_trunk_moss_sp_x.dds",
+      "sha256_source": "7f6ca6259511e6256e1824877d7a5bc059280f9482026df0317e53831bd116b9",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "c008603b45d2b1018d09822af34c4fff073078c46a32a23651cf17e99adc5b0f"
+    },
+    "res://modeles/silan/textures/fo_birch_branch_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_birch_branch_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_birch_branch_sp.dds",
+      "sha256_source": "4ddf8f9d2f9cfce5f93fe7845e4747d6221eac634f0366a506aa6cbe767f1684",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "25d7f70353ec40269a7770dba95750b01f4e772597e856ac21b6860a9c199512"
+    },
+    "res://modeles/silan/textures/fo_birch_feuillage_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_birch_feuillage_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_birch_feuillage_sp.dds",
+      "sha256_source": "f189d45f7a2be1a3bb321cc20bcc762280abd307ce255b69f334464303021ebd",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "2304a86c5d4a84efedc91620784791074ef60ebb1cb53924bb10472f80a2fa29"
+    },
+    "res://modeles/silan/textures/fo_birch_trunk_2_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_birch_trunk_2_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_birch_trunk_2_sp.dds",
+      "sha256_source": "02eeaa9100029f09af2600a86e39d8e62fe655d10c443c0b6bec2af6faa5f4c6",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        128,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "e7ee4626898ac8195d5aa8f5d053052dacf6e6160374c5eb10454a0f3d7b5a45"
+    },
+    "res://modeles/silan/textures/fo_birch_trunk_moss_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_birch_trunk_moss_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_birch_trunk_moss_sp.dds",
+      "sha256_source": "b2fce6a464017b87823e9dacbd5ca5eb37fef177cfd925ff81309c2eaa1a41fb",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        128,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "74d7892280941c912870fb0527f836a55ea62dcc4ccfa90f5611ab28046d290c"
+    },
+    "res://modeles/silan/textures/fo_birch_trunk_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_birch_trunk_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_birch_trunk_sp.dds",
+      "sha256_source": "c9c093ceaa5979d81734bf60a0459123329a44f5c722a0a07eb4f0b8dc130534",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        128,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "bc855a9519ae57ce4205965747b777be7a6a5e91685578f512caf26200432a77"
+    },
+    "res://modeles/silan/textures/fo_giant_tree_branche_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_giant_tree_branche_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_giant_tree_branche_sp.dds",
+      "sha256_source": "d019236c07923263ba79c2a966aced6357b04d725c7506752faf11f586bf9b91",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "f5af79ee16c3aea872e628b53bb752d17293997f60db6d15bf1a9b41e8ce7f6c"
+    },
+    "res://modeles/silan/textures/fo_giant_tree_chapeau_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_giant_tree_chapeau_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_giant_tree_chapeau_sp.dds",
+      "sha256_source": "9b99cb608d3bba801936a856e311aa9e33ae26f94355c4c688fb6902ff42322d",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        1024,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "e41037e2068f167f683438b6ffa798fc131ca3baccef0c822fbeb1e7d430258e"
+    },
+    "res://modeles/silan/textures/fo_giant_tree_feuillage_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_giant_tree_feuillage_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_giant_tree_feuillage_sp.dds",
+      "sha256_source": "9c9b7eec1bfea26f1bd8349e00aeeb9b2856f67b6ec3793e257b0121132240bb",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        1024,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "19c1a4f84f05ba10238a8d05d21b52378e41b02056549a4bbcf5bfb53d137b30"
+    },
+    "res://modeles/silan/textures/fo_giant_tree_sp_x_f.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_giant_tree_sp_x_f.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_giant_tree_sp_x_f.dds",
+      "sha256_source": "380b4c0b738fc9a06a03770e03fed05601cd32d58647fb5dfdfeef4c86618065",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "d8fb3f97a7c81c3fb1219be3d18290e6062aa10d9d13d159a3826cc2b1fcc4f1"
+    },
+    "res://modeles/silan/textures/fo_giant_tree_sp_x_l.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_giant_tree_sp_x_l.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_giant_tree_sp_x_l.dds",
+      "sha256_source": "7ad481ff81726a08e8f088ab98880ef197aae9a6e8cf56ab8c1ef0d61da846ec",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "eca9a7b527c7d4971ba44932cae04df17031a0f2b7d83bdb68e89603e80c77c7"
+    },
+    "res://modeles/silan/textures/fo_giant_tree_tronc_mousse_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_giant_tree_tronc_mousse_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_giant_tree_tronc_mousse_sp.dds",
+      "sha256_source": "adbf2172e2042bcbb4628d41fbfd4a5489ff208122d85d92f0fbe1904ed04f36",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "eec8253471bc4517aef542836d3f0d950feb18407ca66f9b7fa280acffcdf404"
+    },
+    "res://modeles/silan/textures/fo_giant_tree_tronc_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_giant_tree_tronc_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_giant_tree_tronc_sp.dds",
+      "sha256_source": "7ebb042280d0aec0984b8b54b4c5967b054d1d0696687018d8a9b0e2b6c6142b",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "6a5fb5d3224537f45644a10f5c26ccc6490babd619094f13f1c6b1594e87a71c"
+    },
+    "res://modeles/silan/textures/fo_moss_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_moss_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_moss_sp.dds",
+      "sha256_source": "9b933eceba9733f874ed9eb8ee561b3537ba29ed2d313fe8e3001f506ee8fc2e",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "ef578a77d714f4f14b0e7c853a553854dcb8a78600ebc708fac613bc8f826769"
+    },
+    "res://modeles/silan/textures/fo_moss_sp_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_moss_sp_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_moss_sp_x.dds",
+      "sha256_source": "13abfd5fa0bce4edc7ffb1a10e80f7d1b283aabe1155a021f26680b1a6d50d7f",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "f7ad655c86430f50d26df2fb065d4c2849dc37700a5738843e18d980c096ee34"
+    },
+    "res://modeles/silan/textures/fo_s1_arbragrelot_sp_x_f.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s1_arbragrelot_sp_x_f.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s1_arbragrelot_sp_x_f.dds",
+      "sha256_source": "85a55901d9b34296b9a2c79d15d9875dbe75d5d4046f76e63bbce7f93c253db6",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "1eddbd0dd893a10cb2a04cb8b4122849132faee81973d5cf1a9d058d97ce55b1"
+    },
+    "res://modeles/silan/textures/fo_s1_arbragrelot_sp_x_l.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s1_arbragrelot_sp_x_l.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s1_arbragrelot_sp_x_l.dds",
+      "sha256_source": "26e39dfe2c197d7f1cc84421eb74b4da3e431de4751227ff7a7be4d7ff2e612f",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "6cc227b38ad6c1d01325c3c05c1cecf45ebab30590b4f2d99efa93503866faaa"
+    },
+    "res://modeles/silan/textures/fo_s2_birch_sp_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_birch_sp_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_birch_sp_x.dds",
+      "sha256_source": "b7e36d44c16011966857c663e94a30ea29e6a2bc518d4ef0e1b8bd29281650fa",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "a861235cdcc5e48b648a3779a3a5b20e51e8d29b257f01d3a5cfefbb5317e3fa"
+    },
+    "res://modeles/silan/textures/fo_s2_spiketree_dead_leaves_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_spiketree_dead_leaves_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_spiketree_dead_leaves_sp.dds",
+      "sha256_source": "4637d07a76cd0c0df8ae6a9e908095958743423610a8de2ed44d07eff5adac23",
+      "taille_originale": [
+        64,
+        64
+      ],
+      "taille_personnalisee": [
+        128,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "56624e10d3922fcf584c026a58da7221c22946862377454b84713948c429b0cb"
+    },
+    "res://modeles/silan/textures/fo_s2_spiketree_leaves_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_spiketree_leaves_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_spiketree_leaves_sp.dds",
+      "sha256_source": "dab3791216423092e01d2a826a2b03f37f2d9112d0aa736d21f3cc323ef072e6",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "eee4db2557a03c7e727f1ef288c0b09aa93bf888b3dcf2f6654e838d3d9017d0"
+    },
+    "res://modeles/silan/textures/fo_s2_spiketree_pied_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_spiketree_pied_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_spiketree_pied_sp.dds",
+      "sha256_source": "5bf61a4602a4a273bb73c628239bcb48ff562b086be1275a98a5ce745065f279",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "2be1a8339ce5d4f9c47b70e18132a4e52a34cddd4fa9eea09e97ae19f4be5e2d"
+    },
+    "res://modeles/silan/textures/fo_s2_spiketree_roof_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_spiketree_roof_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_spiketree_roof_sp.dds",
+      "sha256_source": "e1f19dc46b8ef926706dc0d4e5bce19ce5c1d7c08f775da1d8c63581ec9ccf89",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "3cd5086ac129790320805715f27d32cb34c5b1ee185c096994ebc8e27aac5749"
+    },
+    "res://modeles/silan/textures/fo_s2_spiketree_sp_x_f.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_spiketree_sp_x_f.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_spiketree_sp_x_f.dds",
+      "sha256_source": "fa28be839d5b4e2c79559a5e98aa8a8588a141b146c569721542ea5e405a514d",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "e7a02acf7e136e82706e513947b513648c0cded1c2c2b46f7bbc58c5ebc8e6db"
+    },
+    "res://modeles/silan/textures/fo_s2_spiketree_sp_x_l.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_spiketree_sp_x_l.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_spiketree_sp_x_l.dds",
+      "sha256_source": "181447e00770a915f7701c5e11b7309b088624345297e5eec7449bbad95fece4",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "5d0fe9102d5389f47c705763ebb1624974ebd4ca4e4cd38f19a11eabb26203ca"
+    },
+    "res://modeles/silan/textures/fo_s2_spiketree_trunk_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s2_spiketree_trunk_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s2_spiketree_trunk_sp.dds",
+      "sha256_source": "500cdde5e30d410e4db594545c3cfbbcf001f6dd2b57eb0f9bb2313cf457bb4c",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "4c19cebd52e2b5526ba5f366327a8b18abd97ee4eed12fea69881b5e5cdeb7e1"
+    },
+    "res://modeles/silan/textures/fo_s3_champichapeau_red_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champichapeau_red_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champichapeau_red_sp.dds",
+      "sha256_source": "dcdad7cc6370b1d6fd3f2233ad5b45bb57e55cf103a58dbc6826bb409db6eb18",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        1024,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "0dcd3cde6a1d283f62009c553208fb3b4b06a808ef69805c9aa89a5b71d53f7e"
+    },
+    "res://modeles/silan/textures/fo_s3_champichapeau_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champichapeau_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champichapeau_sp.dds",
+      "sha256_source": "ba807d1003c318b39203afc4ef34f8a9c157903afd24a51572dd1ad2c1dca4c7",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        1024,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "3805836ccc58d2fc11049092a6a97db99143e7bc70a4894a697f3a3ad319f760"
+    },
+    "res://modeles/silan/textures/fo_s3_champicorolle_red_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champicorolle_red_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champicorolle_red_sp.dds",
+      "sha256_source": "5cc413ad948555e744f8da419506340a20da0a4e4ac7e01b8b005fa5aec93764",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "f8d4c1036f2570a560e01f3e007e0356b5c60aebe5aa6beb0b8c6453e150ec89"
+    },
+    "res://modeles/silan/textures/fo_s3_champicorolle_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champicorolle_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champicorolle_sp.dds",
+      "sha256_source": "96f034b658cc9bc1f992a76dba1b92856f8c32c5f4950f6a014e978589718af0",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "ee44dcf408e9afac0460242385c68de6ac329ecf8dacc022642264bca1a6e20e"
+    },
+    "res://modeles/silan/textures/fo_s3_champied_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champied_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champied_sp.dds",
+      "sha256_source": "66848e71ff5930269a66c53af0c5dec3e195a5bc09209745b7d9ea0dde7c3446",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "6866875278738758fc9e0febcda9c6043274f090e49252ee8b8f7b1fdb033a9b"
+    },
+    "res://modeles/silan/textures/fo_s3_champignou_red_sp_x_f.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champignou_red_sp_x_f.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champignou_red_sp_x_f.dds",
+      "sha256_source": "e82d48a04ef7a86515c589bcaa0302dc88ba5a8720a49b6363efabe0d2cc0cf1",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "51254969641cda2d1ff73b95fcf78a988d127834f14a12a4d6ec7352a317836b"
+    },
+    "res://modeles/silan/textures/fo_s3_champignou_red_sp_x_l.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champignou_red_sp_x_l.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champignou_red_sp_x_l.dds",
+      "sha256_source": "082fb6e33c8292809c81e85e47e00a489aef7e65b2ec9d9c7a2b5907886f1e42",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "6a6d7e48556d70556ca66c91de5d25c07bfd22b5987a72f832a429098decd040"
+    },
+    "res://modeles/silan/textures/fo_s3_champignou_sp_x_f.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champignou_sp_x_f.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champignou_sp_x_f.dds",
+      "sha256_source": "725098a3e2bc16b02177df0df67125e7b3bf7afaa8310156c6dc9af42580872b",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "2eeade21cf056022081231e660a46af4bde07a2d9b19391b77361d5e9c8c101f"
+    },
+    "res://modeles/silan/textures/fo_s3_champignou_sp_x_l.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fo_s3_champignou_sp_x_l.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fo_s3_champignou_sp_x_l.dds",
+      "sha256_source": "bb9899fb2af8765c8a7437413f64b701b587fba6b4738efcc0ea3ff1ef41da6c",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "0867ad8ea393a2c746c9a36387d4a4704e0c5a0581d75834cca83e913c04246b"
+    },
+    "res://modeles/silan/textures/fy_paneau_indic_montant.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/fy_paneau_indic_montant.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/fy_paneau_indic_montant.dds",
+      "sha256_source": "94f5bf3e09098afb7fa942535254847fca68142681fa0cfffd21be00b2766798",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "07bc9001b977a90a579985f073cb74ba1fbedb2da67957f0c3825b3fbe8a9602"
+    },
+    "res://modeles/silan/textures/g_ascenseur2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_ascenseur2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_ascenseur2.dds",
+      "sha256_source": "c3e8eb19915a93c22713a867f25b85a5f58f885a2409d28fa03625398be3b29a",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "e3bade14645f2e0e0c89adffd2608e08a82ca8da082713a3b02c0213c0efda7b"
+    },
+    "res://modeles/silan/textures/g_boisbarriere.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_boisbarriere.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_boisbarriere.dds",
+      "sha256_source": "51bf3b8566df6dfe1377414898395c0eee28de8cdc99466627efaa3830511337",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "593306ff3676ec88911fce4be46f90e47689e4eab28032af5bf72ca57d62bead"
+    },
+    "res://modeles/silan/textures/g_boule_metal.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_boule_metal.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_boule_metal.dds",
+      "sha256_source": "569811acd77909b7408c3ee51597d42c8c77f9a1e7134ec44d1a270242b8c3e0",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "7ae5b8fd3c11161872b6ee482f2272e04ebfacd8dd84bc21af5d38299e07d71b"
+    },
+    "res://modeles/silan/textures/g_boule_metal2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_boule_metal2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_boule_metal2.dds",
+      "sha256_source": "935714a066d58a13c83db47dbfea99ab87e0bfb49dbce09f7934ff0dfd61304b",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "9a51dfcd38e8917ef233cf5d8330b85104562d0f338dd2719e8c7fd6c88bb026"
+    },
+    "res://modeles/silan/textures/g_boule_metal4.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_boule_metal4.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_boule_metal4.dds",
+      "sha256_source": "1f54e605f3c077ff27984465e7885e7c6f816a519d3f1a442301c006dce0a8f3",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "6f358425b30555b212120719c220d26b9e4ad9c51a9113001c660c3bc72e58a0"
+    },
+    "res://modeles/silan/textures/g_braises.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_braises.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_braises.dds",
+      "sha256_source": "3a49901d40cb3628aa1af4e640e2a7733402ade371ab313c8bdd0f13510d8105",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "13c0d1e4abc3055e02c11f45cff34991f75e2da7ef16b259c40344cbed147aa4"
+    },
+    "res://modeles/silan/textures/g_brindille.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_brindille.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_brindille.dds",
+      "sha256_source": "a2ae430b25ece4baf6effb4a8bc36ae48ff056a243fdd9c014253798d8c3fab0",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "f54a116b56cd1fad96fb26959a2e6fa6877998cff0d4567760b976c22d53b3fd"
+    },
+    "res://modeles/silan/textures/g_caissebonus.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_caissebonus.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_caissebonus.dds",
+      "sha256_source": "b87021e7dcdac398ea79c121cd8a0cc92db23b25886f7e26a6e696e97534af57",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "d741634cee923d7a36c48647354509106aca370f11ec97ca5cfc7eef9644f802"
+    },
+    "res://modeles/silan/textures/g_cendres.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_cendres.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_cendres.dds",
+      "sha256_source": "16343d4f4da126f2200be1097bb64929b845e8859d48aeb83e365f69c49ef214",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "7aab3f9e42b833927675cf2e73a5f62c712fab9d49a81b763becee30d3c8f16d"
+    },
+    "res://modeles/silan/textures/g_centretronc.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_centretronc.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_centretronc.dds",
+      "sha256_source": "e8433b0cec08a815f704a150e575be00cbce8e4d7b6fd9563afd9258b848df49",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "2803baee2bacfb75e76aed1b2267bdc41a3c58557860f7eaac9445c7eedb5df1"
+    },
+    "res://modeles/silan/textures/g_cordecaisse.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_cordecaisse.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_cordecaisse.dds",
+      "sha256_source": "f8ec3f3a5b6fcb6a7c7bb81760b0cefa8bdaaef9a41b1a31fa74eb71cc5a9fd0",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "485a029a4577b8888827ba788989c15293de0bfeb4ba066a0562a8c91c14311a"
+    },
+    "res://modeles/silan/textures/g_cuirbarriere.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_cuirbarriere.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_cuirbarriere.dds",
+      "sha256_source": "eaebec039d2c899d02757b90c4691a8fc76543339595937823825326decda902",
+      "taille_originale": [
+        64,
+        64
+      ],
+      "taille_personnalisee": [
+        128,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "502683ffe03f048198d6b27c127559d8aca44bb2900c404c9f90a9314e66329c"
+    },
+    "res://modeles/silan/textures/g_fenetre_neutre.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_fenetre_neutre.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_fenetre_neutre.dds",
+      "sha256_source": "426226c1b171a48ba0bcd2b75b3f429ab95c4b793b5435ca35c0188217a9cb62",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "26d20111d75bc6e48d44c14d471d275d5d0db0e9965afb79e8dd1b808ba95b5c"
+    },
+    "res://modeles/silan/textures/g_gaine_tuyau.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_gaine_tuyau.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_gaine_tuyau.dds",
+      "sha256_source": "28d71acdab6079e86263a92a5e2822b9db124b2240c352da1dde678331512cf1",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "68ed02b27dbf557690b0b23cbc927ab8326855000573985ce6960cfe2834e4e1"
+    },
+    "res://modeles/silan/textures/g_grille_metal.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_grille_metal.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_grille_metal.dds",
+      "sha256_source": "7664a08132107576a04e96dfd5c191ff0f1ad2c563fc7291775efb40de0faef3",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "b7364c03e3483f95d5b58f5e1fefa625c168e40c40b4d0eaadd83f73b5c96ea4"
+    },
+    "res://modeles/silan/textures/g_lampe_os_noir.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_lampe_os_noir.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_lampe_os_noir.dds",
+      "sha256_source": "2d17a089e5103eca5dc66bcfd111173150f352297c7720c5b3ff47ec39fe5bb2",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "e028fd32442bcffe6c2cfcd1e78378f38d8223e63994bbfcd5d2b26efa6a01e6"
+    },
+    "res://modeles/silan/textures/g_lientoit.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_lientoit.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_lientoit.dds",
+      "sha256_source": "0da4c8abee9afae9d9e7b5a7612e35955d3a075a4ac708b5d5bca177224eb50d",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "664801c1beee6851f6a18fdced77098287c2ec397ba170c231c9b924e0cb7913"
+    },
+    "res://modeles/silan/textures/g_maisonbase1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_maisonbase1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_maisonbase1.dds",
+      "sha256_source": "c69f2fa3d07dff5abda3fb61ffc790ed4945e486b9317e7abdf03ec8fa8a4213",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "779dc6e418447dc4ec8811b02043d6a553ec57c4964905f407c6692cd5b83efd"
+    },
+    "res://modeles/silan/textures/g_maisonbase2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_maisonbase2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_maisonbase2.dds",
+      "sha256_source": "55bba9ac11168486264b8d1424bf0563550dbeb13a378119d7416e592b46c46a",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "45f4e5b35949dc1a664e0393e5f252097a2e7876f777b10e534749d2b15183b2"
+    },
+    "res://modeles/silan/textures/g_maisonbase3.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_maisonbase3.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_maisonbase3.dds",
+      "sha256_source": "9fe98361a136b0984645c169b782fa91a76df42092742375a5f3c31279d2131f",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "3d8cfe1861e1831c9faa70c4be14378389c9253afa0457f23c485e975336a0ae"
+    },
+    "res://modeles/silan/textures/g_maisonbase4.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_maisonbase4.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_maisonbase4.dds",
+      "sha256_source": "69c4c25e37aec8ce4d57b073c7e42fdaced5cea1184e0dc14dafac550178ab8a",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "dc4cdea1a7923f57a8f7774bb4819a5fc22fb92dc1d876f6f3d8b9468ff5dafe"
+    },
+    "res://modeles/silan/textures/g_metal_bombone.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_metal_bombone.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_metal_bombone.dds",
+      "sha256_source": "18a72c57624017b105d07bb439b1cd51664bea8dbb6ddfd84262d1c1d83b8451",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "378469c25007dae0108a4453cf1d99bb032dd19303262cf967d1ec04051feaf0"
+    },
+    "res://modeles/silan/textures/g_mur1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_mur1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_mur1.dds",
+      "sha256_source": "dbc0c51a8f0b3b80d4a4ce327d584cc78d99abb88ed6278acf9535ec37df26e3",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "dae3f364008d0c27de4a4c699765e7ec71e1b4092c56992bb48c47a8ceca8cc6"
+    },
+    "res://modeles/silan/textures/g_mur2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_mur2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_mur2.dds",
+      "sha256_source": "acd1bcb9ecac8abc4f87539ba047daeb1003618b81184165bf735115ea638ad6",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "b4a912524361778e531a1bafa80f9187d5d025cd4624c883ba8985b0de782924"
+    },
+    "res://modeles/silan/textures/g_mur3.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_mur3.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_mur3.dds",
+      "sha256_source": "41e9692424dc1356a0f8b7638204ace9c0ee47451b94a15d6d4f55c73158ec7b",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "3eaa2bc1b06d48cea2df5944dd90a1c41eaf994a94c2b2098caf64c23c4d54b1"
+    },
+    "res://modeles/silan/textures/g_mur4.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_mur4.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_mur4.dds",
+      "sha256_source": "65500ca2457885286e8309e55edaad6adae2a6f1cb8e954673c496f018723642",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "a9d0cdf8afd9715f41f1a1d15bc7120ae0bd3d8c0260802b5d69d0f522ae24bc"
+    },
+    "res://modeles/silan/textures/g_os_noir.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_os_noir.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_os_noir.dds",
+      "sha256_source": "f0b7af0400db59a1374b8c670d0fecc1ba23d0fc1c73dc7f14ba37e1057254d9",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "b57aa4f3991f3ecedfca842abd293760a600f282289fa3bd60d3275d4dc71652"
+    },
+    "res://modeles/silan/textures/g_paille.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_paille.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_paille.dds",
+      "sha256_source": "e152e0ddb90ba3d284f0c10eb54d26e8e5adedd61d4d9a9b8d08a5d6878079e2",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "760d0eeff5db8f1591306392926067ce749b8f93df68c04112ce2a4197b5f2c3"
+    },
+    "res://modeles/silan/textures/g_plafondtype1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_plafondtype1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_plafondtype1.dds",
+      "sha256_source": "78a35c3473375a3231e12d0e821750e5cf5fa6f92fbe962280928f5b057d57cc",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "9ef61c3053b6ae9e07329d39bfbe3c9850ddb23391ff9dd2397b011d5d57fc1e"
+    },
+    "res://modeles/silan/textures/g_plafondtype2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_plafondtype2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_plafondtype2.dds",
+      "sha256_source": "c7ee694daea63ac8f0b71c236656f71cfd514a85e5055387e7d98c863c3ee133",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "b753ed8f7610ffd837dd20f0599782b08888647d370b04e680cb2eeacd6ab4a3"
+    },
+    "res://modeles/silan/textures/g_plaque_metal.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_plaque_metal.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_plaque_metal.dds",
+      "sha256_source": "c46889429e7ce1f4b23a2cae60e35a9703733cb6354ff265231142f5208f017c",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "2df1d5c56fc7d4bafaeb4c5ed1187dfa0583bfe35ec39c2248b519fef553eaa7"
+    },
+    "res://modeles/silan/textures/g_porte.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_porte.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_porte.dds",
+      "sha256_source": "4c9f6aad818d13ab359582eff5cc7884a80fa8077cd6c58eff26fde4f3d252e3",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "7e032cb5af6ec4ba43972b3ea071ee31983c3a39c0f4568299b0501d0db2cc17"
+    },
+    "res://modeles/silan/textures/g_poutre.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_poutre.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_poutre.dds",
+      "sha256_source": "6f0e8b4a1d9c9c960593f31cdc040bc7562bf8439e76f4255f37ba648a929688",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "5719470133ed8533c06bc6ff426ebe617d1efc7615519e92e8e5bfd252c2ef1e"
+    },
+    "res://modeles/silan/textures/g_poutre2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_poutre2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_poutre2.dds",
+      "sha256_source": "989206137ac3cc7c027df2778d129dbe293eefe4da3320b47ffe5b87d9f151b4",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "c78132a3e0234f41478a24dff1a4214ffe94b0e3a88f94f56c184fe5cebcc2e7"
+    },
+    "res://modeles/silan/textures/g_poutre3.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_poutre3.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_poutre3.dds",
+      "sha256_source": "0449722f6b9e3b6dd53e5680fae1e74868a3e37a8c7d1e54199904bf5ada576f",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "ea82de1116d82e7e4e077b3d45bb2e6aae36d562aaec204d246ec19b597eb32a"
+    },
+    "res://modeles/silan/textures/g_rondelle.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_rondelle.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_rondelle.dds",
+      "sha256_source": "c525048a2a6ff029ad5bb125ae4400d5707fd1d1598e6592cfb58537adda6742",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "66fde21169d298509855e77deb9b35eef18ecf943673fc0228cfaf6a55fa7bc9"
+    },
+    "res://modeles/silan/textures/g_sol-écurie.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_sol-écurie.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_sol-écurie.dds",
+      "sha256_source": "10b6a6ca213987c52e74de2796856f3e28bb46815a95ec53e51b098cf82891b9",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "4da744896d8bfc946f528c923ef4e5b9f3c7dc7a5246263cbc87fe2ffc9840b1"
+    },
+    "res://modeles/silan/textures/g_sole-type2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_sole-type2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_sole-type2.dds",
+      "sha256_source": "99c69ae6ae1f2079fd0f8b9e88e54532c562cd911d7e332f552a95046f8f5678",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "ef22049e215603727564628ada6f94ba3da693cc8b99ebff26a4e797c9012e49"
+    },
+    "res://modeles/silan/textures/g_tiboule_metal.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_tiboule_metal.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_tiboule_metal.dds",
+      "sha256_source": "9a483f994b8006358f3300974e2f6e4a4cac8584ee16b60c7e5f3371da63915d",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "80c57d0535600824cbbf419213f1a465b222bfbb57843f68f6af26c527349c70"
+    },
+    "res://modeles/silan/textures/g_toit-tower.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_toit-tower.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_toit-tower.dds",
+      "sha256_source": "046647b5c0bab2e9b306a257e9c75b089ae59d179847c48836eb7c9a9188eeb7",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "3673a1c0b52116447e3f6e17e6223165d34d9a8804ccd50a08b7785fe1123bef"
+    },
+    "res://modeles/silan/textures/g_toit.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_toit.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_toit.dds",
+      "sha256_source": "44e824a8ff12fb8767ca9f8cef5270096dca247dc783ab1966e13e0f0594039f",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "14f9dc0b2cc039fb8d00adecd289ff5140c75be2cf24ada2341f814317c7da59"
+    },
+    "res://modeles/silan/textures/g_tonneau.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_tonneau.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_tonneau.dds",
+      "sha256_source": "281509b1497bf692c68b121c1a9879964aa80447b19a232423bb87e9e9dc4871",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "67404bf4f35beb83eaab34744de5b42429ea45b63582eff6f0c55207ffba4a13"
+    },
+    "res://modeles/silan/textures/g_tower2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_tower2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_tower2.dds",
+      "sha256_source": "b9ee9c72c9544fbf2eecde2accdaaa831b92e901907af0b7b322f3cb87402d5a",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "52bccd1e1da7b1bb2f8f99d53500f20efa1548b107fbf6883798bc1bbf6d65ca"
+    },
+    "res://modeles/silan/textures/g_tower3.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_tower3.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_tower3.dds",
+      "sha256_source": "a9c6ca9f9c8b01f5588d73a27b645d9022f1c10d6970380f52dbf690db4a38a9",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "be5df10b19d70841be83e004e79ec6bb5038e91d32639053c0675e87f0c768df"
+    },
+    "res://modeles/silan/textures/g_tuyau.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/g_tuyau.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/g_tuyau.dds",
+      "sha256_source": "32e4c20a23f517a7e82b9c42d566b669e54ace496446a16f61b29bd26669e217",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-001.tar.xz"
+        }
+      ],
+      "sha256_png": "d081a7c1ab24047825a07bc2bfec4fc731f7c287fd623941aacb48e2ee9c6cb3"
+    },
+    "res://modeles/silan/textures/ge_mission_ruine_burn.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_mission_ruine_burn.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_mission_ruine_burn.dds",
+      "sha256_source": "ce688f022bd1fb78e984e790bd6c6b817e66e58c8203738f5705260ce77dbd9e",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "a505aac7b64c531f77df9a93c7c5befe9ef65018de989968df02364bbb02cbc3"
+    },
+    "res://modeles/silan/textures/ge_mission_stand_inside.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_mission_stand_inside.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_mission_stand_inside.dds",
+      "sha256_source": "3ca1c1206338de9b615f8c7e753ea99719b5dac3602abadc024e2cc5a0b4c075",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "599c83c738c734eb95744d571f7258b2b6a643f595f7bb9fb80ea519e18381ab"
+    },
+    "res://modeles/silan/textures/ge_mission_stand_ropes.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_mission_stand_ropes.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_mission_stand_ropes.dds",
+      "sha256_source": "124a9f9ded7baffbce6205c902950a421b42439238778ef584addd2a2f6ef646",
+      "taille_originale": [
+        256,
+        64
+      ],
+      "taille_personnalisee": [
+        512,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "11ab9bf7b5bb1a286076369d34fcde31d145def3b81567342a757c33a9cb1996"
+    },
+    "res://modeles/silan/textures/ge_mission_stand_side.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_mission_stand_side.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_mission_stand_side.dds",
+      "sha256_source": "3d6190fc5bd9f04528387ea4d693c797916856a815d1b49a6c7ff7ad35bc25c6",
+      "taille_originale": [
+        64,
+        64
+      ],
+      "taille_personnalisee": [
+        128,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "1af02c5cd1fa3d58eee4ea93800bc05726c2c20b53140a22a599f994f964ee3b"
+    },
+    "res://modeles/silan/textures/ge_mission_stand_top.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_mission_stand_top.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_mission_stand_top.dds",
+      "sha256_source": "4492d945349f154558b8e23c453580344dc1a04a135cd9314c89dcffc6cfd661",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "08a5e1f0f7289d341e2654d7c89cc876dc975001a18f4f47d8a0fd8909f988e1"
+    },
+    "res://modeles/silan/textures/ge_mission_tente_zo-flag.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_mission_tente_zo-flag.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_mission_tente_zo-flag.dds",
+      "sha256_source": "c4c06dc8724615fdd49983735177798a1c1f967d46efc8cee47d1a1d90e6a1f0",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "cf29272c404f2caad66c308e0a9f9ce7c3623a1589d955120d08e9d712773d24"
+    },
+    "res://modeles/silan/textures/ge_mission_tente_zo-poutre.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_mission_tente_zo-poutre.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_mission_tente_zo-poutre.dds",
+      "sha256_source": "ba2288cb916ef15d071d39686d17d08a864bab18bd17d91c34beacd1908d691d",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "0c581d93378b315e10e632772d2a77f76a59fd9b67a69d42c23dcc8e3a9aafbb"
+    },
+    "res://modeles/silan/textures/ge_tente_fy_elements.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_tente_fy_elements.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_tente_fy_elements.dds",
+      "sha256_source": "2cbcc3d29e2591d5b76dd4a9206807b2c6e3dcd4fdfa0df8aca8c51f0525e240",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "0111938f4449c8b83ba904535dd35284f2e554f0cb0c1bc476a7347eef461175"
+    },
+    "res://modeles/silan/textures/ge_tente_ma_door.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_tente_ma_door.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_tente_ma_door.dds",
+      "sha256_source": "67f25847cfa85a3f639db995666c88b63f7c83915b8b41c34dee53cf6dfba790",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "44abd5a7c0adcdec4ff0659fc69c1af9b8fdd8a3ceb65407d4e8ea8f054b089f"
+    },
+    "res://modeles/silan/textures/ge_tente_ma_elements.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_tente_ma_elements.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_tente_ma_elements.dds",
+      "sha256_source": "79b2460f89cd64e498ef4fda6a115f7d7fdf4a100d8bcbe33c4bc104be6af022",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "16607321a77a3d350694ac230f709ee9b48cafe6a3dd5a170716673791fc2c15"
+    },
+    "res://modeles/silan/textures/ge_tente_toile_motif.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_tente_toile_motif.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_tente_toile_motif.dds",
+      "sha256_source": "f15513199e0ef65f844b066af1eef83883901c9f60679701b4bba77c0e1fbc59",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "2fc7d2dda4daa7de7ce1fe9f4b6bf9e67664b6629826096de146b1bce90d58a9"
+    },
+    "res://modeles/silan/textures/ge_zo_wea_masse1m_a.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ge_zo_wea_masse1m_a.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ge_zo_wea_masse1m_a.dds",
+      "sha256_source": "e08cd3b9874fdfce1575280338dbdb8ef0127d651212f30304c1d2646e4f5ec6",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "ed733da38d499ac3802be8a0a0bc5f17bf0af367f99bedd333ec9c705a29b471"
+    },
+    "res://modeles/silan/textures/ju_arbre_tronc_mousse_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_arbre_tronc_mousse_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_arbre_tronc_mousse_sp.dds",
+      "sha256_source": "f0c851c2a089caafa8be238bf68414242d025ac9e38946629763546dc7fe3e5f",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "e2d880f4b106a311555e4e91c0f9d82c87e73f2f72bb21c6f1fdf4c02a5c4052"
+    },
+    "res://modeles/silan/textures/ju_arbre_tronc_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_arbre_tronc_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_arbre_tronc_sp.dds",
+      "sha256_source": "1619b19a9d7aecff777a4a8c4c1fa5f2682138982ed526e179db93c18280e733",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "98f886e9daddffd062bd87fade6d0c070d3ffafd3a53db7973b15705f767fb1d"
+    },
+    "res://modeles/silan/textures/ju_arbre_tronc_transition_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_arbre_tronc_transition_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_arbre_tronc_transition_sp.dds",
+      "sha256_source": "a7ba1a331fbf36c78798aa2c5eebdefa15d0bb91b71e8de433e570bda125e770",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "0e03683e4ad41b5ba8568968e4361238b71089222e86e35543d9c63519687082"
+    },
+    "res://modeles/silan/textures/ju_bamboo_bloc_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bamboo_bloc_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bamboo_bloc_sp.dds",
+      "sha256_source": "e36560dc5b7bf0718e1b14b635097ba1d222e9a8100a08097ce83c7fb665255c",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "f35cdf9ab97824d3b12694f165812bd0e2807c136e014fd467c296b83beed11d"
+    },
+    "res://modeles/silan/textures/ju_bamboo_feuilles_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bamboo_feuilles_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bamboo_feuilles_sp.dds",
+      "sha256_source": "108a36a28720749b8a3f4a6f7523d8d61c032ce42e49cfdb495a9e02692fa0e6",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "f9e0894f7b1d02d13704417eff2db4ecc31dd4d39f88fc292ba39c0ca2b226b7"
+    },
+    "res://modeles/silan/textures/ju_bamboo_pieds_2_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bamboo_pieds_2_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bamboo_pieds_2_sp.dds",
+      "sha256_source": "9f3e8b357d8abc013efc40f8997cb32fdaea6d39b056d42cca1e8bc4b48eea52",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "dba2380d939a0b6b2dee09cd63e67dee671dd3ff59ee6702a2d897be74582639"
+    },
+    "res://modeles/silan/textures/ju_bamboo_pieds_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bamboo_pieds_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bamboo_pieds_sp.dds",
+      "sha256_source": "0ba3d6750f35bd4e14895dce721de87cfb9ed23db69b4931f611296c85a1e649",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "9594d14da6eff0fa8389e946ab6f222b7eb69590deccc8d49eb30838b8aa44c7"
+    },
+    "res://modeles/silan/textures/ju_bamboo_tronc_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bamboo_tronc_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bamboo_tronc_sp.dds",
+      "sha256_source": "d08c87887e6459f9aee84a17df74d271c8830c011d8ec5c3f6d630f20bcfeccf",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        128,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "a69f5f4f1464a2b40aa2acc256a97ac1f102c124115fbd2e44ad9e8c5d27dcc6"
+    },
+    "res://modeles/silan/textures/ju_bamboo_x_f_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bamboo_x_f_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bamboo_x_f_sp.dds",
+      "sha256_source": "b2d3112f390cf53d209a118fe8697d760b6e510d93ed2a09c74bd1d7cce1c798",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "b890cc00b479ca6547006e23bc1ee0fdc699207eaef208220f2c89918b0b73d5"
+    },
+    "res://modeles/silan/textures/ju_bamboo_x_l_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bamboo_x_l_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bamboo_x_l_sp.dds",
+      "sha256_source": "64165d3d4d7da08ce61df98dbdb35a9fa0d632834c9c3c471b1cedf4657ea7df",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "6a682facca16def1684e65130a717490e2c48042cb8fdb617602a472247440d5"
+    },
+    "res://modeles/silan/textures/ju_bananatree_feuille_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bananatree_feuille_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bananatree_feuille_sp.dds",
+      "sha256_source": "7ed417faa484da3717bb393b4dea2794b2a3efaf8e208ada32c7a0586842a458",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "bb31c37e93e3773d5d370c5748f9d96ffd426e2777f20555cc2761b25281f681"
+    },
+    "res://modeles/silan/textures/ju_bigtree_branche_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bigtree_branche_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bigtree_branche_sp.dds",
+      "sha256_source": "86729666d36c967ced4991e7560aba755a0949d2e7d6dc160cb770e740f43eab",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "782d224f7a9f67ac14fbcb9717ee3cac22c391a2a762be73b9b10d1a69433cec"
+    },
+    "res://modeles/silan/textures/ju_bigtree_feuillage_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bigtree_feuillage_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bigtree_feuillage_sp.dds",
+      "sha256_source": "904426011d3ddbe82153d7797462ab799ce2ea1f477624c3a9dd6264bff83918",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "f2817ff5ff01f9af4c2572604037af32b7b8acfda66768dc1b711752abc35888"
+    },
+    "res://modeles/silan/textures/ju_bigtree_light_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bigtree_light_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bigtree_light_sp.dds",
+      "sha256_source": "ae17367939ed9a402d8e13fa4e20e55aee021a0d7e52a91a83758c3d955d9787",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "1046895101a1a1816fdb1d432b08e7971669d8581e8d0e0ec9df5043e6090295"
+    },
+    "res://modeles/silan/textures/ju_bush_feuille_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bush_feuille_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bush_feuille_sp.dds",
+      "sha256_source": "96c390da97ea0183723c1f284c11cab8ee23321638402917fdbca0710a83e285",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "5e807b260b1f342afb6e5ce8e4686aec658c245b6ab1c9f1d4f6d050242951f2"
+    },
+    "res://modeles/silan/textures/ju_bush_petites_feuille_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bush_petites_feuille_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bush_petites_feuille_sp.dds",
+      "sha256_source": "e6df2b1ab0a244c0e8db0043a1176d408bf7700adda642fa19f57556f896493d",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "5a8cb68e613d53890cdc9574273d8af4d99971e166a7b1ce321a8e808a13c0d2"
+    },
+    "res://modeles/silan/textures/ju_bushtree_tronc_moss_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bushtree_tronc_moss_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bushtree_tronc_moss_sp.dds",
+      "sha256_source": "0d70a5b126e9be56dfabe09da13b1955ed929e4365ed15963d209d533832cc0e",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "65d94e99b1f3e49b05e71a0b76966df2916213a76fe0f3d86aac32f4b0b5e29b"
+    },
+    "res://modeles/silan/textures/ju_bushtree_tronc_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bushtree_tronc_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bushtree_tronc_sp.dds",
+      "sha256_source": "16e508fd5be84e4930ba873eb3abbed6f20b2033bf8efc9b8e5f9845a5316203",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "3ace7a6ed65a1666c47d353faa5715be536562219cf6d77b0d420595f3fb3a21"
+    },
+    "res://modeles/silan/textures/ju_bushtree_x_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_bushtree_x_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_bushtree_x_sp.dds",
+      "sha256_source": "e124031808ff689faa7b2401c5d2353e0f1cec06656e9297e12932b94c6d292e",
+      "taille_originale": [
+        64,
+        64
+      ],
+      "taille_personnalisee": [
+        128,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "c537c0b2958989af27b686795ca83b8b0aed6c67d23d516c8b3adf87d7d1c00d"
+    },
+    "res://modeles/silan/textures/ju_canopytree_branche_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_canopytree_branche_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_canopytree_branche_sp.dds",
+      "sha256_source": "f397ffee26a6a306673258448db087eb97c1630e42140db7cb1345bd6432e735",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "484b58795170f44c41dacbaa93d9c5a7d8efe98f919e569630a05656f057ec94"
+    },
+    "res://modeles/silan/textures/ju_canopytree_feuillage_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_canopytree_feuillage_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_canopytree_feuillage_sp.dds",
+      "sha256_source": "dc4253ce7d0784a8eddfcf1ce6e01193a0aa61ffd1646109f3bf3a57157faf1b",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        1024,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "82f2ef285bbc1790bf92019ab6a681b0189ddf20798f6bfd9402df58a90fd343"
+    },
+    "res://modeles/silan/textures/ju_canopytree_liane_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_canopytree_liane_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_canopytree_liane_sp.dds",
+      "sha256_source": "8ae25866ca40f701db81f598ec0ac98236cc4c1ebb8ebc539697924e898ba782",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "c72fa1ce6fac634fc53e1897fa84f6dd50eb190335ab9d30c88671d4242ebb47"
+    },
+    "res://modeles/silan/textures/ju_carnitree_feuille_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_carnitree_feuille_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_carnitree_feuille_sp.dds",
+      "sha256_source": "361932b3859cef7f026ea65bd9fc5d9e48b68c1220a9413063942a8994865d2c",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "4be972701e8b61e9d895eef060c215079ec2911ec9f23d6d96f00c4c8ac5defc"
+    },
+    "res://modeles/silan/textures/ju_carnitree_x_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_carnitree_x_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_carnitree_x_sp.dds",
+      "sha256_source": "546f27abd1ed2855b1a3c50a5323e73cf400c3aee1b4e7839e91ab6b53be9596",
+      "taille_originale": [
+        64,
+        64
+      ],
+      "taille_personnalisee": [
+        128,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "41554c040bad4db200ab3c3c00f9232bb75b6bb5a9cdc99fcb49da38684789ff"
+    },
+    "res://modeles/silan/textures/ju_s1_canopy_tree_xf_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_s1_canopy_tree_xf_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_s1_canopy_tree_xf_sp.dds",
+      "sha256_source": "7bcbab53d3eed23e8467603766013c5fcb295719f690fb4a131e5cab269a1ab1",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "b0fec645b1d17dd76ba057734e54c7479da80db977addf79a1bbc28f33d99921"
+    },
+    "res://modeles/silan/textures/ju_s1_canopy_tree_xl_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_s1_canopy_tree_xl_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_s1_canopy_tree_xl_sp.dds",
+      "sha256_source": "9c4cdeb8f7ec8e637382542b96c9b6254ef9ce509a0686331e47bbb3df07dae2",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "1b9158ad96fa23995a9f93e9531cb5f175f7686cbced5aab364b282b8ceef3d8"
+    },
+    "res://modeles/silan/textures/ju_s2_bigtree_xf_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_s2_bigtree_xf_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_s2_bigtree_xf_sp.dds",
+      "sha256_source": "ac56ac2ef20d4b92fb7b7d6716b80ccfb6a92477f91201062a6d6a4eac18f45c",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "14d6733af1e8343d26c0b38b215757759b2ba6dcbf475b010b878fcf21b6220d"
+    },
+    "res://modeles/silan/textures/ju_s2_bigtree_xl_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_s2_bigtree_xl_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_s2_bigtree_xl_sp.dds",
+      "sha256_source": "86313f29e56435457a61284658cefc1f1e4e2f9f64cd31d83aee0e483df15ea0",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "faada7617efc19e19a849889ae2d33eebfb02191d3f5b8a014e422a3a7908815"
+    },
+    "res://modeles/silan/textures/ju_s3_bamboo_x_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_s3_bamboo_x_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_s3_bamboo_x_sp.dds",
+      "sha256_source": "4364239280b6a2b46c12c4e6757dc8742a33bb57baa18ac46a13bf794d6a1533",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "019fe3c80499789b12bbfb94ff1129b2d5e6c2f5cfbee5a792de4f742a1f36fe"
+    },
+    "res://modeles/silan/textures/ju_s3_fougere_x_sp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ju_s3_fougere_x_sp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/ju_s3_fougere_x_sp.dds",
+      "sha256_source": "acbded83d9173b2729186a8bb8808c8c6e1420148b5b6caadb6fe5af5bb6eb0e",
+      "taille_originale": [
+        64,
+        64
+      ],
+      "taille_personnalisee": [
+        128,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "f9f3660daccf425bdecf1067df1166260bb686b62d4ef0a7f14e7592f8d58f19"
+    },
+    "res://modeles/silan/textures/ma-b-ecorce1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-ecorce1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-ecorce1.dds",
+      "sha256_source": "3fe276a4a70d13ed07c7a6bbcc939818ee7dac378683c9ef0daf38b24d872f18",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "789d560ae7ce6edd5c233b2bd4d83c3b17244a772c91a9e5b46878a3631f268d"
+    },
+    "res://modeles/silan/textures/ma-b-ecorce2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-ecorce2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-ecorce2.dds",
+      "sha256_source": "2aff7e64dcd7d6c17a678330b639582d25435e74e127f75af44ff0b7950ed974",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "8e4159ef779ee8a2216fc5ffcd88569f4dc183b9c982874c4c017f4748746047"
+    },
+    "res://modeles/silan/textures/ma-b-feuilles.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-feuilles.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-feuilles.dds",
+      "sha256_source": "d068e529565d3a34c350dcbaf7b64fb6a22717db6b4b77ef4c99e8816ace0b9f",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "7de0bc461968f5a7c5a3755d0f34e443a121315fb2eaf8b1aeda0b218a4a79ea"
+    },
+    "res://modeles/silan/textures/ma-b-int-1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-int-1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-int-1.dds",
+      "sha256_source": "7da4a1487129b11b26a4a98a9206998cd7240c2b65225d73c8f3d5079ae50d22",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "754ced2a777b9500241bff8f3fc6fe049b381adb656606612465739649998f25"
+    },
+    "res://modeles/silan/textures/ma-b-int-2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-int-2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-int-2.dds",
+      "sha256_source": "cf83b2efda80fa3cf900fe9bd76fc9e049e97f8a7536e51f46d784e9808d3983",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "9e6569f4cbffdb31da59879171a08cff01030490a10c03bca28f0408d474b415"
+    },
+    "res://modeles/silan/textures/ma-b-parquet.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-parquet.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-parquet.dds",
+      "sha256_source": "5b5177fb3ae8e91a24a3f7da22f13fe62b963607fdaf4ccc98a0948fd7db3696",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "9449ddea6bff3c1aa96322ad5b229a5a733dda0c097b537a28d19b3894404cf9"
+    },
+    "res://modeles/silan/textures/ma-b-porte1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-porte1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-porte1.dds",
+      "sha256_source": "f4ba34c3ec3c554a7332add14ba56bb4d968193a402d534af9c18b5dd184da4e",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "0ca9f91fd6f11f158136d356fe7ae8ab2893ea293c373d10a86ef45664cec23f"
+    },
+    "res://modeles/silan/textures/ma-b-porte2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-porte2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-porte2.dds",
+      "sha256_source": "54fcdad16308f186255f58feb42894ea95d1c57a9a63baf65c73f29d6b351e2b",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "9b1326457d7af01c5b434814dae73135b4d011b927cf15b23e1d211fe6e2dd9a"
+    },
+    "res://modeles/silan/textures/ma-b-trognon1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-b-trognon1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-B-trognon1.dds",
+      "sha256_source": "55a2b6b44dd060da72caa00ea5b2908cc09fe2a727f5245912c5be69e4a1fcb7",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "301fcdabb5654c403726be2cecd755309f8175789af0a2a3c2dccce0d5b9f792"
+    },
+    "res://modeles/silan/textures/ma-bourgeons.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-bourgeons.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-Bourgeons.dds",
+      "sha256_source": "fc6288a6be2bf721d07e7f5fcc1c6e6483362af2968ea49d25ff11eb86952d7b",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "331c47da0cc28ab14a368c66919f1dfdb486e9f37af364251640dea04137219f"
+    },
+    "res://modeles/silan/textures/ma-bourgeons3_verues.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-bourgeons3_verues.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-Bourgeons3_verues.dds",
+      "sha256_source": "68a67d2b62f14c339a4c6681fce5907623df2f939dbc1b13dbdb7477732893ef",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "a1a728bf102cff22b759a96fd4a5c36096791d26a7f09b4d4790e9229bc19d94"
+    },
+    "res://modeles/silan/textures/ma-bourgeons3_verues2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-bourgeons3_verues2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-Bourgeons3_verues2.dds",
+      "sha256_source": "f5aaa4de3273297a8375106451840894464eb6b4fd679093ad870e80b93d4ade",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "f328d7c496c5fdc6a10d5163e4406d189f7cb9a14095eec3dfd7ea298b2849dc"
+    },
+    "res://modeles/silan/textures/ma-bourgeons_verrues.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-bourgeons_verrues.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-Bourgeons_verrues.dds",
+      "sha256_source": "f3b9bc8f8a1f02857505cf5d47c9a752048eac8fd0a223e54695c64fddeb99b4",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "a6e211d8042854d66a58ef0798e6467b34d3e3285078f86d3f1a90860f7df617"
+    },
+    "res://modeles/silan/textures/ma-m-trone.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-m-trone.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-M-trone.dds",
+      "sha256_source": "a1c0786da8c959f7c397f5259864e71cd3c9a35facc6d7a8c91f77bebac8d6cd",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "5dd827bbea0e041dd9d1e57f02b7900ab9357c81f20f0ee43213c23f395b0a68"
+    },
+    "res://modeles/silan/textures/ma-mairie-drap.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-mairie-drap.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-Mairie-drap.dds",
+      "sha256_source": "f6701d175e474e70fc86ee01be08391bf77e38be6906569aa3a058f4351b75c2",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "d3e2028b0dd567e8a8ad3b14e24fff8b22dc64ae2f2d694eb80c18819bd97ca2"
+    },
+    "res://modeles/silan/textures/ma-mairie-vitrail.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma-mairie-vitrail.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA-Mairie-vitrail.dds",
+      "sha256_source": "ae57163d63bf59c36115fc6296f298bc13a4e9174612bf0a1e122c0a1854caec",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-001.tar.xz"
+        }
+      ],
+      "sha256_png": "7396a6eedc148b5a3622f423cacf29d44e41e85bae17e06d89f80820df6bc975"
+    },
+    "res://modeles/silan/textures/ma_agora.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_agora.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_agora.dds",
+      "sha256_source": "98e7918e7efffa6132a0fb13f54f8aadb01a7332ba4dbfe535c64867eeb573d8",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "5f61a303290326bc0f2c6e571d18d9fbcb41b1511c2f0fd985fd6a8889d00416"
+    },
+    "res://modeles/silan/textures/ma_agora2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_agora2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_agora2.dds",
+      "sha256_source": "4527c5568a1a198fa128f3166d574dc84dc0b9bb18277292739a8a04e01b548d",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "420d225b8cc61782a99666ec7386231027c6aa71b3b03227a6d99cc028674855"
+    },
+    "res://modeles/silan/textures/ma_agora_freeze.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_agora_freeze.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_agora_freeze.dds",
+      "sha256_source": "fb235646a9cfb656ca1dfe0d94ab71b2ea9ef59816ccf529433e47615c326593",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "101e2f85b7a0e36a7f69a8b0f490b24adc74da29b80d1a18029918617a86477d"
+    },
+    "res://modeles/silan/textures/ma_agora_hublot.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_agora_hublot.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_agora_hublot.dds",
+      "sha256_source": "e2bdd3b1b6c6fcac25e47bc73c4c99769a66b485db05a68e58c71c1148c8f078",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "84b525aea5e17eec56cd60f36cdd6f5f3c266f5a9e61e41dc18be4bff63e91cc"
+    },
+    "res://modeles/silan/textures/ma_agora_toit.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_agora_toit.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_agora_toit.dds",
+      "sha256_source": "709118c53dfb1cc6a0f08b1a1cb5529dd28fc91abdad35998ec5fa9060025e51",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "4e1eb77808aac09810c056599e37e39270b9915131c5d933d5ff8665b213b749"
+    },
+    "res://modeles/silan/textures/ma_ambre.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_ambre.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_Ambre.dds",
+      "sha256_source": "388404ad659f5c0e73c599bb91c631b514ba4b6461044e60bf888978b0b7b365",
+      "taille_originale": [
+        64,
+        64
+      ],
+      "taille_personnalisee": [
+        128,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "6c6ff4725e3c088a1998abf6d662247867d1e6a2befde7ae04f755bcaeef7695"
+    },
+    "res://modeles/silan/textures/ma_ascenceur.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_ascenceur.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_ascenceur.dds",
+      "sha256_source": "19623dd9834f60465df7f36cb0e8d4c75ae2f613c0139762cc6119c1b4c140a9",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "611de8604ea4af04a6923033caf59e5175172345c8f6845144cd22bf10dec12b"
+    },
+    "res://modeles/silan/textures/ma_chamignondown.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_chamignondown.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_chamignondown.dds",
+      "sha256_source": "cb1bfa7b0b444015199dac320ea8bccec97004f8b0e04a276c6e4e5b7bdf7d6d",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "5c8e944da1686138c7416a0abc4db80dae0fa5831c453c84af6b2a17d816d8f4"
+    },
+    "res://modeles/silan/textures/ma_chamignontop_2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_chamignontop_2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_chamignontop_2.dds",
+      "sha256_source": "26fe85856365f2062411f037571cb60b9d02596c2fe9de4b66506d84d7a9cab1",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "3410f2a314ad564f7f3112179cfdb148bfafaa30b33de1a0a88932074bcf8e58"
+    },
+    "res://modeles/silan/textures/ma_debris-trans.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_debris-trans.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_debris-trans.dds",
+      "sha256_source": "4dbc19018d7c11e274a8a254eed2f50d20d41f40e8167d47217206b589467c15",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "448943c916b3edec206ea8be5e4b20439b15adcbd54468a3ebb48bbd401e0e4e"
+    },
+    "res://modeles/silan/textures/ma_gazon.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_gazon.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_Gazon.dds",
+      "sha256_source": "ee292421c4407c05d320e975679f47f12c8bf82bee5006305a3af3cb1f50b5ea",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "8925b56812b2b58bf314c6ef87fb7839080a9056319dc247eb789416e4333e0e"
+    },
+    "res://modeles/silan/textures/ma_interbas.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_interbas.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_interbas.dds",
+      "sha256_source": "19c6ee124b13b19b16ebfd869781027c313b2140c764c0fb285913800873baa1",
+      "taille_originale": [
+        128,
+        256
+      ],
+      "taille_personnalisee": [
+        256,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "31c4770b605f315c237a3f74a2c21d6f574c9ff69bc4e36084269e5990cbcb50"
+    },
+    "res://modeles/silan/textures/ma_lampe.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_lampe.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_lampe.dds",
+      "sha256_source": "5a6c431c31182ef542996133fff61a4ad9c229ce4c41e7a0741bf2116b20b7a0",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "c1d7e4ce4fffe2615d88ea78ba2556f46f84b6bc5868e103c1d1c39de640c40c"
+    },
+    "res://modeles/silan/textures/ma_loupiotte.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_loupiotte.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_loupiotte.dds",
+      "sha256_source": "16fb43608f7fb54fa35951143a718484b0e951b91398af86a4944cccf3599e0f",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "c301ddd81a518741d2557f70aae97b1e28d210ee752c4a5b46aa4a3e475ea39d"
+    },
+    "res://modeles/silan/textures/ma_planche.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_planche.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_planche.dds",
+      "sha256_source": "9c66c5c269a9f5d7b01ddc31661d386e5afe0597e3c8771eb9ee73c4810794e1",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "51f541701319a6c8b9b04c54d6aa66d992c4fcccfc4b80fc84c6c33b8b01b874"
+    },
+    "res://modeles/silan/textures/ma_solkoupp.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_solkoupp.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_solkoupp.dds",
+      "sha256_source": "ba54dcc4ee4913a51cf17a0cd9a85e2eef8f13f6c97eb1c45a68ef88021985bd",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "b91b2dd5569bd40bc34e98cc78a3c0a2455b27dd83ef60b1436001167bf52305"
+    },
+    "res://modeles/silan/textures/ma_terre.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/ma_terre.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/MA_terre.dds",
+      "sha256_source": "717369f54a77a7679f75f35737508da9c519f56e54ca8f8e79db74e4f3344c2c",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "f3490c8003615a83ae24b918611a6baf047131200f30103387ba7ca418240c8c"
+    },
+    "res://modeles/silan/textures/mallet-face_c1.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/mallet-face_c1.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/mallet-face_c1.dds",
+      "sha256_source": "4a0b9d911aa747e31fad062ed2947c6c29aa2ceef90c12022fe163b0507d9f6d",
+      "taille_originale": [
+        128,
+        128
+      ],
+      "taille_personnalisee": [
+        256,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-002.tar.xz"
+        }
+      ],
+      "sha256_png": "d16aa43c950e0b9dc58f7e0d672f78e7e4425e5880f15d5947eb79436127e20e"
+    },
+    "res://modeles/silan/textures/tr_bamboo_leaf_su.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_bamboo_leaf_su.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_bamboo_leaf_su.dds",
+      "sha256_source": "5d5318cb340aecb01adff4beaf6571fb49500ad894e319620c544df80d144909",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        1024,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-002.tar.xz"
+        }
+      ],
+      "sha256_png": "1cde73e802456d5e260bf49670f3d24d5fcbafea22d5eb78e61ed1d31c704899"
+    },
+    "res://modeles/silan/textures/tr_centretronc.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_centretronc.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_centretronc.dds",
+      "sha256_source": "892062710d0ba194c3dc2978959202cde8fa8189106c9615d2f80509f7be00b3",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "586b72d171b48c93c6c50f428f9aaa2d0e54579c9484d3bbadcd5c250d67df6a"
+    },
+    "res://modeles/silan/textures/tr_manche_c2.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_manche_c2.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_manche_c2.dds",
+      "sha256_source": "afbd81c6c4e1c169b558f310015ca00d020bb88fbfe6083f165e0c060ca0ace1",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        512,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "9afb207ed599fb002ad4e7a413bd8b9176b40722ecc8ba68c30dd1c23d888ab0"
+    },
+    "res://modeles/silan/textures/tr_palmtree_a_su_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_a_su_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_a_su_x.dds",
+      "sha256_source": "fbf0a21a312444b2b3afacd9958a4a345b0c87ec76c098b4ab03a8f5baf44495",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "988dadb033382d17de781c693925aabd69638d9b9ba294308cb0f2fe1a02a3bb"
+    },
+    "res://modeles/silan/textures/tr_palmtree_b_su_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_b_su_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_b_su_x.dds",
+      "sha256_source": "2b642b091c8aa76b749cfa88b8fd680ca70b6969c50de6e43c978448faedb422",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "bd921b1689e11790c27a3595cec81e616be4993ede83c6b3cde1d2b8c52d8e79"
+    },
+    "res://modeles/silan/textures/tr_palmtree_c_su_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_c_su_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_c_su_x.dds",
+      "sha256_source": "cdbf7632fad15f857c4f93be9019ebd80f4be8239040783b438394640280219b",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "885c3ebc1f2892b7b35e06a40ed44384dba6f59791512ebfecca954c57784afd"
+    },
+    "res://modeles/silan/textures/tr_palmtree_d_su_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_d_su_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_d_su_x.dds",
+      "sha256_source": "5406fb28225f13c5759e38282c700beddeb09000c9f2277fda182c8a83773afe",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "8cf75e372809928e105c00fbc97a751265cd70de98a3adab98b2308043af51a0"
+    },
+    "res://modeles/silan/textures/tr_palmtree_e_su_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_e_su_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_e_su_x.dds",
+      "sha256_source": "7c8e3c2788ec0c4e69e3e359b86adfc9e2a9a1601b9a16c5b309b9f0dcf341e4",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "2d6d3726057024096d22f371377693f9d584235be3df7902309cfa3c474e8b01"
+    },
+    "res://modeles/silan/textures/tr_palmtree_f_su_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_f_su_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_f_su_x.dds",
+      "sha256_source": "f07fa294e171f957696620a48cbe3712f57cec16f9105ab3287eac798201a75b",
+      "taille_originale": [
+        128,
+        64
+      ],
+      "taille_personnalisee": [
+        256,
+        128
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "ca4eac41400fcc18457fed006fb81d00f5e490dd91286f9e16e972091dcedea2"
+    },
+    "res://modeles/silan/textures/tr_palmtree_leaf02_su.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_leaf02_su.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_leaf02_su.dds",
+      "sha256_source": "b62bde9ec18aff511213cee2ff454ab700894c2f3afaa80462c77062728f7762",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        1024,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-002.tar.xz"
+        }
+      ],
+      "sha256_png": "7e3629faee2ef0b7f6ea930f793cf048770bc482b51da99af6b8612303e2c368"
+    },
+    "res://modeles/silan/textures/tr_palmtree_leaf_su.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_palmtree_leaf_su.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_palmtree_leaf_su.dds",
+      "sha256_source": "f77918d90af7609a64405111836feed9379c5900a71ca02ff7cc44cabb4beac6",
+      "taille_originale": [
+        256,
+        256
+      ],
+      "taille_personnalisee": [
+        1024,
+        1024
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        },
+        {
+          "famille": "creatif",
+          "paquet": "creatif-002.tar.xz"
+        }
+      ],
+      "sha256_png": "f29e5b5e360c8fcfa3be655d86bf45574f207d47a38a8594d08107cce03996e1"
+    },
+    "res://modeles/silan/textures/tr_s2_bamboo_su_x.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/tr_s2_bamboo_su_x.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/tr_s2_bamboo_su_x.dds",
+      "sha256_source": "1950e92be06436a0fd72e3c538b31b3549c1298c1a52fc8cf5d761c3b30b3abc",
+      "taille_originale": [
+        256,
+        128
+      ],
+      "taille_personnalisee": [
+        512,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-003.tar.xz"
+        }
+      ],
+      "sha256_png": "2b865df58b1490334307d192649dae02ed62b1811540d1478e4d60907e443b15"
+    },
+    "res://modeles/silan/textures/zo_paneau_indic_tif.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/zo_paneau_indic_tif.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/zo_paneau_indic_tif.dds",
+      "sha256_source": "0a8eeac6cb8754742f06ed23dd637a0d933f940d4a18373f65b85a3cf345c758",
+      "taille_originale": [
+        64,
+        256
+      ],
+      "taille_personnalisee": [
+        128,
+        512
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-004.tar.xz"
+        }
+      ],
+      "sha256_png": "a4fa82b0504fbdc008e062fd2237664c408ceb09769a61be7649848c54675cb3"
+    },
+    "res://modeles/silan/textures/zo_wea_ambrelance2m.png": {
+      "personnalisee": "res://modeles/silan/textures_personnalisees/zo_wea_ambrelance2m.png",
+      "source": "/home/ludo/.local/share/Ryzom/0/user/zo_wea_ambrelance2m.dds",
+      "sha256_source": "6df585b8ad15aaf98f9dd13b80f53a9026afe1755c18bd3fbc584baf4ad2f539",
+      "taille_originale": [
+        64,
+        128
+      ],
+      "taille_personnalisee": [
+        128,
+        256
+      ],
+      "paquets_candidats": [
+        {
+          "famille": "hd",
+          "paquet": "hd-004.tar.xz"
+        }
+      ],
+      "sha256_png": "5cc1366cbcef7c726966a23f7236996efb8f1ec3091a1e45bf2b37c5bd29b4ec"
+    }
+  },
+  "sans_remplacement": [
+    "canope_matis_trunk.png",
+    "fo_arbragrelot_branche_sp.png",
+    "fo_bigroot_moss_sp.png",
+    "fo_bigroot_moss_trunk_sp.png",
+    "fo_bigroot_trunk_moss_sp.png",
+    "fo_bigroot_trunk_sp.png",
+    "g_metal_grille2_feux.png",
+    "g_tower.png",
+    "ge_mission_tente_karavan.png",
+    "ge_mission_tente_zo_toit.png",
+    "ge_mission_tente_zo_toit_rescuer.png",
+    "ge_mission_tente_zo_wall.png",
+    "ge_mission_tente_zo_wall_rescuer.png",
+    "ge_tente_fy_globe.png",
+    "ge_tente_ma_roof.png",
+    "ge_tente_tr_elements.png",
+    "ge_tente_tr_toile.png",
+    "ju_bamboo_branche_sp.png",
+    "ju_bamboo_centre_sp.png",
+    "ma_autel_wall.png",
+    "ma_mairie2.png",
+    "ma_portail_matis2.png",
+    "tr_bamboo_trunck_su.png",
+    "tr_bamboo_trunk_alone_su.png",
+    "tr_palmtree_trunck_su.png",
+    "water_waterfall1.png",
+    "water_waterfall2.png",
+    "waves_waterfall.png"
+  ],
+  "ambigues": [
+    {
+      "texture": "ma_portail_matis2.png",
+      "candidats": [
+        "/home/ludo/.local/share/Ryzom/0/user/MA_portail_matis2.dds",
+        "/home/ludo/.local/share/Ryzom/0/user/ma_portail_matis2.dds"
+      ]
+    }
+  ]
+}

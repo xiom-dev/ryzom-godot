@@ -1,0 +1,1477 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "ryzom_arbres/convertir.py"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ],
+      "extras": {
+        "nel_shape": {
+          "_DefaultPos": [
+            1.581665128469467e-05,
+            -3.586165253643969e-10,
+            1.2347940355539322e-05
+          ],
+          "_DefaultPivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotEuler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotQuat": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "_DefaultScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "_AnimatedMaterials": {
+            "NelType": "TAnimatedMaterialMap"
+          },
+          "_LightInfos": [],
+          "_IsLightable": true,
+          "_UseLightingLocalAttenuation": false,
+          "_AutoAnim": false,
+          "_DistMax": 1000.0,
+          "_LodCharacterTexture": null,
+          "_CollisionMeshGeneration": "AutoCameraCol",
+          "NelType": "CMesh",
+          "NelName": "fy_acc_reverb_a_1.shape"
+        },
+        "source": "fy_acc_reverb_a_1.shape"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "name": "niveau0",
+      "mesh": 0,
+      "extras": {}
+    }
+  ],
+  "meshes": [
+    {
+      "name": "niveau0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 6,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 7,
+          "material": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 8,
+          "material": 5
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 9,
+          "material": 6
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 10,
+          "material": 7
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 11,
+          "material": 8
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "fyacclanterne",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "FyAccLanterne.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "fyacclanterne#1",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 532,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            204,
+            177,
+            131,
+            221
+          ],
+          "_Shininess": 29.857053756713867,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "FyAccLanterne.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "lantern-ringhandle",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 400,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "lantern-ringhandle.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "lantern-bottom",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 2
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "lantern-bottom.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "rope-02",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 3
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "rope-02.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "rope-03",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 4
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "rope-03.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "ge_banniere_noel",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Specular",
+          "_Flags": 8212,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileNames": [
+                "GE_banniere_noel.tga"
+              ],
+              "_CurrSelectedTexture": 0,
+              "NelType": "CTextureMultiFile"
+            },
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_Textures": [
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_Ma_chrome.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_Ma_chrome.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_Ma_chrome.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_Ma_chrome.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_Ma_chrome.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                },
+                {
+                  "_UploadFormat": "Auto",
+                  "_WrapS": "Repeat",
+                  "_WrapT": "Repeat",
+                  "_MinFilter": "LinearMipMapLinear",
+                  "_Magfilter": "Linear",
+                  "_LoadGraysacleAsAlpha": true,
+                  "_FileName": "spec_Ma_chrome.tga",
+                  "_AllowDegradation": true,
+                  "NelType": "CTextureFile"
+                }
+              ],
+              "NelType": "CTextureCube"
+            },
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "ge_feuilles_noel",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 788,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            127,
+            127,
+            127,
+            127
+          ],
+          "_Shininess": 63.999977111816406,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileNames": [
+                "GE_feuilles_noel.tga"
+              ],
+              "_CurrSelectedTexture": 0,
+              "NelType": "CTextureMultiFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "ge_banniere_ruban",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 276,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            188,
+            188,
+            188,
+            188
+          ],
+          "_Shininess": 21.112125396728516,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileNames": [
+                "GE_banniere_ruban.tga"
+              ],
+              "_CurrSelectedTexture": 0,
+              "NelType": "CTextureMultiFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    },
+    {
+      "source": 3,
+      "sampler": 0
+    },
+    {
+      "source": 4,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "./_textures/fyacclanterne.png"
+    },
+    {
+      "uri": "./_textures/lantern-ringhandle.png"
+    },
+    {
+      "uri": "./_textures/lantern-bottom.png"
+    },
+    {
+      "uri": "./_textures/rope-02.png"
+    },
+    {
+      "uri": "./_textures/rope-03.png"
+    }
+  ],
+  "samplers": [
+    {}
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 657,
+      "type": "VEC3",
+      "min": [
+        -0.4547385573387146,
+        -0.6362884044647217,
+        -0.29670411348342896
+      ],
+      "max": [
+        1.2206721305847168,
+        3.7039077281951904,
+        0.29964467883110046
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 657,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 657,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 240,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5125,
+      "count": 375,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5125,
+      "count": 18,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 30,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 54,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5125,
+      "count": 18,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 384,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5125,
+      "count": 108,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5125,
+      "count": 336,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 7884,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7884,
+      "byteLength": 7884,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15768,
+      "byteLength": 5256,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21024,
+      "byteLength": 960,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21984,
+      "byteLength": 1500,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23484,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23556,
+      "byteLength": 120,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23676,
+      "byteLength": 216,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23892,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23964,
+      "byteLength": 1536,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25500,
+      "byteLength": 432,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25932,
+      "byteLength": 1344,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "fy_acc_reverb_a_1.bin",
+      "byteLength": 27276
+    }
+  ]
+}

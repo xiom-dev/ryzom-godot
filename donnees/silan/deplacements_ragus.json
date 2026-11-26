@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "ccefa1.creature",
+  "scene": "res://modeles/silan/creatures/ragus/ragus.gltf",
+  "echelle_graphique": 0.6000000238418579,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_marche.anim",
+      "sha256": "72ea14370a99ba3e83982c83da4523c0b89762214d2805d1ade4ddcc2103b4ab",
+      "piste": "pos",
+      "duree": 1.0333333015441895,
+      "deplacement_cycle_nel": [
+        0.0,
+        -1.6000000014902145,
+        2.909569474240925e-09
+      ],
+      "vitesse_m_s": 0.9290323244266874
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_course.anim",
+      "sha256": "5a7b68c8fb4d2ce78d9bf9b2290b6083c2321ff2c50faf7f25dc06b48b326279",
+      "piste": "pos",
+      "duree": 0.8333333134651184,
+      "deplacement_cycle_nel": [
+        0.0,
+        -5.930555939674377,
+        0.0
+      ],
+      "vitesse_m_s": 4.270000548044865
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

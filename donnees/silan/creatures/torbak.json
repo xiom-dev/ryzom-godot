@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "ccdfx3.creature",
+  "sheet_id": 8970281,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/torbak/torbak.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_jungler.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "tr_mo_jungler.shape",
+      "sha256": "02c6f28e38d0832f51f72898197c3317a570c93da5b10271f059b5db6c9e24df",
+      "octets": 137776
+    },
+    "tr_mo_jungler.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_jungler.skel",
+      "sha256": "032ab4163d113bf9eb3a342ea10e49fc3bd537969147183d006ef9b2919d558c",
+      "octets": 8977
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_chien_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_idle.anim",
+      "sha256": "1d7dd38dcd14cd4caeb6dd18b2803ba61fc235d7c985929ebb65dcc7db334040",
+      "octets": 26224
+    },
+    "tr_mo_chien_marche.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_marche.anim",
+      "sha256": "72ea14370a99ba3e83982c83da4523c0b89762214d2805d1ade4ddcc2103b4ab",
+      "octets": 15594
+    },
+    "tr_mo_chien_course.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_course.anim",
+      "sha256": "5a7b68c8fb4d2ce78d9bf9b2290b6083c2321ff2c50faf7f25dc06b48b326279",
+      "octets": 12930
+    },
+    "ju_mo_jungler.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_jungler.dds",
+      "sha256": "bb451fbbe3413d08f6906e0d879f44a8ebb0572758777d3f0ff221cabc86a0d6",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "jungler_medium_slashing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "tr_mo_jungler.shape"
+    },
+    "legs": {
+      "id_item": "medium_slashing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "medium_slashing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "medium_slashing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "medium_slashing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "medium_slashing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 0.8999999761581421,
+  "jeu_animations": "jungler_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Chien_idle.anim",
+      "duree": 4.0
+    },
+    "marche": {
+      "source": "TR_MO_Chien_marche.anim",
+      "duree": 1.0333333015441895
+    },
+    "course": {
+      "source": "TR_MO_Chien_course.anim",
+      "duree": 0.8333333134651184
+    }
+  },
+  "os": 51,
+  "palette_maillage": 29,
+  "sommets": 774,
+  "triangles": 1074,
+  "materiaux": 1,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 480 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 774,
+    "erreur_max_metres": 0.0009604669538961396,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "torbak.gltf": {
+      "sha256": "cb5374666ad25495d6d2a89cf29cc84eb18e7f4137d328209890d02c78f2a5b3",
+      "octets": 227465
+    },
+    "torbak.bin": {
+      "sha256": "ac644d4eb8cc60f9f28086649cdc2c0884939e9e3e601d8522307eb39c1aee32",
+      "octets": 5815088
+    },
+    "ju_mo_jungler.png": {
+      "sha256": "aa7ec1803e69971c91ba4405977a139b40a1af33d31121d9b9fc65ed307541e6",
+      "octets": 275653
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

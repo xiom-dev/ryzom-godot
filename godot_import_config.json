@@ -1,0 +1,37 @@
+{
+  "import_presets": {
+    "ryzom_mesh": {
+      "compress_mode": 0,
+      "flags": 0,
+      "import_animations": true,
+      "keep_3d_vertices": false,
+      "normal_mode": 1,
+      "position_3d_precision": 0,
+      "scale_factor": 1.0,
+      "transform": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

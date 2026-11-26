@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cc7r53omkhpht"]
+
+[ext_resource type="PackedScene" uid="uid://cav10q7lub4bk" path="res://modeles/ge_newbieland_starting_village.gltf" id="1_u1udq"]
+
+[node name="ge_newbieland_starting_village" unique_id=415055101 instance=ExtResource("1_u1udq")]

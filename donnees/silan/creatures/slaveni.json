@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "cpdfx1.creature",
+  "sheet_id": 8975913,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/slaveni/slaveni.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "ju_mo_sapenslaver.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "JU_MO_sapenslaver.shape",
+      "sha256": "1b7cb3ab88bef613929a0d827323754d32d2ac94e78eda6376c4c39da8da4a7f",
+      "octets": 65542
+    },
+    "ju_mo_sapenslaver.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "JU_MO_sapenslaver.skel",
+      "sha256": "9c56ba77514f5ded36b6b1ecc0268f5b831e1a089b6f8d58f8641cd2538debe9",
+      "octets": 6928
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "ju_mo_sapenslaver_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "JU_MO_sapenslaver_idle.anim",
+      "sha256": "293db70ebd53a7cd89c4b5003f033e594ec9f377a7b4b82af3edf7d0caad73bb",
+      "octets": 19489
+    },
+    "ju_mo_sapenslaver_tronc02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_sapenslaver_tronc02.dds",
+      "sha256": "ffbde1a7af51f8b88520bb71d52ea1e61f391fa6a21bbdc1610aef161a066897",
+      "octets": 5608
+    },
+    "ju_mo_sapenslaver_feuille02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_sapenslaver_feuille02.dds",
+      "sha256": "a1d0e866504b9f26da916988f1618b3070d4047d474a5f0fb9b02b6fe7dfc050",
+      "octets": 43856
+    },
+    "ju_mo_sapenslaver_bibu02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_sapenslaver_bibu02.dds",
+      "sha256": "e7fd5ea1afdbb7640d0d172b641676fb46186375a720ca2c56e8c57ac2476ed6",
+      "octets": 5608
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "sap_enslaver_heavy_blunt_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "JU_MO_sapenslaver.shape"
+    },
+    "legs": {
+      "id_item": "light_blunt_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "light_blunt_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "light_blunt_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "light_blunt_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "light_blunt_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 0.699999988079071,
+  "jeu_animations": "sapenslaver_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "JU_MO_sapenslaver_idle.anim",
+      "duree": 3.0
+    }
+  },
+  "os": 42,
+  "palette_maillage": 27,
+  "sommets": 347,
+  "triangles": 500,
+  "materiaux": 3,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 4,
+    "sommets_par_pose": 347,
+    "erreur_max_metres": 1.0666295104352328e-06,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "slaveni.gltf": {
+      "sha256": "901f3efb6b4f1487c7d12a71cd704521e4cb526406a3aa1f58b89237b5d23dc5",
+      "octets": 76541
+    },
+    "slaveni.bin": {
+      "sha256": "34a099883877d7e7686008814d41b1ea9e98dd5525ca6fe2ec33e6e2cf9a6606",
+      "octets": 1239284
+    },
+    "ju_mo_sapenslaver_tronc02.png": {
+      "sha256": "8182dbbaf38c79561ae7756d81416e9d7ef6c3364fb07fc68ad6a16e087576d6",
+      "octets": 13494
+    },
+    "ju_mo_sapenslaver_feuille02.png": {
+      "sha256": "ad1e14bc28a432417796fe81c22b0206e0388a8f65ab4def3ab8fda063f3b040",
+      "octets": 38154
+    },
+    "ju_mo_sapenslaver_bibu02.png": {
+      "sha256": "9b75d0d63413d6ce11a0d680a80f998d7bdfea96925eee6e624ca799f9d1e02c",
+      "octets": 11955
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

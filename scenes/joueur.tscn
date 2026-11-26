@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/joueur.gd" id="1_script"]
+[ext_resource type="Script" path="res://scripts/personnage.gd" id="2_perso"]
+[ext_resource type="PackedScene" path="res://modeles/personnage.gltf" id="3_modele"]
+[ext_resource type="Script" path="res://scripts/sac.gd" id="4_sac"]
+[ext_resource type="Script" path="res://scripts/combat.gd" id="5_combat"]
+[ext_resource type="Script" path="res://scripts/competences.gd" id="6_comp"]
+
+[sub_resource type="CapsuleShape3D" id="forme_capsule"]
+radius = 0.4
+height = 1.8
+
+[node name="Joueur" type="CharacterBody3D"]
+script = ExtResource("1_script")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("forme_capsule")
+
+[node name="Corps" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+
+[node name="Modele" type="Node3D" parent="Corps"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, -0.9, 0)
+script = ExtResource("2_perso")
+
+[node name="Personnage" parent="Corps/Modele" instance=ExtResource("3_modele")]
+
+[node name="PivotCamera" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="Bras" type="SpringArm3D" parent="PivotCamera"]
+spring_length = 5.0
+margin = 0.2
+
+[node name="Camera" type="Camera3D" parent="PivotCamera/Bras"]
+current = true
+
+[node name="Sac" type="Node" parent="."]
+script = ExtResource("4_sac")
+
+[node name="Competences" type="Node" parent="."]
+script = ExtResource("6_comp")
+
+[node name="Combat" type="Node" parent="."]
+script = ExtResource("5_combat")

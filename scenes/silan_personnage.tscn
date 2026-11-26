@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/silan_creature.tscn" id="1"]
+
+[node name="InspectionPersonnageSilan" instance=ExtResource("1")]
+modele = "res://modeles/silan/personnages/gabarit_zorai/gabarit_zorai.gltf"
+titre = "Gabarit zorai de référence"
+complements_yubo = false
+apercu_saut_complet = true
+fiche_inspection = "res://donnees/silan/personnage_reference.json"
+remarque = "Inspection isolée, sans placement de PNJ ni remplacement du joueur.\nTeintes et reflets à confirmer ; maquillage et morphs du visage à porter."

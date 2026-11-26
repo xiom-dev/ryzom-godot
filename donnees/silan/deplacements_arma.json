@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "chadc1.creature",
+  "scene": "res://modeles/silan/creatures/arma/arma.gltf",
+  "echelle_graphique": 0.800000011920929,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Pachyderme_marche.anim",
+      "sha256": "4cb30b75ded34c5d653b724ee39f936e79091925ff3b8869264de14d8ca03334",
+      "piste": "pos",
+      "duree": 1.3333333730697632,
+      "deplacement_cycle_nel": [
+        -6.295266374162223e-09,
+        -1.2021231382611766,
+        3.714575091962047e-09
+      ],
+      "vitesse_m_s": 0.721273872208888
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Pachyderme_course.anim",
+      "sha256": "5b38ee9d40a429eb91964b06f0999120b5c4b005dec26b5f923c815e1caebae8",
+      "piste": "pos",
+      "duree": 1.0,
+      "deplacement_cycle_nel": [
+        -8.783827070146799e-07,
+        -3.420275926589966,
+        0.0
+      ],
+      "vitesse_m_s": 2.736220782044929
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

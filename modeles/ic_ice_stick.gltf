@@ -1,0 +1,682 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "ryzom_arbres/convertir.py"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ],
+      "extras": {
+        "nel_shape": {
+          "_DefaultPos": [
+            0.0,
+            0.0,
+            -0.37533000111579895
+          ],
+          "_DefaultPivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotEuler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotQuat": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "_DefaultScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "_AnimatedMaterials": {
+            "NelType": "TAnimatedMaterialMap"
+          },
+          "_LightInfos": [],
+          "_IsLightable": true,
+          "_UseLightingLocalAttenuation": false,
+          "_AutoAnim": false,
+          "_DistMax": 1000.0,
+          "_LodCharacterTexture": null,
+          "_CollisionMeshGeneration": "AutoCameraCol",
+          "NelType": "CMesh",
+          "NelName": "ic_ice_stick.shape"
+        },
+        "source": "ic_ice_stick.shape"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "name": "niveau0",
+      "mesh": 0,
+      "extras": {}
+    }
+  ],
+  "meshes": [
+    {
+      "name": "niveau0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 6,
+          "material": 3
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "ic_ice_stick_red",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            150,
+            150,
+            150,
+            255
+          ],
+          "_Diffuse": [
+            150,
+            150,
+            150,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 7.999999523162842,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "ic_ice_stick_red.png",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "ic_ice_stick_star",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            232,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            216,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            3,
+            4,
+            5,
+            5
+          ],
+          "_Shininess": 24.251462936401367,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "ic_ice_stick_star.png",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "zo-flag2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            150,
+            150,
+            150,
+            255
+          ],
+          "_Diffuse": [
+            150,
+            150,
+            150,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 7.999999523162842,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "zo-flag2.png",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "ic_ice_stick_reddeco",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            150,
+            150,
+            150,
+            255
+          ],
+          "_Diffuse": [
+            150,
+            150,
+            150,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 7.999999523162842,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "ic_ice_stick_reddeco.png",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "./_textures/zo-flag2.png"
+    }
+  ],
+  "samplers": [
+    {}
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 395,
+      "type": "VEC3",
+      "min": [
+        -0.1807544231414795,
+        -0.363620400428772,
+        -0.08578121662139893
+      ],
+      "max": [
+        0.1807544231414795,
+        1.9282183647155762,
+        0.08578135073184967
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 395,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 395,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 96,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5125,
+      "count": 456,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5125,
+      "count": 384,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 96,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4740,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4740,
+      "byteLength": 4740,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9480,
+      "byteLength": 3160,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12640,
+      "byteLength": 384,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13024,
+      "byteLength": 1824,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14848,
+      "byteLength": 1536,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16384,
+      "byteLength": 384,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "ic_ice_stick.bin",
+      "byteLength": 16768
+    }
+  ]
+}

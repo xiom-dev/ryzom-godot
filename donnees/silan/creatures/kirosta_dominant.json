@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "ckffx7.creature",
+  "sheet_id": 8974889,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/kirosta_dominant/kirosta_dominant.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_kitinega_boss.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "TR_MO_Kitinega_Boss.shape",
+      "sha256": "403a47c818a3a04b2fc7e719c09cba66f391fdcc1bfcd5260b025177adad74ba",
+      "octets": 178086
+    },
+    "tr_mo_kitinega.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "tr_mo_Kitinega.skel",
+      "sha256": "5283836d8eb3185223ab16f22f7f202dd5975fba17a147035ed50645b59acd72",
+      "octets": 11228
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_kitin_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_Idle.anim",
+      "sha256": "261515c46d9af4399ec9973b1f498b46be2b1637c5bb9d503826ac82d9f112c4",
+      "octets": 15609
+    },
+    "tr_mo_kitin_walk.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_Walk.anim",
+      "sha256": "4c91cd52e5db568c0c6eb79a97792afa2df79359b0170f83fdb0d6c1a8ac0d3e",
+      "octets": 15857
+    },
+    "tr_mo_kitin_run.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_Run.anim",
+      "sha256": "5ea1dd59833d93b6cbab0c83f899bd162f0a5248ad6a3d598723575fdf8fbc3f",
+      "octets": 12471
+    },
+    "fy_mo_kitiniga_boss.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fy_mo_kitiniga_boss.dds",
+      "sha256": "25698e44f369b2020d29578dedb73af656029711102ade10007f8495066c69f2",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "boss_kitinega_heavy_slashing_piercing_chest.item",
+      "texture": 4,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "TR_MO_Kitinega_Boss.shape"
+    },
+    "legs": {
+      "id_item": "heavy_slashing_piercing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "heavy_slashing_piercing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "heavy_slashing_piercing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "heavy_slashing_piercing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "heavy_slashing_piercing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 2.0,
+  "jeu_animations": "kitinega_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Kitin_Idle.anim",
+      "duree": 2.6666667461395264
+    },
+    "marche": {
+      "source": "TR_MO_Kitin_Walk.anim",
+      "duree": 1.0
+    },
+    "course": {
+      "source": "TR_MO_Kitin_Run.anim",
+      "duree": 0.6000000238418579
+    }
+  },
+  "os": 64,
+  "palette_maillage": 36,
+  "sommets": 887,
+  "triangles": 1710,
+  "materiaux": 1,
+  "texture_variante": 4,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 887,
+    "erreur_max_metres": 0.000216794612244446,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "kirosta_dominant.gltf": {
+      "sha256": "6d25b63dab1178b47f48ffafa1666413a394181e45a425f91311858dab644e75",
+      "octets": 282786
+    },
+    "kirosta_dominant.bin": {
+      "sha256": "5282dc8557cebfac6c894ef4f0f9fb5d2cc1dd9cdaed41b49e287d898484082c",
+      "octets": 2697256
+    },
+    "fy_mo_kitiniga_boss.png": {
+      "sha256": "f7f87a5704efa8689af3fa039ea7f15a7c21c65dd0a9e7df8df1dc53d3c19b29",
+      "octets": 497746
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

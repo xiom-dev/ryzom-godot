@@ -1,0 +1,5 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/silan_jeu.tscn" id="1_monde"]
+
+[node name="Silan" instance=ExtResource("1_monde")]

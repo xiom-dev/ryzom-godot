@@ -1,0 +1,268 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "ryzom_arbres/convertir.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ],
+   "extras": {
+    "nel_shape": {
+     "_DefaultPos": [
+      0.0,
+      -4.656612873077393e-10,
+      0.0
+     ],
+     "_DefaultPivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "_DefaultRotEuler": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "_DefaultRotQuat": [
+      -2.6692537957728746e-08,
+      -0.7071068286895752,
+      2.6692539734085585e-08,
+      -0.7071067690849304
+     ],
+     "_DefaultScale": [
+      0.02592339739203453,
+      0.019996225833892822,
+      0.019996225833892822
+     ],
+     "_AnimatedMaterials": {
+      "NelType": "TAnimatedMaterialMap"
+     },
+     "_LightInfos": [],
+     "_IsLightable": true,
+     "_UseLightingLocalAttenuation": false,
+     "_AutoAnim": false,
+     "_DistMax": 1000.0,
+     "_LodCharacterTexture": null,
+     "_CollisionMeshGeneration": "AutoCameraCol",
+     "NelType": "CMesh",
+     "NelName": "anlor_weapon01.shape"
+    },
+    "source": "anlor_weapon01.shape"
+   }
+  }
+ ],
+ "nodes": [
+  {
+   "name": "niveau0",
+   "mesh": 0,
+   "extras": {}
+  }
+ ],
+ "meshes": [
+  {
+   "name": "niveau0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "scythe_tex",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Normal",
+     "_Flags": 20,
+     "_SrcBlend": "srcalpha",
+     "_DstBlend": "invsrcalpha",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      204,
+      204,
+      204,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Diffuse": [
+      204,
+      204,
+      204,
+      255
+     ],
+     "_Specular": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "_Shininess": 38.431373596191406,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileName": "scythe_tex.png",
+       "_AllowDegradation": true,
+       "NelType": "CTextureFile"
+      },
+      null,
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  }
+ ],
+ "textures": [],
+ "images": [],
+ "samplers": [
+  {}
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1659,
+   "type": "VEC3",
+   "min": [
+    -86.0266342163086,
+    -11.464615821838379,
+    -60.32514572143555
+   ],
+   "max": [
+    39.81356430053711,
+    11.432653427124023,
+    12.393240928649902
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 1659,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 1659,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 1659,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 19908,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 19908,
+   "byteLength": 19908,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 39816,
+   "byteLength": 13272,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 53088,
+   "byteLength": 6636,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "anlor_weapon01.bin",
+   "byteLength": 59724
+  }
+ ]
+}

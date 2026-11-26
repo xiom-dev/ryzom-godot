@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "textures": [
+  {
+   "nom": "waterenvmap.png",
+   "dds": "waterenvmap.dds",
+   "archive": "tryker_maps.bnp",
+   "octets": 349680,
+   "sha256_dds": "2caa97862f0430a7ae58b902a4ba4c79837414361aeaf7cbef537036305f432b",
+   "largeur": 512,
+   "hauteur": 512,
+   "groupe": "lac"
+  },
+  {
+   "nom": "water_night_envmap.png",
+   "dds": "water_night_envmap.dds",
+   "archive": "tryker_maps.bnp",
+   "octets": 349680,
+   "sha256_dds": "92bd34b070d750c64e6d7754ea6efeb953c04d677c8a65a925e486baffa0129b",
+   "largeur": 512,
+   "hauteur": 512,
+   "groupe": "lac"
+  },
+  {
+   "nom": "waterunderenvmap.png",
+   "dds": "waterunderenvmap.dds",
+   "archive": "tryker_maps.bnp",
+   "octets": 349680,
+   "sha256_dds": "3687e26915c36ebd5582bf1b059d476aa40d03ed95addf835119a25aa961dc00",
+   "largeur": 512,
+   "hauteur": 512,
+   "groupe": "lac"
+  },
+  {
+   "nom": "waterbump.png",
+   "dds": "waterbump.dds",
+   "archive": "tryker_maps.bnp",
+   "octets": 174904,
+   "sha256_dds": "b59283527aaadbb02914fb830723270fe69ee56b2bf942c6fbeb17309d68477b",
+   "largeur": 512,
+   "hauteur": 512,
+   "groupe": "lac"
+  },
+  {
+   "nom": "waterdisplace.png",
+   "dds": "waterdisplace.dds",
+   "archive": "tryker_maps.bnp",
+   "octets": 87536,
+   "sha256_dds": "78fe7ce25323091034a7dea4bedcf4568b9fe91c4e8e769ad51cda2122ed567a",
+   "largeur": 256,
+   "hauteur": 256,
+   "groupe": "commun"
+  },
+  {
+   "nom": "ju_mares_envmap_day.png",
+   "dds": "ju_mares_envmap_day.dds",
+   "archive": "jungle_maps.bnp",
+   "octets": 87536,
+   "sha256_dds": "af9ecaa709d8142d457db737ba6f1432519faf4d73101f970e91afccf864fe77",
+   "largeur": 256,
+   "hauteur": 256,
+   "groupe": "mare"
+  },
+  {
+   "nom": "ju_mares_envmap_night.png",
+   "dds": "ju_mares_envmap_night.dds",
+   "archive": "jungle_maps.bnp",
+   "octets": 87536,
+   "sha256_dds": "488de68f0a397dfd200178a65d0a01a665b14df4b4a53aec47cad2d0e1339e40",
+   "largeur": 256,
+   "hauteur": 256,
+   "groupe": "mare"
+  },
+  {
+   "nom": "watermaraisunderenvmap.png",
+   "dds": "watermaraisunderenvmap.dds",
+   "archive": "tryker_maps.bnp",
+   "octets": 87536,
+   "sha256_dds": "f71c558d059915d84250c17a1fa893caf3e8c8a3cddac1a1ada009af51788c92",
+   "largeur": 256,
+   "hauteur": 256,
+   "groupe": "mare"
+  },
+  {
+   "nom": "ju_mares_bump.png",
+   "dds": "ju_mares_bump.dds",
+   "archive": "jungle_maps.bnp",
+   "octets": 174904,
+   "sha256_dds": "e63482c771ff2d1a4c22c5fefa6e33bc1ef741d8f7723bff2d6d8d31b763c2cc",
+   "largeur": 512,
+   "hauteur": 512,
+   "groupe": "mare"
+  }
+ ]
+}

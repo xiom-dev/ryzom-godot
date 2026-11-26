@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "ckjfx4.creature",
+  "scene": "res://modeles/silan/creatures/kipesta/kipesta.gltf",
+  "echelle_graphique": 1.2999999523162842,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_volant_vol.anim",
+      "sha256": "a3238ccf643b2673510ccae3070a56f9ce0c41b520764351f86d05a60534d933",
+      "piste": "pos",
+      "duree": 1.9666666984558105,
+      "deplacement_cycle_nel": [
+        7.428006530696418e-08,
+        -17.500105049193014,
+        3.729984143774345e-08
+      ],
+      "vitesse_m_s": 11.567865438177122
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_volant_vol_rapide.anim",
+      "sha256": "1eba252499a1b6c5e1fe557566c4994cba62fa420e21d397861a0ec69bfe92b7",
+      "piste": "pos",
+      "duree": 1.9666666984558105,
+      "deplacement_cycle_nel": [
+        0.0,
+        -54.00010182819254,
+        9.404974976590097e-08
+      ],
+      "vitesse_m_s": 35.694980678141654
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

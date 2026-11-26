@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "chdfa1.creature",
+  "scene": "res://modeles/silan/creatures/chdfa1/chdfa1.gltf",
+  "echelle_graphique": 1.2999999523162842,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_marche.anim",
+      "sha256": "4467792347a6dc8698808614d307a66a5e4b0c00244577cd7b973e5640037fa0",
+      "piste": "pos",
+      "duree": 0.5,
+      "deplacement_cycle_nel": [
+        0.0,
+        -0.5499999595745583,
+        2.894657735730277e-09
+      ],
+      "vitesse_m_s": 1.429999842441768
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_course.anim",
+      "sha256": "adfc3ad5041fbe975f3f3f8357548b93c6a468c9bc2e5f2812cfff64e13bf0ac",
+      "piste": "pos",
+      "duree": 0.5,
+      "deplacement_cycle_nel": [
+        -0.0003804528217187181,
+        -1.7684588566237236,
+        -1.1697815494038366e-09
+      ],
+      "vitesse_m_s": 4.59799296497035
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

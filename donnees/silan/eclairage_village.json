@@ -1,0 +1,6707 @@
+{
+  "version": 1,
+  "source_gltf": "res://modeles/silan/ge_newbieland_starting_village.gltf",
+  "sha256_gltf": "25178b1bf78e0cc900f306b95cfd03bd881fb0e42b024f75e6451d755e39633e",
+  "source_regle_uv": "https://github.com/ryzom/ryzomcore/blob/core4/nel/include/nel/3d/material.h",
+  "uv_diffuse": 0,
+  "uv_lightmap": 1,
+  "materiaux": {
+    "g_caissebonus": {
+      "index_gltf": 0,
+      "diffuse": "res://modeles/silan/textures/g_caissebonus.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_cordecaisse": {
+      "index_gltf": 1,
+      "diffuse": "res://modeles/silan/textures/g_cordecaisse.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": true,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_caissebonus#2": {
+      "index_gltf": 2,
+      "diffuse": "res://modeles/silan/textures/g_caissebonus.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_caissebonus#3": {
+      "index_gltf": 3,
+      "diffuse": "res://modeles/silan/textures/g_caissebonus.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_cordecaisse#4": {
+      "index_gltf": 4,
+      "diffuse": "res://modeles/silan/textures/g_cordecaisse.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": true,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_caissebonus#5": {
+      "index_gltf": 5,
+      "diffuse": "res://modeles/silan/textures/g_caissebonus.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_caissebonus#6": {
+      "index_gltf": 6,
+      "diffuse": "res://modeles/silan/textures/g_caissebonus.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_cordecaisse#7": {
+      "index_gltf": 7,
+      "diffuse": "res://modeles/silan/textures/g_cordecaisse.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": true,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tonneau": {
+      "index_gltf": 8,
+      "diffuse": "res://modeles/silan/textures/g_tonneau.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_boisbarriere": {
+      "index_gltf": 9,
+      "diffuse": "res://modeles/silan/textures/g_boisbarriere.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": true,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_cuirbarriere": {
+      "index_gltf": 10,
+      "diffuse": "res://modeles/silan/textures/g_cuirbarriere.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_centretronc": {
+      "index_gltf": 11,
+      "diffuse": "res://modeles/silan/textures/g_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tower2": {
+      "index_gltf": 12,
+      "diffuse": "res://modeles/silan/textures/g_tower2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur3": {
+      "index_gltf": 14,
+      "diffuse": "res://modeles/silan/textures/g_mur3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre": {
+      "index_gltf": 16,
+      "diffuse": "res://modeles/silan/textures/g_poutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre2": {
+      "index_gltf": 17,
+      "diffuse": "res://modeles/silan/textures/g_poutre2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_sole-type2": {
+      "index_gltf": 19,
+      "diffuse": "res://modeles/silan/textures/g_sole-type2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur4": {
+      "index_gltf": 21,
+      "diffuse": "res://modeles/silan/textures/g_mur4.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "tr_centretronc": {
+      "index_gltf": 22,
+      "diffuse": "res://modeles/silan/textures/tr_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tower2#29": {
+      "index_gltf": 29,
+      "diffuse": "res://modeles/silan/textures/g_tower2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre#30": {
+      "index_gltf": 30,
+      "diffuse": "res://modeles/silan/textures/g_poutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre2#31": {
+      "index_gltf": 31,
+      "diffuse": "res://modeles/silan/textures/g_poutre2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur3#32": {
+      "index_gltf": 32,
+      "diffuse": "res://modeles/silan/textures/g_mur3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_sole-type2#33": {
+      "index_gltf": 33,
+      "diffuse": "res://modeles/silan/textures/g_sole-type2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_plafondtype2": {
+      "index_gltf": 34,
+      "diffuse": "res://modeles/silan/textures/g_plafondtype2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur4#35": {
+      "index_gltf": 35,
+      "diffuse": "res://modeles/silan/textures/g_mur4.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_rondelle": {
+      "index_gltf": 36,
+      "diffuse": "res://modeles/silan/textures/g_rondelle.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_centretronc#37": {
+      "index_gltf": 37,
+      "diffuse": "res://modeles/silan/textures/g_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tower2#38": {
+      "index_gltf": 38,
+      "diffuse": "res://modeles/silan/textures/g_tower2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre#39": {
+      "index_gltf": 39,
+      "diffuse": "res://modeles/silan/textures/g_poutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur3#40": {
+      "index_gltf": 40,
+      "diffuse": "res://modeles/silan/textures/g_mur3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_sole-type2#41": {
+      "index_gltf": 41,
+      "diffuse": "res://modeles/silan/textures/g_sole-type2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_plafondtype2#42": {
+      "index_gltf": 42,
+      "diffuse": "res://modeles/silan/textures/g_plafondtype2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur4#43": {
+      "index_gltf": 43,
+      "diffuse": "res://modeles/silan/textures/g_mur4.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_rondelle#44": {
+      "index_gltf": 44,
+      "diffuse": "res://modeles/silan/textures/g_rondelle.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "tr_centretronc#45": {
+      "index_gltf": 45,
+      "diffuse": "res://modeles/silan/textures/tr_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_porte": {
+      "index_gltf": 46,
+      "diffuse": "res://modeles/silan/textures/g_porte.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tower2#47": {
+      "index_gltf": 47,
+      "diffuse": "res://modeles/silan/textures/g_tower2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_toit": {
+      "index_gltf": 48,
+      "diffuse": "res://modeles/silan/textures/g_toit.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase2": {
+      "index_gltf": 49,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase3": {
+      "index_gltf": 50,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre#51": {
+      "index_gltf": 51,
+      "diffuse": "res://modeles/silan/textures/g_poutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre2#52": {
+      "index_gltf": 52,
+      "diffuse": "res://modeles/silan/textures/g_poutre2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase1": {
+      "index_gltf": 53,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase1.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_sole-type2#54": {
+      "index_gltf": 54,
+      "diffuse": "res://modeles/silan/textures/g_sole-type2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur4#55": {
+      "index_gltf": 55,
+      "diffuse": "res://modeles/silan/textures/g_mur4.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_rondelle#56": {
+      "index_gltf": 56,
+      "diffuse": "res://modeles/silan/textures/g_rondelle.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_centretronc#57": {
+      "index_gltf": 57,
+      "diffuse": "res://modeles/silan/textures/g_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_lientoit": {
+      "index_gltf": 58,
+      "diffuse": "res://modeles/silan/textures/g_lientoit.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre#60": {
+      "index_gltf": 60,
+      "diffuse": "res://modeles/silan/textures/g_poutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_centretronc#61": {
+      "index_gltf": 61,
+      "diffuse": "res://modeles/silan/textures/g_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_os_noir": {
+      "index_gltf": 63,
+      "diffuse": "res://modeles/silan/textures/g_os_noir.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_cordecaisse#64": {
+      "index_gltf": 64,
+      "diffuse": "res://modeles/silan/textures/g_cordecaisse.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tower2#65": {
+      "index_gltf": 65,
+      "diffuse": "res://modeles/silan/textures/g_tower2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase4": {
+      "index_gltf": 66,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase4.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase2#67": {
+      "index_gltf": 67,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase3#68": {
+      "index_gltf": 68,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre#69": {
+      "index_gltf": 69,
+      "diffuse": "res://modeles/silan/textures/g_poutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre2#70": {
+      "index_gltf": 70,
+      "diffuse": "res://modeles/silan/textures/g_poutre2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase1#71": {
+      "index_gltf": 71,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase1.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur3#72": {
+      "index_gltf": 72,
+      "diffuse": "res://modeles/silan/textures/g_mur3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_sole-type2#73": {
+      "index_gltf": 73,
+      "diffuse": "res://modeles/silan/textures/g_sole-type2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_plafondtype2#74": {
+      "index_gltf": 74,
+      "diffuse": "res://modeles/silan/textures/g_plafondtype2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur4#75": {
+      "index_gltf": 75,
+      "diffuse": "res://modeles/silan/textures/g_mur4.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_rondelle#76": {
+      "index_gltf": 76,
+      "diffuse": "res://modeles/silan/textures/g_rondelle.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "tr_centretronc#77": {
+      "index_gltf": 77,
+      "diffuse": "res://modeles/silan/textures/tr_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tower": {
+      "index_gltf": 78,
+      "diffuse": "res://modeles/silan/textures/g_tower.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_fenetre_neutre": {
+      "index_gltf": 79,
+      "diffuse": "res://modeles/silan/textures/g_fenetre_neutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_boisbarriere#80": {
+      "index_gltf": 80,
+      "diffuse": "res://modeles/silan/textures/g_boisbarriere.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": true,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_cuirbarriere#81": {
+      "index_gltf": 81,
+      "diffuse": "res://modeles/silan/textures/g_cuirbarriere.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_centretronc#82": {
+      "index_gltf": 82,
+      "diffuse": "res://modeles/silan/textures/g_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_tower2#83": {
+      "index_gltf": 83,
+      "diffuse": "res://modeles/silan/textures/g_tower2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_toit#84": {
+      "index_gltf": 84,
+      "diffuse": "res://modeles/silan/textures/g_toit.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase2#85": {
+      "index_gltf": 85,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase3#86": {
+      "index_gltf": 86,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre#87": {
+      "index_gltf": 87,
+      "diffuse": "res://modeles/silan/textures/g_poutre.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_poutre2#88": {
+      "index_gltf": 88,
+      "diffuse": "res://modeles/silan/textures/g_poutre2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_maisonbase1#89": {
+      "index_gltf": 89,
+      "diffuse": "res://modeles/silan/textures/g_maisonbase1.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur3#90": {
+      "index_gltf": 90,
+      "diffuse": "res://modeles/silan/textures/g_mur3.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_sole-type2#91": {
+      "index_gltf": 91,
+      "diffuse": "res://modeles/silan/textures/g_sole-type2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_plafondtype2#92": {
+      "index_gltf": 92,
+      "diffuse": "res://modeles/silan/textures/g_plafondtype2.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur4#93": {
+      "index_gltf": 93,
+      "diffuse": "res://modeles/silan/textures/g_mur4.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_rondelle#94": {
+      "index_gltf": 94,
+      "diffuse": "res://modeles/silan/textures/g_rondelle.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_centretronc#95": {
+      "index_gltf": 95,
+      "diffuse": "res://modeles/silan/textures/g_centretronc.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_mur1": {
+      "index_gltf": 96,
+      "diffuse": "res://modeles/silan/textures/g_mur1.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_paille": {
+      "index_gltf": 97,
+      "diffuse": "res://modeles/silan/textures/g_paille.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_brindille": {
+      "index_gltf": 98,
+      "diffuse": "res://modeles/silan/textures/g_brindille.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": true,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_lientoit#99": {
+      "index_gltf": 99,
+      "diffuse": "res://modeles/silan/textures/g_lientoit.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_os_noir#102": {
+      "index_gltf": 102,
+      "diffuse": "res://modeles/silan/textures/g_os_noir.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_cordecaisse#103": {
+      "index_gltf": 103,
+      "diffuse": "res://modeles/silan/textures/g_cordecaisse.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    },
+    "g_porte#104": {
+      "index_gltf": 104,
+      "diffuse": "res://modeles/silan/textures/g_porte.png",
+      "lightmaps": [
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+        "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png"
+      ],
+      "facteurs": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "lmc_ambient": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "lmc_diffuse": [
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "gain": 1.0,
+      "double_face": false,
+      "alpha_test": false,
+      "seuil_alpha": 0.5,
+      "uv_diffuse": 0,
+      "uv_lightmap": 1
+    }
+  },
+  "textures": {
+    "zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.tga": {
+      "texture": "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.png",
+      "archive": "jungle_lightmaps.bnp",
+      "entree": "zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_0.tga",
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256_tga": "e70e1e5171647ac9ef2fd5cb814c82df3c5ea2108c6599ceb1dbbc375891fa28",
+      "sha256_png": "cc3f0d745ddc1a5bb6f7efc4acc1caccd3f14e11a161fb61f2a2a1bc4493fe29"
+    },
+    "zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.tga": {
+      "texture": "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.png",
+      "archive": "jungle_lightmaps.bnp",
+      "entree": "zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_1.tga",
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256_tga": "2a787c0012f5aa7b3f385230d70e7f40ff4cd2b0df15614dc04fb08d02b31d6e",
+      "sha256_png": "88f563f8aa9a0485f8008e68a6b2f83b3dc6b54585db18d29040613ea3c521ce"
+    },
+    "zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.tga": {
+      "texture": "res://modeles/silan/lightmaps/zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.png",
+      "archive": "jungle_lightmaps.bnp",
+      "entree": "zonematerial-foret-start_village_newbieland_ge_newbieland_starting_village_2.tga",
+      "dimensions": [
+        512,
+        512
+      ],
+      "sha256_tga": "afee4e12643846fe87a45da8dfd89a5533db9ebb2fe8095f13c0d69c428d097f",
+      "sha256_png": "a15ba6b246d59fef268fe6e8938aed7655149a9bdca2f86b32b918c4729dd73e"
+    }
+  },
+  "visibilite_materiaux": {
+    "g_caissebonus": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_cordecaisse": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_caissebonus#2": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_caissebonus#3": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_cordecaisse#4": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_caissebonus#5": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_caissebonus#6": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_cordecaisse#7": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tonneau": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_boisbarriere": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_cuirbarriere": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_centretronc": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tower2": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_grille_metal": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur3": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tuyau": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre2": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_boule_metal": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sole-type2": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_metal_grille2_feux": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur4": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "tr_centretronc": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_boule_metal2": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_gaine_tuyau": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tiboule_metal": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_metal_bombone": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_plaque_metal": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_boule_metal4": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Specular",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tower2#29": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre#30": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre2#31": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur3#32": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sole-type2#33": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_plafondtype2": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur4#35": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_rondelle": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_centretronc#37": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tower2#38": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre#39": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur3#40": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sole-type2#41": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_plafondtype2#42": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur4#43": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_rondelle#44": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "tr_centretronc#45": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_porte": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tower2#47": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_toit": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase2": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase3": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre#51": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre2#52": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase1": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sole-type2#54": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur4#55": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_rondelle#56": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_centretronc#57": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_lientoit": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sol-écurie": {
+      "mode_alpha": "BLEND",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Normal",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre#60": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_centretronc#61": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_lampe_os_noir": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Normal",
+      "culling": "conserver le materiau importe"
+    },
+    "g_os_noir": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_cordecaisse#64": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tower2#65": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase4": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase2#67": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase3#68": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre#69": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre2#70": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase1#71": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur3#72": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sole-type2#73": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_plafondtype2#74": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur4#75": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_rondelle#76": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "tr_centretronc#77": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tower": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_fenetre_neutre": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_boisbarriere#80": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_cuirbarriere#81": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_centretronc#82": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_tower2#83": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_toit#84": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase2#85": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase3#86": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre#87": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_poutre2#88": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_maisonbase1#89": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur3#90": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sole-type2#91": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_plafondtype2#92": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur4#93": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_rondelle#94": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_centretronc#95": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_mur1": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_paille": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_brindille": {
+      "mode_alpha": "MASK",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_lientoit#99": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_sol-écurie#100": {
+      "mode_alpha": "BLEND",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Normal",
+      "culling": "conserver le materiau importe"
+    },
+    "g_lampe_os_noir#101": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "Normal",
+      "culling": "conserver le materiau importe"
+    },
+    "g_os_noir#102": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_cordecaisse#103": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    },
+    "g_porte#104": {
+      "mode_alpha": "OPAQUE",
+      "seuil_alpha": 0.5,
+      "shader_nel": "LightMap",
+      "culling": "conserver le materiau importe"
+    }
+  },
+  "groupes_lumiere_source": [
+    {
+      "groupe": 1,
+      "animation": "",
+      "etages": [
+        0
+      ]
+    },
+    {
+      "groupe": 2,
+      "animation": "",
+      "etages": [
+        1
+      ]
+    },
+    {
+      "groupe": 0,
+      "animation": "",
+      "etages": [
+        2
+      ]
+    }
+  ],
+  "limite": "Facteurs serialises fixes ; animation des groupes de lumiere et cycle jour/nuit non portes."
+}

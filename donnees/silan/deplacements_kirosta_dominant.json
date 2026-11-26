@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "ckffx7.creature",
+  "scene": "res://modeles/silan/creatures/kirosta_dominant/kirosta_dominant.gltf",
+  "echelle_graphique": 2.0,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_Walk.anim",
+      "sha256": "4c91cd52e5db568c0c6eb79a97792afa2df79359b0170f83fdb0d6c1a8ac0d3e",
+      "piste": "pos",
+      "duree": 1.0,
+      "deplacement_cycle_nel": [
+        0.0,
+        -3.2999999632593244,
+        0.0
+      ],
+      "vitesse_m_s": 6.599999926518649
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Kitin_Run.anim",
+      "sha256": "5ea1dd59833d93b6cbab0c83f899bd162f0a5248ad6a3d598723575fdf8fbc3f",
+      "piste": "pos",
+      "duree": 0.6000000238418579,
+      "deplacement_cycle_nel": [
+        0.0,
+        -6.599999356782146,
+        9.672262990534364e-12
+      ],
+      "vitesse_m_s": 21.99999698173915
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "fiche": "cpefx3.creature",
+  "sheet_id": 8976937,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/cratcha/cratcha.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "fo_carnitree.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "FO_carnitree.shape",
+      "sha256": "8a2594df3ed37c0fa5a0d3683f19c9ac0ae7e9b5c249a44f492a0e44ce7db23f",
+      "octets": 112076
+    },
+    "fo_carnitree.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "FO_carnitree.skel",
+      "sha256": "6a91620c75eac0da990e53223b8fc1d97b133e5ac6dd87e13b368bdcbd66efec",
+      "octets": 5931
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "fo_s3_carnitree_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "FO_S3_carnitree_Idle.anim",
+      "sha256": "c5c9a008a9c509639eade3c3eacef56f5ba9e01ca1b6738ea8aadcdf8239368f",
+      "octets": 19299
+    },
+    "fo_mo_spittingweeds_feuille02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fo_mo_spittingweeds_feuille02.dds",
+      "sha256": "7e49ed5a7f45767cd168b7cfca07d448d261b1356c6b49ff853c91f39d65ffb3",
+      "octets": 43856
+    },
+    "fo_mo_spittingweeds_tronc02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fo_mo_spittingweeds_tronc02.dds",
+      "sha256": "ab2619e43af885ecd5561a90c7b6d5fb3c2528c09c572e023f5fc21ef1b4d18a",
+      "octets": 5608
+    },
+    "fo_mo_spittingweeds_pointes02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fo_mo_spittingweeds_pointes02.dds",
+      "sha256": "206031fb0f444bfaf9d30f9cf50f8220f609ae7114de0653469e686b88be0dd2",
+      "octets": 22032
+    },
+    "fo_mo_spittingweeds_fruit02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fo_mo_spittingweeds_fruit02.dds",
+      "sha256": "6b1d5c0cfcefb56c381041fed856cc864706cb6ece872cb7a183ce2b5e1554e7",
+      "octets": 11088
+    },
+    "fo_mo_spittingweeds_tete02.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fo_mo_spittingweeds_tete02.dds",
+      "sha256": "a2cffebb8e55085cf01bb29bc7495128dd646150434f72f1d34f6cd6f0eb5349",
+      "octets": 87536
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "spitting_weeds_heavy_blunt_slashing_piercing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "FO_carnitree.shape"
+    },
+    "legs": {
+      "id_item": "heavy_blunt_piercing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "heavy_blunt_piercing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "heavy_blunt_piercing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "heavy_blunt_piercing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "heavy_blunt_piercing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 1.0,
+  "jeu_animations": "carnitree_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "FO_S3_carnitree_Idle.anim",
+      "duree": 6.0
+    }
+  },
+  "os": 35,
+  "palette_maillage": 24,
+  "sommets": 620,
+  "triangles": 824,
+  "materiaux": 5,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 4,
+    "sommets_par_pose": 620,
+    "erreur_max_metres": 3.992706426203177e-06,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "cratcha.gltf": {
+      "sha256": "39ef9bcf74913f3c76a54cf8d6008c47003ea42bf3d5c6f454b14e7a5411337a",
+      "octets": 69937
+    },
+    "cratcha.bin": {
+      "sha256": "aa007b072b2f9fc007025fffedb9252f51de039db3d4623a9b5ace10dbc80dea",
+      "octets": 2065068
+    },
+    "fo_mo_spittingweeds_feuille02.png": {
+      "sha256": "d72b800e828cd7cbd6ed795acbb04deeaf61958ab7c909d8ed15f0ad0aa6d854",
+      "octets": 38218
+    },
+    "fo_mo_spittingweeds_tronc02.png": {
+      "sha256": "450267c2029823348e36b860337b16f2ce31aa30af6d2a85c915592a58f74c94",
+      "octets": 12876
+    },
+    "fo_mo_spittingweeds_pointes02.png": {
+      "sha256": "f68f2cc1ae3aedbd2c4bad19a0b82353af841e9a2d52fc61a713519b64cb6451",
+      "octets": 17158
+    },
+    "fo_mo_spittingweeds_fruit02.png": {
+      "sha256": "4ce44ec5bfec6ac2fa0afd2ade05cc94f844a3018720167646f9ecc87ab78ab9",
+      "octets": 16291
+    },
+    "fo_mo_spittingweeds_tete02.png": {
+      "sha256": "7f55d855983156b9bd68bcf2d226e5531200f516084653b22d687ae7629b4930",
+      "octets": 132101
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

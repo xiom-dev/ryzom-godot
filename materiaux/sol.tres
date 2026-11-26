@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/sol.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://textures/herbe/leafy_grass_diff_1k.jpg" id="2_hc"]
+[ext_resource type="Texture2D" path="res://textures/herbe/leafy_grass_nor_gl_1k.jpg" id="3_hr"]
+[ext_resource type="Texture2D" path="res://textures/herbe/leafy_grass_arm_1k.jpg" id="4_ha"]
+[ext_resource type="Texture2D" path="res://textures/sable/coast_sand_01_diff_1k.jpg" id="5_sc"]
+[ext_resource type="Texture2D" path="res://textures/sable/coast_sand_01_nor_gl_1k.jpg" id="6_sr"]
+[ext_resource type="Texture2D" path="res://textures/sable/coast_sand_01_arm_1k.jpg" id="7_sa"]
+[ext_resource type="Texture2D" path="res://textures/roche/rock_face_03_diff_1k.jpg" id="8_rc"]
+[ext_resource type="Texture2D" path="res://textures/roche/rock_face_03_nor_gl_1k.jpg" id="9_rr"]
+[ext_resource type="Texture2D" path="res://textures/roche/rock_face_03_arm_1k.jpg" id="10_ra"]
+
+[resource]
+shader = ExtResource("1_shader")
+shader_parameter/herbe_couleur = ExtResource("2_hc")
+shader_parameter/herbe_relief = ExtResource("3_hr")
+shader_parameter/herbe_arm = ExtResource("4_ha")
+shader_parameter/sable_couleur = ExtResource("5_sc")
+shader_parameter/sable_relief = ExtResource("6_sr")
+shader_parameter/sable_arm = ExtResource("7_sa")
+shader_parameter/roche_couleur = ExtResource("8_rc")
+shader_parameter/roche_relief = ExtResource("9_rr")
+shader_parameter/roche_arm = ExtResource("10_ra")

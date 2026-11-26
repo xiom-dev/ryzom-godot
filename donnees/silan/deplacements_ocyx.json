@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "cclfx3.creature",
+  "scene": "res://modeles/silan/creatures/ocyx/ocyx.gltf",
+  "echelle_graphique": 0.949999988079071,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_marche.anim",
+      "sha256": "698d6f19ec692d919a24ae224c763cbd9e181bca1953155c8e5641011bcb2c14",
+      "piste": "pos",
+      "duree": 1.0666667222976685,
+      "deplacement_cycle_nel": [
+        0.0,
+        -3.3193768858909607,
+        -0.00027310848236083984
+      ],
+      "vitesse_m_s": 2.9563198477156143
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_course.anim",
+      "sha256": "5a4898b950d27e991d66d9918283be68e830b8d4f7b7ab87ea6e155b4892f3cc",
+      "piste": "pos",
+      "duree": 0.6000000238418579,
+      "deplacement_cycle_nel": [
+        0.0,
+        -6.091875478616419,
+        0.00045907531663935686
+      ],
+      "vitesse_m_s": 9.645469003498137
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

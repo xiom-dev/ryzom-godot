@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "chcfa1.creature",
+  "scene": "res://modeles/silan/creatures/capryni/capryni.gltf",
+  "echelle_graphique": 0.800000011920929,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Coureur_trot.anim",
+      "sha256": "1b50fa894db7b01659c18275bf37f24223c387ffd10e36101fd7789d92aba963",
+      "piste": "pos",
+      "duree": 1.0,
+      "deplacement_cycle_nel": [
+        -2.3874235921539366e-12,
+        -3.2877498865127563,
+        0.00031876564025878906
+      ],
+      "vitesse_m_s": 2.630199948403238
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Coureur_gallop.anim",
+      "sha256": "1c5db3aa7e02edb625a7d9e42f9418189ae564cb414198e2c29f457447c0f488",
+      "piste": "pos",
+      "duree": 0.5666666626930237,
+      "deplacement_cycle_nel": [
+        0.0,
+        -6.092656910419464,
+        0.0
+      ],
+      "vitesse_m_s": 8.601398179666917
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/inspection_camp_silan.gd" id="1_camp"]
+[ext_resource type="Script" path="res://scripts/vue_silan.gd" id="2_vue"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ciel_materiau"]
+sky_top_color = Color(0.25, 0.48, 0.72, 1)
+sky_horizon_color = Color(0.75, 0.83, 0.9, 1)
+ground_bottom_color = Color(0.2, 0.24, 0.18, 1)
+ground_horizon_color = Color(0.75, 0.83, 0.9, 1)
+
+[sub_resource type="Sky" id="ciel"]
+sky_material = SubResource("ciel_materiau")
+
+[sub_resource type="Environment" id="ambiance"]
+background_mode = 2
+sky = SubResource("ciel")
+ambient_light_source = 3
+ambient_light_color = Color(0.82, 0.88, 1, 1)
+ambient_light_energy = 0.6
+tonemap_mode = 2
+
+[node name="InspectionCampSilan" type="Node3D"]
+script = ExtResource("1_camp")
+
+[node name="Ambiance" type="WorldEnvironment" parent="."]
+environment = SubResource("ambiance")
+
+[node name="Soleil" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-50, -35, 0)
+light_color = Color(1, 0.94, 0.83, 1)
+light_energy = 1.2
+shadow_enabled = true
+directional_shadow_max_distance = 250.0
+
+[node name="IleDepart" type="Node3D" parent="."]
+
+[node name="Vue" type="Camera3D" parent="."]
+script = ExtResource("2_vue")
+current = true
+near = 0.05
+far = 2000.0
+
+[node name="Aide" type="CanvasLayer" parent="."]
+
+[node name="Texte" type="Label" parent="Aide"]
+offset_left = 20.0
+offset_top = 16.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 18

@@ -1,0 +1,2712 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "ryzom_arbres/convertir.py"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ],
+      "extras": {
+        "nel_shape": {
+          "_DefaultPos": [
+            -7.407037734985352,
+            -0.36573582887649536,
+            0.008540671318769455
+          ],
+          "_DefaultPivot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotEuler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "_DefaultRotQuat": [
+            -0.0,
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "_DefaultScale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "_AnimatedMaterials": {
+            "NelType": "TAnimatedMaterialMap"
+          },
+          "_LightInfos": [],
+          "_IsLightable": true,
+          "_UseLightingLocalAttenuation": false,
+          "_AutoAnim": false,
+          "_DistMax": 1000.0,
+          "_LodCharacterTexture": null,
+          "_CollisionMeshGeneration": "AutoCameraCol",
+          "NelType": "CMesh",
+          "NelName": "gen_bt_ecurie_villefyros_est.shape"
+        },
+        "source": "gen_bt_ecurie_villefyros_est.shape"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "name": "niveau0",
+      "mesh": 0,
+      "extras": {}
+    }
+  ],
+  "meshes": [
+    {
+      "name": "niveau0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 4,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 5,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 6,
+          "material": 3
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 7,
+          "material": 4
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 8,
+          "material": 5
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 9,
+          "material": 6
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 10,
+          "material": 7
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 11,
+          "material": 8
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 12,
+          "material": 9
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 13,
+          "material": 10
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 14,
+          "material": 11
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 15,
+          "material": 12
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 16,
+          "material": 13
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 17,
+          "material": 14
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 18,
+          "material": 15
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 19,
+          "material": 16
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 20,
+          "material": 17
+        },
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 21,
+          "material": 18
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "z_tower2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_tower2.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_toit",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_toit.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_maisonbase2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_maisonbase2.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_maisonbase3",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_maisonbase3.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_poutre",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_poutre.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_poutre2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_poutre2.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_maisonbase1",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_maisonbase1.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_mur3",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_mur3.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "g_sole-type2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "G_sole-type2.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "g_plafondtype2",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 1
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "G_plafondtype2.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_mur4",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_mur4.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_rondelle",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_rondelle.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "g_centretronc",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0,
+        "baseColorTexture": {
+          "index": 2
+        }
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            168,
+            155,
+            144,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "G_centretronc.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_porte",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_porte.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_mur1",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_mur1.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "j-sciurejungle-128-a-01",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "j-sciurejungle-128-a-01.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "grass-tuft-foot-01",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 532,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "grass-tuft-foot-01.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "z_lientoit",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 20,
+          "_SrcBlend": "one",
+          "_DstBlend": "one",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "Z_lientoit.tga",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    },
+    {
+      "name": "b'g_sol-\\xe9curie",
+      "doubleSided": true,
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 1.0
+      },
+      "extras": {
+        "nel_materiau": {
+          "_ShaderType": "Normal",
+          "_Flags": 144,
+          "_SrcBlend": "srcalpha",
+          "_DstBlend": "invsrcalpha",
+          "_ZFunction": "lessequal",
+          "_ZBias": 0.0,
+          "_Color": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Emissive": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "_Ambient": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Diffuse": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "_Specular": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "_Shininess": 4.0,
+          "_AlphaTestThreshold": 0.5,
+          "_TexCoordGenMode": 0,
+          "_Textures": [
+            {
+              "_UploadFormat": "Auto",
+              "_WrapS": "Repeat",
+              "_WrapT": "Repeat",
+              "_MinFilter": "LinearMipMapLinear",
+              "_Magfilter": "Linear",
+              "_LoadGraysacleAsAlpha": true,
+              "_FileName": "b'G_Sol-\\xe9curie.tga'",
+              "_AllowDegradation": true,
+              "NelType": "CTextureFile"
+            },
+            null,
+            null,
+            null
+          ],
+          "_TexEnvs": [
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            },
+            {
+              "ConstantColor": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ],
+          "_LightMaps": [],
+          "_LightMapsMulx2": false,
+          "_TexAddrMode": [],
+          "_TexUserMat": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "NelType": "CMaterial"
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "./_textures/g_sole-type2.png"
+    },
+    {
+      "uri": "./_textures/g_plafondtype2.png"
+    },
+    {
+      "uri": "./_textures/g_centretronc.png"
+    }
+  ],
+  "samplers": [
+    {}
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 4020,
+      "type": "VEC3",
+      "min": [
+        -8.421466827392578,
+        -0.01345919445157051,
+        -4.134096145629883
+      ],
+      "max": [
+        17.899547576904297,
+        9.375226974487305,
+        5.4425554275512695
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 4020,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 4020,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 2265,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5125,
+      "count": 135,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5125,
+      "count": 189,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5125,
+      "count": 48,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 3471,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5125,
+      "count": 150,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5125,
+      "count": 18,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5125,
+      "count": 30,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5125,
+      "count": 6,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5125,
+      "count": 30,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5125,
+      "count": 108,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5125,
+      "count": 168,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 15,
+      "componentType": 5125,
+      "count": 231,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 16,
+      "componentType": 5125,
+      "count": 114,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 17,
+      "componentType": 5125,
+      "count": 132,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 18,
+      "componentType": 5125,
+      "count": 126,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 19,
+      "componentType": 5125,
+      "count": 165,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 20,
+      "componentType": 5125,
+      "count": 354,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 21,
+      "componentType": 5125,
+      "count": 6,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 48240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48240,
+      "byteLength": 48240,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 96480,
+      "byteLength": 32160,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 128640,
+      "byteLength": 9060,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 137700,
+      "byteLength": 540,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 138240,
+      "byteLength": 756,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 138996,
+      "byteLength": 192,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 139188,
+      "byteLength": 13884,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 153072,
+      "byteLength": 600,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 153672,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 153744,
+      "byteLength": 120,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 153864,
+      "byteLength": 24,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 153888,
+      "byteLength": 120,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 154008,
+      "byteLength": 432,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 154440,
+      "byteLength": 672,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 155112,
+      "byteLength": 924,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 156036,
+      "byteLength": 456,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 156492,
+      "byteLength": 528,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 157020,
+      "byteLength": 504,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 157524,
+      "byteLength": 660,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 158184,
+      "byteLength": 1416,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 159600,
+      "byteLength": 24,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "gen_bt_ecurie_villefyros_est.bin",
+      "byteLength": 159624
+    }
+  ]
+}

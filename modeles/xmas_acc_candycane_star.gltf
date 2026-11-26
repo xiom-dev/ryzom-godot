@@ -1,0 +1,692 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "ryzom_arbres/convertir.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ],
+   "extras": {
+    "nel_shape": {
+     "_DefaultPos": [
+      -0.00044420361518859863,
+      4.873878788203001e-05,
+      0.0
+     ],
+     "_DefaultPivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "_DefaultRotEuler": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "_DefaultRotQuat": [
+      -4.214684778958144e-08,
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "_DefaultScale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "_AnimatedMaterials": {
+      "NelType": "TAnimatedMaterialMap"
+     },
+     "_LightInfos": [],
+     "_IsLightable": true,
+     "_UseLightingLocalAttenuation": false,
+     "_AutoAnim": false,
+     "_DistMax": 1000.0,
+     "_LodCharacterTexture": null,
+     "_CollisionMeshGeneration": "AutoCameraCol",
+     "NelType": "CMesh",
+     "NelName": "xmas_acc_candycane_star.shape"
+    },
+    "source": "xmas_acc_candycane_star.shape"
+   }
+  }
+ ],
+ "nodes": [
+  {
+   "name": "niveau0",
+   "mesh": 0,
+   "extras": {}
+  }
+ ],
+ "meshes": [
+  {
+   "name": "niveau0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 4,
+     "material": 1
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 5,
+     "material": 2
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "ge_banniere_noel",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Specular",
+     "_Flags": 8212,
+     "_SrcBlend": "one",
+     "_DstBlend": "one",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "_Shininess": 4.0,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "ge_banniere_noel.png"
+       ],
+       "_CurrSelectedTexture": 0,
+       "NelType": "CTextureMultiFile"
+      },
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_Textures": [
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "spec_ma_chrome.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "spec_ma_chrome.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "spec_ma_chrome.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "spec_ma_chrome.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "spec_ma_chrome.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "spec_ma_chrome.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        }
+       ],
+       "NelType": "CTextureCube"
+      },
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  },
+  {
+   "name": "ge_banniere_ruban",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Normal",
+     "_Flags": 276,
+     "_SrcBlend": "srcalpha",
+     "_DstBlend": "invsrcalpha",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      188,
+      188,
+      188,
+      188
+     ],
+     "_Shininess": 21.112125396728516,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "ge_banniere_ruban.png"
+       ],
+       "_CurrSelectedTexture": 0,
+       "NelType": "CTextureMultiFile"
+      },
+      null,
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  },
+  {
+   "name": "ge_mission_xmass_tree_star",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Specular",
+     "_Flags": 8212,
+     "_SrcBlend": "one",
+     "_DstBlend": "one",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      196,
+      196,
+      196,
+      196
+     ],
+     "_Shininess": 22.627416610717773,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileName": "ge_mission_xmass_tree_star.png",
+       "_AllowDegradation": true,
+       "NelType": "CTextureFile"
+      },
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_Textures": [
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "tr_wea_refmap.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "tr_wea_refmap.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "tr_wea_refmap.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "tr_wea_refmap.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "tr_wea_refmap.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        },
+        {
+         "_UploadFormat": "Auto",
+         "_WrapS": "Repeat",
+         "_WrapT": "Repeat",
+         "_MinFilter": "LinearMipMapLinear",
+         "_Magfilter": "Linear",
+         "_LoadGraysacleAsAlpha": true,
+         "_FileName": "tr_wea_refmap.png",
+         "_AllowDegradation": true,
+         "NelType": "CTextureFile"
+        }
+       ],
+       "NelType": "CTextureCube"
+      },
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  }
+ ],
+ "textures": [],
+ "images": [],
+ "samplers": [
+  {}
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 281,
+   "type": "VEC3",
+   "min": [
+    -0.2272353321313858,
+    -0.7895592451095581,
+    -0.028180183842778206
+   ],
+   "max": [
+    0.22783781588077545,
+    1.1577409505844116,
+    0.04565175622701645
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 281,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 281,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 84,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5125,
+   "count": 336,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5125,
+   "count": 204,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 3372,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 3372,
+   "byteLength": 3372,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 6744,
+   "byteLength": 2248,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 8992,
+   "byteLength": 336,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 9328,
+   "byteLength": 1344,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 10672,
+   "byteLength": 816,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "xmas_acc_candycane_star.bin",
+   "byteLength": 11488
+  }
+ ]
+}

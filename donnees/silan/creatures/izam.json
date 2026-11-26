@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "fiche": "cbbda1.creature",
+  "sheet_id": 2699305,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/izam/izam.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_lightbird.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "TR_MO_lightbird.shape",
+      "sha256": "a0ae60b4e93ec48d1b0946f32e423342046ddfea9c5b4df88e14e70400198bdc",
+      "octets": 72159
+    },
+    "tr_mo_lightbird.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_lightbird.skel",
+      "sha256": "347a582c50f1dffbc36139619fdace6e3245c229b5bdd3ffd394036fb8bf82f9",
+      "octets": 9284
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_yber_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Yber_idle.anim",
+      "sha256": "4555899cff96535b862aeb010adfcc5feb0cdda21dac08b75eb9140dd0de5a32",
+      "octets": 11109
+    },
+    "tr_mo_yber_avance.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Yber_Avance.anim",
+      "sha256": "1eaa0db051aa6d5f46fe17c4a61354ac9a74225703f8c5ea1642bc1ccf1c2f7a",
+      "octets": 11109
+    },
+    "fy_mo_lightbird.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fy_mo_lightbird.dds",
+      "sha256": "c426b03c9c8e973c22a6009e199bebb092bd673b1b0aeb49450ce5bf05f103e0",
+      "octets": 43832
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "lightbird_light_slashing_chest.item",
+      "texture": 1,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "TR_MO_lightbird.shape"
+    },
+    "legs": {
+      "id_item": "light_slashing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "light_slashing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "light_slashing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "light_slashing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "light_slashing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 0.699999988079071,
+  "jeu_animations": "lightbird_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Yber_idle.anim",
+      "duree": 0.6666666865348816
+    },
+    "marche": {
+      "source": "TR_MO_Yber_Avance.anim",
+      "duree": 0.6666666865348816
+    },
+    "course": {
+      "source": "TR_MO_Yber_Avance.anim",
+      "duree": 0.6666666865348816
+    }
+  },
+  "os": 50,
+  "palette_maillage": 25,
+  "sommets": 369,
+  "triangles": 552,
+  "materiaux": 1,
+  "texture_variante": 1,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 369,
+    "erreur_max_metres": 7.572878681205958e-07,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "izam.gltf": {
+      "sha256": "292114b1c8a70924537857accad976ebc2a573a4e20f78947e9fb076302fdcdc",
+      "octets": 222105
+    },
+    "izam.bin": {
+      "sha256": "acdb85e3432323c45881c0276eb1cd8a00af0b53f1b667b66ddbc73576b098b8",
+      "octets": 995108
+    },
+    "fy_mo_lightbird.png": {
+      "sha256": "91ba36910b5047b3a0535c1e8f75d8ef99d76f71fc4539867e5eee3813a6cfd7",
+      "octets": 72675
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

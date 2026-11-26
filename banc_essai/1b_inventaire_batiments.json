@@ -1,0 +1,1247 @@
+{
+  "modeles": [
+    "ge_newbieland_starting_village.gltf",
+    "newbieland_ma_agora.gltf",
+    "newbieland_ma_agora_debris.gltf",
+    "ruine_matis.gltf",
+    "ruine_matis_1.gltf",
+    "ruine_matis_2.gltf",
+    "ge_mission_tourgarde.gltf"
+  ],
+  "nb_modeles": 7,
+  "nb_materiaux": 248,
+  "nb_materiaux_distincts": 156,
+  "nb_textures": 83,
+  "textures": [
+    {
+      "fichier": "textures/ge_mission_ruine_burn.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "newbieland_ma_agora.gltf",
+        "newbieland_ma_agora_debris.gltf",
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ge_mission_ruine_burn"
+      ],
+      "primitives": 5,
+      "triangles": 5036
+    },
+    {
+      "fichier": "textures/g_tower2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_mission_tourgarde.gltf",
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_tower2",
+        "g_tower2#29",
+        "g_tower2#38",
+        "g_tower2#47",
+        "g_tower2#65",
+        "g_tower2#83"
+      ],
+      "primitives": 7,
+      "triangles": 4220
+    },
+    {
+      "fichier": "textures/ma-bourgeons3_verues2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-bourgeons3_verues2",
+        "ma-bourgeons3_verues2#16"
+      ],
+      "primitives": 6,
+      "triangles": 3923
+    },
+    {
+      "fichier": "textures/g_boisbarriere.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_boisbarriere",
+        "g_boisbarriere#80"
+      ],
+      "primitives": 2,
+      "triangles": 3260
+    },
+    {
+      "fichier": "textures/ma_mairie2.png",
+      "largeur": 512,
+      "hauteur": 512,
+      "modeles": [
+        "newbieland_ma_agora.gltf",
+        "newbieland_ma_agora_debris.gltf",
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_mairie2"
+      ],
+      "primitives": 5,
+      "triangles": 2912
+    },
+    {
+      "fichier": "textures/g_poutre.png",
+      "largeur": 128,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_poutre",
+        "g_poutre#30",
+        "g_poutre#39",
+        "g_poutre#51",
+        "g_poutre#60",
+        "g_poutre#69",
+        "g_poutre#87"
+      ],
+      "primitives": 7,
+      "triangles": 2887
+    },
+    {
+      "fichier": "textures/ma-b-ecorce1.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-ecorce1"
+      ],
+      "primitives": 3,
+      "triangles": 2796
+    },
+    {
+      "fichier": "textures/ma-b-feuilles.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-feuilles",
+        "ma-b-feuilles#26",
+        "ma-b-feuilles#7"
+      ],
+      "primitives": 9,
+      "triangles": 2680
+    },
+    {
+      "fichier": "textures/ma-b-int-2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-int-2"
+      ],
+      "primitives": 3,
+      "triangles": 2130
+    },
+    {
+      "fichier": "textures/ma-bourgeons3_verues.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-bourgeons3_verues",
+        "ma-bourgeons3_verues#17"
+      ],
+      "primitives": 6,
+      "triangles": 1350
+    },
+    {
+      "fichier": "textures/ma-b-porte2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-porte2"
+      ],
+      "primitives": 3,
+      "triangles": 1180
+    },
+    {
+      "fichier": "textures/ma-bourgeons.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-bourgeons",
+        "ma-bourgeons#25"
+      ],
+      "primitives": 6,
+      "triangles": 1163
+    },
+    {
+      "fichier": "textures/ma_lampe.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_lampe"
+      ],
+      "primitives": 3,
+      "triangles": 1020
+    },
+    {
+      "fichier": "textures/ma_autel_wall.png",
+      "largeur": 512,
+      "hauteur": 512,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_autel_wall"
+      ],
+      "primitives": 3,
+      "triangles": 912
+    },
+    {
+      "fichier": "textures/g_poutre2.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ge_mission_tourgarde.gltf",
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_poutre2",
+        "g_poutre2#31",
+        "g_poutre2#52",
+        "g_poutre2#70",
+        "g_poutre2#88"
+      ],
+      "primitives": 6,
+      "triangles": 860
+    },
+    {
+      "fichier": "textures/ma-bourgeons_verrues.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-bourgeons_verrues",
+        "ma-bourgeons_verrues#18"
+      ],
+      "primitives": 6,
+      "triangles": 849
+    },
+    {
+      "fichier": "textures/ma_loupiotte.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_loupiotte"
+      ],
+      "primitives": 3,
+      "triangles": 792
+    },
+    {
+      "fichier": "textures/ma-b-parquet.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-parquet"
+      ],
+      "primitives": 3,
+      "triangles": 770
+    },
+    {
+      "fichier": "textures/ma_chamignontop_2.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_chamignontop_2"
+      ],
+      "primitives": 3,
+      "triangles": 591
+    },
+    {
+      "fichier": "textures/ma_agora.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "newbieland_ma_agora.gltf",
+        "newbieland_ma_agora_debris.gltf"
+      ],
+      "materiaux": [
+        "ma_agora"
+      ],
+      "primitives": 2,
+      "triangles": 491
+    },
+    {
+      "fichier": "textures/g_mur3.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_mur3",
+        "g_mur3#32",
+        "g_mur3#40",
+        "g_mur3#72",
+        "g_mur3#90"
+      ],
+      "primitives": 5,
+      "triangles": 471
+    },
+    {
+      "fichier": "textures/ma-b-int-1.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-int-1",
+        "ma-b-int-1#19"
+      ],
+      "primitives": 6,
+      "triangles": 470
+    },
+    {
+      "fichier": "textures/g_mur4.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_mur4",
+        "g_mur4#35",
+        "g_mur4#43",
+        "g_mur4#55",
+        "g_mur4#75",
+        "g_mur4#93"
+      ],
+      "primitives": 6,
+      "triangles": 457
+    },
+    {
+      "fichier": "textures/ma_gazon.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_gazon"
+      ],
+      "primitives": 3,
+      "triangles": 430
+    },
+    {
+      "fichier": "textures/g_cordecaisse.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_cordecaisse",
+        "g_cordecaisse#103",
+        "g_cordecaisse#4",
+        "g_cordecaisse#64",
+        "g_cordecaisse#7"
+      ],
+      "primitives": 5,
+      "triangles": 424
+    },
+    {
+      "fichier": "textures/ma_chamignondown.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_chamignondown"
+      ],
+      "primitives": 3,
+      "triangles": 396
+    },
+    {
+      "fichier": "textures/ma-b-ecorce2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-ecorce2"
+      ],
+      "primitives": 3,
+      "triangles": 372
+    },
+    {
+      "fichier": "textures/ma_agora_toit.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "newbieland_ma_agora_debris.gltf",
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_agora_toit"
+      ],
+      "primitives": 4,
+      "triangles": 367
+    },
+    {
+      "fichier": "textures/g_caissebonus.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_caissebonus",
+        "g_caissebonus#2",
+        "g_caissebonus#3",
+        "g_caissebonus#5",
+        "g_caissebonus#6"
+      ],
+      "primitives": 5,
+      "triangles": 348
+    },
+    {
+      "fichier": "textures/ma-b-trognon1.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-trognon1"
+      ],
+      "primitives": 3,
+      "triangles": 330
+    },
+    {
+      "fichier": "textures/g_tower.png",
+      "largeur": 512,
+      "hauteur": 512,
+      "modeles": [
+        "ge_mission_tourgarde.gltf",
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_tower"
+      ],
+      "primitives": 2,
+      "triangles": 327
+    },
+    {
+      "fichier": "textures/ma_ambre.png",
+      "largeur": 64,
+      "hauteur": 64,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_ambre"
+      ],
+      "primitives": 3,
+      "triangles": 320
+    },
+    {
+      "fichier": "textures/g_centretronc.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_centretronc",
+        "g_centretronc#37",
+        "g_centretronc#57",
+        "g_centretronc#61",
+        "g_centretronc#82",
+        "g_centretronc#95"
+      ],
+      "primitives": 6,
+      "triangles": 315
+    },
+    {
+      "fichier": "textures/g_plafondtype2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_plafondtype2",
+        "g_plafondtype2#42",
+        "g_plafondtype2#74",
+        "g_plafondtype2#92"
+      ],
+      "primitives": 4,
+      "triangles": 294
+    },
+    {
+      "fichier": "textures/tr_centretronc.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "tr_centretronc",
+        "tr_centretronc#45",
+        "tr_centretronc#77"
+      ],
+      "primitives": 3,
+      "triangles": 259
+    },
+    {
+      "fichier": "textures/g_lientoit.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_lientoit",
+        "g_lientoit#99"
+      ],
+      "primitives": 2,
+      "triangles": 234
+    },
+    {
+      "fichier": "textures/ma_agora2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_agora2"
+      ],
+      "primitives": 3,
+      "triangles": 216
+    },
+    {
+      "fichier": "textures/g_tonneau.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_tonneau"
+      ],
+      "primitives": 1,
+      "triangles": 210
+    },
+    {
+      "fichier": "textures/ma_terre.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_terre"
+      ],
+      "primitives": 3,
+      "triangles": 210
+    },
+    {
+      "fichier": "textures/g_maisonbase2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_maisonbase2",
+        "g_maisonbase2#67",
+        "g_maisonbase2#85"
+      ],
+      "primitives": 3,
+      "triangles": 205
+    },
+    {
+      "fichier": "textures/g_rondelle.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_rondelle",
+        "g_rondelle#44",
+        "g_rondelle#56",
+        "g_rondelle#76",
+        "g_rondelle#94"
+      ],
+      "primitives": 5,
+      "triangles": 202
+    },
+    {
+      "fichier": "textures/ma_planche.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_planche"
+      ],
+      "primitives": 3,
+      "triangles": 201
+    },
+    {
+      "fichier": "textures/ma-mairie-vitrail.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-mairie-vitrail"
+      ],
+      "primitives": 3,
+      "triangles": 192
+    },
+    {
+      "fichier": "textures/ma_ascenceur.png",
+      "largeur": 128,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_ascenceur"
+      ],
+      "primitives": 3,
+      "triangles": 192
+    },
+    {
+      "fichier": "textures/ma-m-trone.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "newbieland_ma_agora.gltf"
+      ],
+      "materiaux": [
+        "ma-m-trone"
+      ],
+      "primitives": 1,
+      "triangles": 184
+    },
+    {
+      "fichier": "textures/g_boule_metal.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_boule_metal"
+      ],
+      "primitives": 1,
+      "triangles": 183
+    },
+    {
+      "fichier": "textures/ma_solkoupp.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "newbieland_ma_agora.gltf",
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_solkoupp"
+      ],
+      "primitives": 4,
+      "triangles": 176
+    },
+    {
+      "fichier": "textures/g_os_noir.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_os_noir",
+        "g_os_noir#102"
+      ],
+      "primitives": 2,
+      "triangles": 168
+    },
+    {
+      "fichier": "textures/g_lampe_os_noir.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_lampe_os_noir",
+        "g_lampe_os_noir#101"
+      ],
+      "primitives": 2,
+      "triangles": 144
+    },
+    {
+      "fichier": "textures/ma_agora_hublot.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "newbieland_ma_agora.gltf",
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_agora_hublot"
+      ],
+      "primitives": 4,
+      "triangles": 142
+    },
+    {
+      "fichier": "textures/g_cuirbarriere.png",
+      "largeur": 64,
+      "hauteur": 64,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_cuirbarriere",
+        "g_cuirbarriere#81"
+      ],
+      "primitives": 2,
+      "triangles": 120
+    },
+    {
+      "fichier": "textures/ma_debris-trans.png",
+      "largeur": 128,
+      "hauteur": 64,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_debris-trans"
+      ],
+      "primitives": 3,
+      "triangles": 120
+    },
+    {
+      "fichier": "textures/g_gaine_tuyau.png",
+      "largeur": 64,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_gaine_tuyau"
+      ],
+      "primitives": 1,
+      "triangles": 107
+    },
+    {
+      "fichier": "textures/g_sole-type2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_mission_tourgarde.gltf",
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_sole-type2",
+        "g_sole-type2#33",
+        "g_sole-type2#41",
+        "g_sole-type2#54",
+        "g_sole-type2#73",
+        "g_sole-type2#91"
+      ],
+      "primitives": 7,
+      "triangles": 106
+    },
+    {
+      "fichier": "textures/g_toit-tower.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_mission_tourgarde.gltf"
+      ],
+      "materiaux": [
+        "g_toit-tower"
+      ],
+      "primitives": 1,
+      "triangles": 106
+    },
+    {
+      "fichier": "textures/ma_portail_matis2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_portail_matis2"
+      ],
+      "primitives": 3,
+      "triangles": 99
+    },
+    {
+      "fichier": "textures/g_toit.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_toit",
+        "g_toit#84"
+      ],
+      "primitives": 2,
+      "triangles": 90
+    },
+    {
+      "fichier": "textures/g_tuyau.png",
+      "largeur": 128,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_tuyau"
+      ],
+      "primitives": 1,
+      "triangles": 80
+    },
+    {
+      "fichier": "textures/g_maisonbase1.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_maisonbase1",
+        "g_maisonbase1#71",
+        "g_maisonbase1#89"
+      ],
+      "primitives": 3,
+      "triangles": 73
+    },
+    {
+      "fichier": "textures/g_tower3.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_mission_tourgarde.gltf"
+      ],
+      "materiaux": [
+        "g_tower3"
+      ],
+      "primitives": 1,
+      "triangles": 67
+    },
+    {
+      "fichier": "textures/g_metal_bombone.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_metal_bombone"
+      ],
+      "primitives": 1,
+      "triangles": 64
+    },
+    {
+      "fichier": "textures/g_porte.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_porte",
+        "g_porte#104"
+      ],
+      "primitives": 2,
+      "triangles": 64
+    },
+    {
+      "fichier": "textures/ma_interbas.png",
+      "largeur": 128,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma_interbas"
+      ],
+      "primitives": 3,
+      "triangles": 63
+    },
+    {
+      "fichier": "textures/ma-mairie-drap.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "newbieland_ma_agora.gltf"
+      ],
+      "materiaux": [
+        "ma-mairie-drap",
+        "ma-mairie-drap#7"
+      ],
+      "primitives": 2,
+      "triangles": 60
+    },
+    {
+      "fichier": "textures/g_brindille.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_brindille"
+      ],
+      "primitives": 1,
+      "triangles": 55
+    },
+    {
+      "fichier": "textures/g_plafondtype1.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_mission_tourgarde.gltf"
+      ],
+      "materiaux": [
+        "g_plafondtype1"
+      ],
+      "primitives": 1,
+      "triangles": 48
+    },
+    {
+      "fichier": "textures/g_maisonbase3.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_maisonbase3",
+        "g_maisonbase3#68",
+        "g_maisonbase3#86"
+      ],
+      "primitives": 3,
+      "triangles": 46
+    },
+    {
+      "fichier": "textures/g_mur1.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_mur1"
+      ],
+      "primitives": 1,
+      "triangles": 44
+    },
+    {
+      "fichier": "textures/g_paille.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_paille"
+      ],
+      "primitives": 1,
+      "triangles": 42
+    },
+    {
+      "fichier": "textures/g_boule_metal2.png",
+      "largeur": 128,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_boule_metal2"
+      ],
+      "primitives": 1,
+      "triangles": 40
+    },
+    {
+      "fichier": "textures/g_tiboule_metal.png",
+      "largeur": 128,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_tiboule_metal"
+      ],
+      "primitives": 1,
+      "triangles": 39
+    },
+    {
+      "fichier": "textures/g_poutre3.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ge_mission_tourgarde.gltf"
+      ],
+      "materiaux": [
+        "g_poutre3"
+      ],
+      "primitives": 1,
+      "triangles": 38
+    },
+    {
+      "fichier": "textures/ma-b-porte1.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ruine_matis.gltf",
+        "ruine_matis_1.gltf",
+        "ruine_matis_2.gltf"
+      ],
+      "materiaux": [
+        "ma-b-porte1"
+      ],
+      "primitives": 3,
+      "triangles": 36
+    },
+    {
+      "fichier": "textures/g_mur2.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_mission_tourgarde.gltf"
+      ],
+      "materiaux": [
+        "g_mur2"
+      ],
+      "primitives": 1,
+      "triangles": 26
+    },
+    {
+      "fichier": "textures/g_fenetre_neutre.png",
+      "largeur": 128,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_fenetre_neutre"
+      ],
+      "primitives": 1,
+      "triangles": 20
+    },
+    {
+      "fichier": "textures/g_sol-écurie.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_sol-écurie",
+        "g_sol-écurie#100"
+      ],
+      "primitives": 2,
+      "triangles": 16
+    },
+    {
+      "fichier": "textures/g_ascenseur2.png",
+      "largeur": 128,
+      "hauteur": 256,
+      "modeles": [
+        "ge_mission_tourgarde.gltf"
+      ],
+      "materiaux": [
+        "g_ascenseur2"
+      ],
+      "primitives": 1,
+      "triangles": 12
+    },
+    {
+      "fichier": "textures/g_plaque_metal.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_plaque_metal"
+      ],
+      "primitives": 1,
+      "triangles": 12
+    },
+    {
+      "fichier": "textures/g_boule_metal4.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_boule_metal4"
+      ],
+      "primitives": 1,
+      "triangles": 10
+    },
+    {
+      "fichier": "textures/g_maisonbase4.png",
+      "largeur": 256,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_maisonbase4"
+      ],
+      "primitives": 1,
+      "triangles": 10
+    },
+    {
+      "fichier": "textures/g_metal_grille2_feux.png",
+      "largeur": 512,
+      "hauteur": 256,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_metal_grille2_feux"
+      ],
+      "primitives": 1,
+      "triangles": 6
+    },
+    {
+      "fichier": "textures/ma_agora_freeze.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "newbieland_ma_agora.gltf"
+      ],
+      "materiaux": [
+        "ma_agora_freeze"
+      ],
+      "primitives": 1,
+      "triangles": 6
+    },
+    {
+      "fichier": "textures/g_grille_metal.png",
+      "largeur": 256,
+      "hauteur": 128,
+      "modeles": [
+        "ge_newbieland_starting_village.gltf"
+      ],
+      "materiaux": [
+        "g_grille_metal"
+      ],
+      "primitives": 1,
+      "triangles": 5
+    }
+  ]
+}

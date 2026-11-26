@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/silan_creature.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/laboratoire_yubo_silan.gd" id="2"]
+
+[sub_resource type="StandardMaterial3D" id="materiau_sol"]
+albedo_color = Color(0.28, 0.32, 0.25, 1)
+roughness = 1.0
+
+[sub_resource type="PlaneMesh" id="sol"]
+material = SubResource("materiau_sol")
+size = Vector2(12, 12)
+
+[node name="LaboratoireYubo" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Sol" parent="." index="2"]
+mesh = SubResource("sol")

@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "reference": "https://github.com/ryzom/ryzomcore/blob/core4/nel/include/nel/pacs/u_move_primitive.h",
+  "source_monde": "res://donnees/silan/monde.json",
+  "sha256_monde": "df2e60e56f6238e944e8b54b1fe43c6d9f5a7e876abb94559cd28bbf53676ebd",
+  "modeles": {
+    "fo_s1_arbragrelot.shape": {
+      "instances": 213,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            5.0,
+            0.0
+          ],
+          "hauteur": 24.391331,
+          "position_nel": [
+            -0.015609,
+            0.007176,
+            -3.593815
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s1_arbragrelot.pacs_prim",
+        "sha256": "5fd9cc812f307caf6a112245952d37d4be82bd419fafe891c5fc524f103d7cb3"
+      }
+    },
+    "fo_s1_giant_tree.shape": {
+      "instances": 481,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            3.984569,
+            0.0
+          ],
+          "hauteur": 61.991772,
+          "position_nel": [
+            0.006094,
+            -0.409555,
+            -2.990768
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s1_giant_tree.pacs_prim",
+        "sha256": "b1b963a5aad67dc991d0468a07f19111e8e36bbee8237f06f2dbbab967c877ae"
+      }
+    },
+    "fo_s2_arbragrelot.shape": {
+      "instances": 364,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            3.13043,
+            0.0
+          ],
+          "hauteur": 24.391331,
+          "position_nel": [
+            -0.015609,
+            0.007176,
+            -3.593815
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s2_arbragrelot.pacs_prim",
+        "sha256": "1ba7fc53adcb324c660cc11004d148bb4356da02fc05e56b3139bae4f2df2191"
+      }
+    },
+    "fo_s2_bigroot_a.shape": {
+      "instances": 2,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "boite_ouverte",
+          "longueurs": [
+            7.5,
+            3.2
+          ],
+          "hauteur": 7.3,
+          "position_nel": [
+            1.110549,
+            0.305089,
+            -1.72308
+          ],
+          "orientation_nel": 0.151844,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        },
+        {
+          "indice_source": 1,
+          "type": "boite_ouverte",
+          "longueurs": [
+            7.15,
+            3.2
+          ],
+          "hauteur": 7.0,
+          "position_nel": [
+            10.775147,
+            -5.019652,
+            -1.72308
+          ],
+          "orientation_nel": 5.440191,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s2_bigroot_a.pacs_prim",
+        "sha256": "5d37131f5101e80eba30e16ed56e28f762a01d1ebf1e9c3b6be301457428670d"
+      }
+    },
+    "fo_s2_bigroot_b.shape": {
+      "instances": 2,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "boite_ouverte",
+          "longueurs": [
+            7.7,
+            2.8
+          ],
+          "hauteur": 3.4,
+          "position_nel": [
+            -0.098402,
+            -0.387477,
+            -0.812649
+          ],
+          "orientation_nel": 6.031858,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        },
+        {
+          "indice_source": 1,
+          "type": "boite_ouverte",
+          "longueurs": [
+            5.2,
+            1.8
+          ],
+          "hauteur": 2.5,
+          "position_nel": [
+            5.597672,
+            0.379601,
+            -0.66639
+          ],
+          "orientation_nel": 5.984734,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s2_bigroot_b.pacs_prim",
+        "sha256": "30f266c20d86b020c567901f24f412973eb0f160a11bb597dfcaf22402f49b64"
+      }
+    },
+    "fo_s2_bigroot_c.shape": {
+      "instances": 2,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "boite_ouverte",
+          "longueurs": [
+            7.632831,
+            2.734166
+          ],
+          "hauteur": 3.942321,
+          "position_nel": [
+            2.014643,
+            -0.997117,
+            -1.638758
+          ],
+          "orientation_nel": 6.089454,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        },
+        {
+          "indice_source": 1,
+          "type": "boite_ouverte",
+          "longueurs": [
+            9.674133,
+            1.959912
+          ],
+          "hauteur": 3.911157,
+          "position_nel": [
+            6.490613,
+            -0.649488,
+            -1.654817
+          ],
+          "orientation_nel": 0.816814,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s2_bigroot_c.pacs_prim",
+        "sha256": "83984129c2c6921be1904a598b7ecda65fe1fe53ee067d01bf1fe4b0cc0263b0"
+      }
+    },
+    "fo_s2_birch.shape": {
+      "instances": 853,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            0.880971,
+            0.0
+          ],
+          "hauteur": 11.976407,
+          "position_nel": [
+            0.021695,
+            0.185696,
+            -0.745181
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s2_birch.pacs_prim",
+        "sha256": "96e63d1a98927b016d50bfe11f90dddddcd4969a278a1cb5f94ab333c02666ec"
+      }
+    },
+    "fo_s2_spiketree.shape": {
+      "instances": 503,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            1.222198,
+            0.0
+          ],
+          "hauteur": 12.981929,
+          "position_nel": [
+            -0.026641,
+            -0.063756,
+            -1.204284
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s2_spiketree.pacs_prim",
+        "sha256": "f8d05d03216468e33e4d8b2f5fa1dfc6a3a551b92c156eac99b1bba286d903cd"
+      }
+    },
+    "fo_s3_champignou_a.shape": {
+      "instances": 739,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            1.022714,
+            0.0
+          ],
+          "hauteur": 3.112531,
+          "position_nel": [
+            -0.308296,
+            -0.133839,
+            -0.441807
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s3_champignou_a.pacs_prim",
+        "sha256": "cc18de4ab84d218de7af57744676758e36412b7e9e812a53303fd48107ed28af"
+      }
+    },
+    "fo_s3_champignou_b.shape": {
+      "instances": 758,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            1.022714,
+            0.0
+          ],
+          "hauteur": 3.112531,
+          "position_nel": [
+            -0.305913,
+            -0.119273,
+            -0.492715
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "fo_s3_champignou_b.pacs_prim",
+        "sha256": "f0073c8c2b0239e39499ffdac47542902147686256a60b609c0af2eeb5d2736b"
+      }
+    },
+    "ju_s1_bamboo.shape": {
+      "instances": 57,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            4.323181,
+            0.0
+          ],
+          "hauteur": 18.094145,
+          "position_nel": [
+            0.58875,
+            -1.410813,
+            -4.044678
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        },
+        {
+          "indice_source": 1,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            4.620599,
+            0.0
+          ],
+          "hauteur": 18.058582,
+          "position_nel": [
+            0.587331,
+            1.560513,
+            -4.040341
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "ju_s1_bamboo.pacs_prim",
+        "sha256": "1ded035c341df9285680b67ee9482239a57426f6df3ca15aa9714613c52b3284"
+      }
+    },
+    "ju_s1_canopy_tree.shape": {
+      "instances": 140,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            3.973717,
+            0.0
+          ],
+          "hauteur": 65.916458,
+          "position_nel": [
+            -0.143606,
+            0.167384,
+            -4.391057
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "ju_s1_canopy_tree.pacs_prim",
+        "sha256": "1d0cccb34cef5a64ff85e69e63bb467e0480549ad059155823433ff65d19cfd0"
+      }
+    },
+    "ju_s2_big_tree.shape": {
+      "instances": 144,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            3.583832,
+            0.0
+          ],
+          "hauteur": 20.765842,
+          "position_nel": [
+            -0.014664,
+            0.006627,
+            -3.112495
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "ju_s2_big_tree.pacs_prim",
+        "sha256": "9695c7aaf54601e9e937ed799539a2121555c41973efc8c7de1588f5747be13a"
+      }
+    },
+    "ju_s3_bamboo.shape": {
+      "instances": 1588,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            0.284499,
+            0.0
+          ],
+          "hauteur": 4.650067,
+          "position_nel": [
+            -0.009022,
+            -0.003052,
+            -0.631134
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "ju_s3_bamboo.pacs_prim",
+        "sha256": "15035d4818706c2f0b3db2b524547e4d7e7ee9b2ece66daee6eb8e96e1f87c75"
+      }
+    },
+    "ju_s3_bush_tree.shape": {
+      "instances": 13,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            0.44622,
+            0.0
+          ],
+          "hauteur": 3.743691,
+          "position_nel": [
+            -0.003209,
+            -0.002102,
+            -0.497929
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "ju_s3_bush_tree.pacs_prim",
+        "sha256": "a8555bfbfa547ddc6094991b538b2923ed3a3e9445a294f04088a00d38dfedcb"
+      }
+    },
+    "ju_s3_plante.shape": {
+      "instances": 17,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            1.300175,
+            0.0
+          ],
+          "hauteur": 3.258065,
+          "position_nel": [
+            -0.040713,
+            -0.067078,
+            -0.773192
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "ju_s3_plante.pacs_prim",
+        "sha256": "ffeed573aafaa9a7f93de131054defc9e937fafd9a5ea47b469c86073d1ecf8b"
+      }
+    },
+    "ju_s3_plantegrasse.shape": {
+      "instances": 28,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            0.862573,
+            0.0
+          ],
+          "hauteur": 2.964646,
+          "position_nel": [
+            -0.023374,
+            -0.013055,
+            -0.581501
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "jungle_pacs_prim.bnp",
+        "entree": "ju_s3_plantegrasse.pacs_prim",
+        "sha256": "706a249b9eddcd1862cdd47d93170a5faeaf0d70f931f37535c57a1dafb790c9"
+      }
+    },
+    "tr_s2_bamboo_a.shape": {
+      "instances": 49,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            2.221891,
+            0.0
+          ],
+          "hauteur": 11.825841,
+          "position_nel": [
+            -0.182014,
+            -0.043418,
+            -2.016445
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "lacustre_pacs_prim.bnp",
+        "entree": "tr_s2_bamboo_a.pacs_prim",
+        "sha256": "6d2413d500fc9ff67f7845398e541c57811770e45d851bb17b1d14b558602ad9"
+      }
+    },
+    "tr_s2_palmtree_a.shape": {
+      "instances": 18,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            1.134686,
+            0.0
+          ],
+          "hauteur": 5.773623,
+          "position_nel": [
+            0.006628,
+            -0.000957,
+            -1.37201
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "lacustre_pacs_prim.bnp",
+        "entree": "tr_s2_palmtree_a.pacs_prim",
+        "sha256": "eb5e091eda1f72a71fc2c936ec80cb79870b35e10c81ff639e8ee8b6a4a388e1"
+      }
+    },
+    "tr_s2_palmtree_b.shape": {
+      "instances": 14,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            1.923301,
+            0.0
+          ],
+          "hauteur": 7.320897,
+          "position_nel": [
+            -0.043599,
+            1.241258,
+            -2.287817
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "lacustre_pacs_prim.bnp",
+        "entree": "tr_s2_palmtree_b.pacs_prim",
+        "sha256": "9ce3ab1772e06b97af140267cef8bd7742dc5dd363bb6fee5b899d3bf6ca88e8"
+      }
+    },
+    "tr_s2_palmtree_c.shape": {
+      "instances": 13,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            0.8668,
+            0.0
+          ],
+          "hauteur": 14.563526,
+          "position_nel": [
+            -0.002504,
+            0.103119,
+            -3.070243
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "lacustre_pacs_prim.bnp",
+        "entree": "tr_s2_palmtree_c.pacs_prim",
+        "sha256": "fead7ef7a5b2e9fc99e645f451ce2e69a0c69ee5e9b363f73d21d511c7e37826"
+      }
+    },
+    "tr_s2_palmtree_d.shape": {
+      "instances": 10,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            0.953008,
+            0.0
+          ],
+          "hauteur": 15.318517,
+          "position_nel": [
+            0.14181,
+            0.201389,
+            -3.919739
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "lacustre_pacs_prim.bnp",
+        "entree": "tr_s2_palmtree_d.pacs_prim",
+        "sha256": "19adf7c8a17756cace456a98afec5a7de5e8cab5621713ab3df1a935b38469a0"
+      }
+    },
+    "tr_s2_palmtree_e.shape": {
+      "instances": 8,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            0.924631,
+            0.0
+          ],
+          "hauteur": 13.710378,
+          "position_nel": [
+            0.656688,
+            -0.129424,
+            -3.936553
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "lacustre_pacs_prim.bnp",
+        "entree": "tr_s2_palmtree_e.pacs_prim",
+        "sha256": "4d639c9ae3aaf1408f225489cdaa8187fe5b5e07f726197cf4e9203ccacf2030"
+      }
+    },
+    "tr_s2_palmtree_f.shape": {
+      "instances": 6,
+      "primitives": [
+        {
+          "indice_source": 0,
+          "type": "cylindre_ouvert",
+          "longueurs": [
+            1.866738,
+            0.0
+          ],
+          "hauteur": 12.790215,
+          "position_nel": [
+            0.499767,
+            -0.423138,
+            -3.03712
+          ],
+          "orientation_nel": 0.0,
+          "occlusion_mask_nel": 1,
+          "collision_mask_nel": 0
+        }
+      ],
+      "source": {
+        "archive": "lacustre_pacs_prim.bnp",
+        "entree": "tr_s2_palmtree_f.pacs_prim",
+        "sha256": "64efca892789b740a4b31754a9da78b50791729654c25ea2d17127ba9b6f7a66"
+      }
+    }
+  },
+  "modeles_absents": [],
+  "instances": 6022
+}

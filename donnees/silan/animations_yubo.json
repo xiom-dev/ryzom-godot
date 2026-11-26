@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "scene": "res://modeles/silan/creatures/chdfa1/animations_supplementaires.gltf",
+  "modele_base": "res://modeles/silan/creatures/chdfa1/chdfa1.gltf",
+  "sha256_modele_base": "9295473a59aedf6ef4252d6367413102052cb8a732c385b62b47897a3fde98b4",
+  "sources": {
+    "tr_mo_dag.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "tr_mo_dag.shape",
+      "sha256": "fdc0bf6959e31f467912712a532cf065a5fd8cf23a487277250d2e3eef4427dd",
+      "octets": 129836
+    },
+    "tr_mo_dag.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "tr_mo_dag.skel",
+      "sha256": "ae66f47bf2272bd85097239b291d4084d2d86196640fe8b69902471c83a683fd",
+      "octets": 7418
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_dag_idle1.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_idle1.anim",
+      "sha256": "4542a1559fdeded5600c3dd59b6191295611ad7541a09ab5d5aa0abc8f08f63c",
+      "octets": 16124
+    },
+    "tr_mo_dag_idle2.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_idle2.anim",
+      "sha256": "110dd8fc7de81dd842d13ccbc4a91699329379ac1ce76f8833946e1182c5e5fb",
+      "octets": 15092
+    },
+    "tr_mo_dag_idle_aboie.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_idle_aboie.anim",
+      "sha256": "7d20d14f2a889aea919810652940f1cced7b82e6368d3a7cdb5c10955a21a2e3",
+      "octets": 33061
+    },
+    "tr_mo_dag_impact.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_impact.anim",
+      "sha256": "751afd1da8d3788f5ea009d2927cedf43d3a0eac4720916066db0715d36dbdf1",
+      "octets": 10568
+    },
+    "tr_mo_dag_mort.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_mort.anim",
+      "sha256": "f69ef755f12160959ffbba38c3c8f32a03a26c9fda36790ed7f35bcbca7166f9",
+      "octets": 12946
+    }
+  },
+  "animations": {
+    "repos_1": {
+      "source": "TR_MO_dag_idle1.anim",
+      "etat_nel": 0,
+      "etat_nom": "idle",
+      "duree": 2.0,
+      "boucle": true
+    },
+    "repos_2": {
+      "source": "TR_MO_dag_idle2.anim",
+      "etat_nel": 0,
+      "etat_nom": "idle",
+      "duree": 2.0,
+      "boucle": true
+    },
+    "aboyer": {
+      "source": "TR_MO_dag_idle_aboie.anim",
+      "etat_nel": 0,
+      "etat_nom": "idle",
+      "duree": 4.0,
+      "boucle": false
+    },
+    "impact": {
+      "source": "TR_MO_dag_impact.anim",
+      "etat_nel": 111,
+      "etat_nom": "impact",
+      "duree": 0.8666666746139526,
+      "boucle": false
+    },
+    "mort": {
+      "source": "TR_MO_dag_mort.anim",
+      "etat_nel": 140,
+      "etat_nom": "death_mode",
+      "duree": 1.100000023841858,
+      "boucle": false
+    }
+  },
+  "fps": 120,
+  "verification": {
+    "poses": 20,
+    "sommets": 710,
+    "erreur_max_metres": 1.637421330361651e-05
+  },
+  "fichiers": {
+    "animations_supplementaires.gltf": {
+      "sha256": "6c0048d0d3ae5aaab57d228e070eb069176be1a5870dd4be7ef81de90c454dc2",
+      "octets": 300912
+    },
+    "animations_supplementaires.bin": {
+      "sha256": "1574e44603cc7cc11a1ac41925d7ac3685e79063b6f8930fbbc0df1e68a7598b",
+      "octets": 2071184
+    }
+  },
+  "limites": [
+    "Animation de mort en inspection ; pas de combat ou de statistiques serveur",
+    "Aboiement anime sans son ; controle visuel encore necessaire"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

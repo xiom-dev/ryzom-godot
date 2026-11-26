@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "cclfx7.creature",
+  "sheet_id": 8971305,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/ocyx_dominant/ocyx_dominant.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_c03_boss.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "TR_MO_C03_Boss.shape",
+      "sha256": "c449fd74ff99933813758be0835fff93372452d105f9d590d8e7226982c889a3",
+      "octets": 202138
+    },
+    "tr_mo_c03.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_C03.skel",
+      "sha256": "b862f6f2b6bd5558231e54c2013ba39588e7da171ea25611049046b422f6bcf3",
+      "octets": 14843
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_mektoub_selle_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_idle.anim",
+      "sha256": "7162c36576268231a995aa6ca1043fff2fc797b986ad19306e7de2fb56293bfb",
+      "octets": 16614
+    },
+    "tr_mo_mektoub_selle_marche.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_marche.anim",
+      "sha256": "698d6f19ec692d919a24ae224c763cbd9e181bca1953155c8e5641011bcb2c14",
+      "octets": 24810
+    },
+    "tr_mo_mektoub_selle_course.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_course.anim",
+      "sha256": "5a4898b950d27e991d66d9918283be68e830b8d4f7b7ab87ea6e155b4892f3cc",
+      "octets": 17309
+    },
+    "fo_mo_c03_boss.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "fo_mo_c03_boss.dds",
+      "sha256": "1591b412cb547676b85b026bf812b22cf9f444ef9659021daf475191a7803af2",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "boss_c3_medium_slashing_chest.item",
+      "texture": 4,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "TR_MO_C03_Boss.shape"
+    },
+    "legs": {
+      "id_item": "medium_slashing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "medium_slashing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "medium_slashing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "medium_slashing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "medium_slashing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 1.7999999523162842,
+  "jeu_animations": "c03_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_mektoub_selle_idle.anim",
+      "duree": 2.0
+    },
+    "marche": {
+      "source": "TR_MO_mektoub_selle_marche.anim",
+      "duree": 1.0666667222976685
+    },
+    "course": {
+      "source": "TR_MO_mektoub_selle_course.anim",
+      "duree": 0.6000000238418579
+    }
+  },
+  "os": 83,
+  "palette_maillage": 55,
+  "sommets": 1197,
+  "triangles": 1664,
+  "materiaux": 2,
+  "texture_variante": 4,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 1197,
+    "erreur_max_metres": 1.3655890209642574e-05,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "ocyx_dominant.gltf": {
+      "sha256": "58ddaada0417f03bf013a659eeb8dfa9f509bc9277694716699c7f78af75edf2",
+      "octets": 368109
+    },
+    "ocyx_dominant.bin": {
+      "sha256": "9210e6201e4c1cde4a32757f4c71be2efada7d8c3fa7e39dc2542be0912a9b40",
+      "octets": 3017420
+    },
+    "fo_mo_c03_boss.png": {
+      "sha256": "74626c43a28c1fe3608ae6e088e0e35acc79fb4f885dfff2b7b2e6c0032c1586",
+      "octets": 424348
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

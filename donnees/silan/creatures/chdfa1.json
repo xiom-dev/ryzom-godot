@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "chdfa1.creature",
+  "sheet_id": 106537,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/chdfa1/chdfa1.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_dag.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "tr_mo_dag.shape",
+      "sha256": "fdc0bf6959e31f467912712a532cf065a5fd8cf23a487277250d2e3eef4427dd",
+      "octets": 129836
+    },
+    "tr_mo_dag.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_Dag.skel",
+      "sha256": "ae66f47bf2272bd85097239b291d4084d2d86196640fe8b69902471c83a683fd",
+      "octets": 7418
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_dag_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_idle.anim",
+      "sha256": "e67e93cae3a6e5208eb85f7c76ee72f891fae0ea97a76c385fa2c7dde0cc3cc2",
+      "octets": 13510
+    },
+    "tr_mo_dag_marche.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_marche.anim",
+      "sha256": "4467792347a6dc8698808614d307a66a5e4b0c00244577cd7b973e5640037fa0",
+      "octets": 8010
+    },
+    "tr_mo_dag_course.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_dag_course.anim",
+      "sha256": "adfc3ad5041fbe975f3f3f8357548b93c6a468c9bc2e5f2812cfff64e13bf0ac",
+      "octets": 8587
+    },
+    "ju_mo_dag.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_dag.dds",
+      "sha256": "9206ce0a87b66648f9f2a3558b919b63bb93a71e51f5bcc6d8474f46470cab46",
+      "octets": 87536
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "dag_light_slashing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "tr_mo_dag.shape"
+    },
+    "legs": {
+      "id_item": "light_slashing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "light_slashing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "light_slashing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "light_slashing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "light_slashing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 1.2999999523162842,
+  "jeu_animations": "dag_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_dag_idle.anim",
+      "duree": 2.0
+    },
+    "marche": {
+      "source": "TR_MO_dag_marche.anim",
+      "duree": 0.5
+    },
+    "course": {
+      "source": "TR_MO_dag_course.anim",
+      "duree": 0.5
+    }
+  },
+  "os": 42,
+  "palette_maillage": 29,
+  "sommets": 710,
+  "triangles": 1042,
+  "materiaux": 4,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 120 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 710,
+    "erreur_max_metres": 6.8191578999820345e-06,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "chdfa1.gltf": {
+      "sha256": "9295473a59aedf6ef4252d6367413102052cb8a732c385b62b47897a3fde98b4",
+      "octets": 189928
+    },
+    "chdfa1.bin": {
+      "sha256": "d96cfc849bbe5b08f0d8e921cd1c3833477ff8300fa2fb0fb2745f35ec21dd44",
+      "octets": 659992
+    },
+    "ju_mo_dag.png": {
+      "sha256": "c1eaad10803a622641d2c0fdc0a77c56d20a43968fd1a43d13a4f3e205541a1a",
+      "octets": 109784
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

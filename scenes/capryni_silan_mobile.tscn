@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/yubo_silan.gd" id="1"]
+[ext_resource type="PackedScene" path="res://modeles/silan/creatures/capryni/capryni.gltf" id="2"]
+
+[node name="Capryni" type="CharacterBody3D"]
+script = ExtResource("1")
+nom_affiche = "Capryni"
+modele = ExtResource("2")
+deplacements = "res://donnees/silan/deplacements_capryni.json"
+utiliser_complements_yubo = false
+rayon_collision = 0.65
+graine = 102441
+rayon_promenade = 3.0

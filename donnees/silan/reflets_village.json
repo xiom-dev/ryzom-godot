@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "description": "Reflets Specular du lot village ; alpha diffus = poids du reflet",
+  "reference": "https://github.com/ryzom/ryzomcore/blob/core4/nel/include/nel/3d/material.h",
+  "modeles": {
+    "res://modeles/silan/ge_newbieland_starting_village.gltf": {
+      "sha256_gltf": "25178b1bf78e0cc900f306b95cfd03bd881fb0e42b024f75e6451d755e39633e",
+      "materiaux": {
+        "g_grille_metal": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_grille_metal.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        },
+        "g_boule_metal": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_boule_metal.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        },
+        "g_metal_grille2_feux": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_metal_grille2_feux.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        },
+        "g_boule_metal2": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_boule_metal2.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        },
+        "g_tiboule_metal": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_tiboule_metal.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        },
+        "g_metal_bombone": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_metal_bombone.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        },
+        "g_plaque_metal": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_plaque_metal.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        },
+        "g_boule_metal4": {
+          "faces": [
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png",
+            "res://modeles/silan/reflets_village/g_envmap.png"
+          ],
+          "diffuse": "res://modeles/silan/textures/g_boule_metal4.png",
+          "double_face": false,
+          "formule": "diffuse_rgb_eclaire + diffuse_alpha * cube_rgb",
+          "coordonnees": "vecteur de reflexion en espace vue"
+        }
+      }
+    }
+  },
+  "textures": {
+    "res://modeles/silan/reflets_village/g_envmap.png": {
+      "archive": "construction.bnp",
+      "entree": "g_envmap.dds",
+      "sha256_source": "26cf820773be6c0c891809b8e336c0fe73056a5faf9786cf3792b7273d8b70dd",
+      "taille": [
+        32,
+        32
+      ]
+    }
+  }
+}

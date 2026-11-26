@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "chefx7.creature",
+  "sheet_id": 8972585,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/cray_dominant/cray_dominant.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_estrasson_boss.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "tr_mo_estrasson_Boss.shape",
+      "sha256": "5854406e245482847de005fffee665284589602920bedce0a366185f9c0dee4c",
+      "octets": 164025
+    },
+    "tr_mo_estrasson.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_estrasson.skel",
+      "sha256": "996833dbc1bbcf09305798fde10232d239241c5cf54e64f6a45f45962467562e",
+      "octets": 9274
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_crustace_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Crustace_idle.anim",
+      "sha256": "d20f1df3e4e328b31824863376b067b197da041d9401858e04228ba9622d599a",
+      "octets": 35275
+    },
+    "tr_mo_crustace_marche.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Crustace_marche.anim",
+      "sha256": "26ef23c0821790e699ce9cbefa4335b5771f728f857fed50a6ba4a37023c0467",
+      "octets": 17757
+    },
+    "tr_mo_crustace_course.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Crustace_course.anim",
+      "sha256": "56746920739c0474664f0665554abe65143346e8b159a80001766348407fba1d",
+      "octets": 16258
+    },
+    "ju_mo_estrasson_boss.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_estrasson_boss.dds",
+      "sha256": "629c368b3c75b8b9df26b0a950de91e0705b48e1f75ce32a86087285beabc465",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "boss_estrasson_heavy_slashing_chest.item",
+      "texture": 4,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "tr_mo_estrasson_Boss.shape"
+    },
+    "legs": {
+      "id_item": "heavy_slashing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "heavy_slashing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "heavy_slashing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "heavy_slashing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "heavy_slashing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 2.0999999046325684,
+  "jeu_animations": "estrasson_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Crustace_idle.anim",
+      "duree": 5.333333492279053
+    },
+    "marche": {
+      "source": "TR_MO_Crustace_marche.anim",
+      "duree": 1.2999999523162842
+    },
+    "course": {
+      "source": "TR_MO_Crustace_course.anim",
+      "duree": 1.0666667222976685
+    }
+  },
+  "os": 54,
+  "palette_maillage": 18,
+  "sommets": 935,
+  "triangles": 1448,
+  "materiaux": 2,
+  "texture_variante": 4,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 480 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 935,
+    "erreur_max_metres": 0.0029914854837423286,
+    "tolerance_metres": 0.0035
+  },
+  "fichiers": {
+    "cray_dominant.gltf": {
+      "sha256": "56231f8a3e863ea4b27da0ef88bc56293bf1bccdb1552ccc6a74371a4a39324d",
+      "octets": 240695
+    },
+    "cray_dominant.bin": {
+      "sha256": "37d008ee2e7257a5ae970b9e50ec67d2848a664d99bc19768729ee188672646a",
+      "octets": 8069140
+    },
+    "ju_mo_estrasson_boss.png": {
+      "sha256": "e0f0ad8ead64843bed9f49547fab2e3538bf7fc0e03c7bbbd185619e3daf6a5d",
+      "octets": 324456
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

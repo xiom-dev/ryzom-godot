@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "fiche": "ccefa1.creature",
+  "sheet_id": 2724137,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/ragus/ragus.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_regus.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "TR_MO_regus.shape",
+      "sha256": "4874c789e1d2ce8b3da254e51f6216b5d872f087071d537377219b99eca39f80",
+      "octets": 143823
+    },
+    "tr_mo_regus.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_Regus.skel",
+      "sha256": "2b7c7afb9d78d9d9dd10ca3e537e15057177dda404139541fd60cbabb54c4eeb",
+      "octets": 9041
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_chien_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_idle.anim",
+      "sha256": "1d7dd38dcd14cd4caeb6dd18b2803ba61fc235d7c985929ebb65dcc7db334040",
+      "octets": 26224
+    },
+    "tr_mo_chien_marche.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_marche.anim",
+      "sha256": "72ea14370a99ba3e83982c83da4523c0b89762214d2805d1ade4ddcc2103b4ab",
+      "octets": 15594
+    },
+    "tr_mo_chien_course.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Chien_course.anim",
+      "sha256": "5a7b68c8fb4d2ce78d9bf9b2290b6083c2321ff2c50faf7f25dc06b48b326279",
+      "octets": 12930
+    },
+    "ju_mo_regus.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_regus.dds",
+      "sha256": "dcee0e2c66ec2e509e4145b230a4c7c77978aab28df8b76843a4a0077d0d4bf3",
+      "octets": 349680
+    },
+    "tr_mo_regus.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "tr_mo_regus.dds",
+      "sha256": "55fb643e048b08541041443b0e781974ea59ff2698e37856d08170c0aadd29e7",
+      "octets": 349680
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "regus_light_piercing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "TR_MO_regus.shape"
+    },
+    "legs": {
+      "id_item": "light_piercing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "light_piercing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "light_piercing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "light_piercing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "light_piercing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 0.6000000238418579,
+  "jeu_animations": "regus_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_Chien_idle.anim",
+      "duree": 4.0
+    },
+    "marche": {
+      "source": "TR_MO_Chien_marche.anim",
+      "duree": 1.0333333015441895
+    },
+    "course": {
+      "source": "TR_MO_Chien_course.anim",
+      "duree": 0.8333333134651184
+    }
+  },
+  "os": 51,
+  "palette_maillage": 37,
+  "sommets": 777,
+  "triangles": 1184,
+  "materiaux": 4,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 777,
+    "erreur_max_metres": 0.0014181787585033456,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "ragus.gltf": {
+      "sha256": "535caad2d4cd69da2230ed8b4532e707381dd7d33fbad4f4df51b5c5664555bd",
+      "octets": 230693
+    },
+    "ragus.bin": {
+      "sha256": "00dc193e095ab0cab3010f40a04719d57cdeeb04ebc310735ede7cbdf9993044",
+      "octets": 2937964
+    },
+    "ju_mo_regus.png": {
+      "sha256": "1cb271fb061bda43a1a781b69a430d7cb2e1a2b051d8734ebd9ba0b4b9a900a0",
+      "octets": 396110
+    },
+    "tr_mo_regus.png": {
+      "sha256": "6bc72e025e1e18ed6ade0d82915170ebc126febf3ac97abf64ebd0cef6a7d1fa",
+      "octets": 381824
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/silan_creature.tscn" id="1"]
+
+[node name="InspectionBodoc" instance=ExtResource("1")]
+modele = "res://modeles/silan/creatures/bodoc/bodoc.gltf"
+titre = "Bodoc"
+complements_yubo = false
+apercu_saut_complet = false
+fiche_inspection = "res://donnees/silan/creatures/bodoc.json"
+remarque = "Bodoc natif : modele, squelette, textures et trois animations de la fiche chbfa1.creature."

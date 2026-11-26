@@ -1,0 +1,1142 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "ryzom_arbres/convertir.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0,
+    1
+   ],
+   "extras": {
+    "nel_shape": {
+     "_DefaultPos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "_DefaultPivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "_DefaultRotEuler": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "_DefaultRotQuat": [
+      -0.0,
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "_DefaultScale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "_AnimatedMaterials": {
+      "0": {
+       "Name": "Material #76",
+       "DefaultAmbient": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultDiffuse": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultSpecular": [
+        12,
+        12,
+        12,
+        12
+       ],
+       "DefaultShininess": 22.627416610717773,
+       "DefaultEmissive": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "DefaultOpacity": 1.0,
+       "DefaultTexture": 2147483647,
+       "_AnimatedTextures": {
+        "NelType": "TAnimatedTextureMap"
+       },
+       "DefaultTexAnimTracks": [
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        }
+       ],
+       "NelType": "CMaterialBase"
+      },
+      "1": {
+       "Name": "Material #77",
+       "DefaultAmbient": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultDiffuse": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultSpecular": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "DefaultShininess": 4.0,
+       "DefaultEmissive": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "DefaultOpacity": 1.0,
+       "DefaultTexture": 2147483647,
+       "_AnimatedTextures": {
+        "NelType": "TAnimatedTextureMap"
+       },
+       "DefaultTexAnimTracks": [
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        }
+       ],
+       "NelType": "CMaterialBase"
+      },
+      "2": {
+       "Name": "Material #78",
+       "DefaultAmbient": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultDiffuse": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultSpecular": [
+        12,
+        12,
+        12,
+        12
+       ],
+       "DefaultShininess": 22.627416610717773,
+       "DefaultEmissive": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "DefaultOpacity": 1.0,
+       "DefaultTexture": 2147483647,
+       "_AnimatedTextures": {
+        "NelType": "TAnimatedTextureMap"
+       },
+       "DefaultTexAnimTracks": [
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        }
+       ],
+       "NelType": "CMaterialBase"
+      },
+      "3": {
+       "Name": "Material #79",
+       "DefaultAmbient": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultDiffuse": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultSpecular": [
+        12,
+        12,
+        12,
+        12
+       ],
+       "DefaultShininess": 22.627416610717773,
+       "DefaultEmissive": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "DefaultOpacity": 1.0,
+       "DefaultTexture": 2147483647,
+       "_AnimatedTextures": {
+        "NelType": "TAnimatedTextureMap"
+       },
+       "DefaultTexAnimTracks": [
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        }
+       ],
+       "NelType": "CMaterialBase"
+      },
+      "4": {
+       "Name": "Material #25",
+       "DefaultAmbient": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultDiffuse": [
+        255,
+        255,
+        255,
+        255
+       ],
+       "DefaultSpecular": [
+        12,
+        12,
+        12,
+        12
+       ],
+       "DefaultShininess": 22.627416610717773,
+       "DefaultEmissive": [
+        0,
+        0,
+        0,
+        255
+       ],
+       "DefaultOpacity": 1.0,
+       "DefaultTexture": 2147483647,
+       "_AnimatedTextures": {
+        "NelType": "TAnimatedTextureMap"
+       },
+       "DefaultTexAnimTracks": [
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        },
+        {
+         "DefaultUTrans": 0.0,
+         "DefaultVTrans": 0.0,
+         "DefaultUScale": 1.0,
+         "DefaultVScale": 1.0
+        }
+       ],
+       "NelType": "CMaterialBase"
+      },
+      "NelType": "TAnimatedMaterialMap"
+     },
+     "_LightInfos": [],
+     "_IsLightable": true,
+     "_UseLightingLocalAttenuation": false,
+     "_AutoAnim": false,
+     "_DistMax": 400.0,
+     "_LodCharacterTexture": null,
+     "_CollisionMeshGeneration": "AutoCameraCol",
+     "NelType": "CMeshMultiLod",
+     "_StaticLod": true,
+     "NelName": "tr_s2_palmtree_b.shape"
+    },
+    "source": "tr_s2_palmtree_b.shape"
+   }
+  }
+ ],
+ "nodes": [
+  {
+   "name": "niveau0",
+   "mesh": 0,
+   "extras": {
+    "A": -0.6000000238418579,
+    "B": 126.00000762939453,
+    "DistMax": 200.0,
+    "EndPolygonCount": 6.0,
+    "BlendLength": 5.0,
+    "Flags": 11,
+    "NelType": "CMeshSlot"
+   }
+  },
+  {
+   "name": "niveau1",
+   "mesh": 1,
+   "extras": {
+    "A": -0.014999999664723873,
+    "B": 9.0,
+    "DistMax": 400.0,
+    "EndPolygonCount": 3.0,
+    "BlendLength": 5.0,
+    "Flags": 15,
+    "NelType": "CMeshSlot"
+   }
+  }
+ ],
+ "meshes": [
+  {
+   "name": "niveau0",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "NORMAL": 1,
+      "TEXCOORD_0": 2
+     },
+     "indices": 3,
+     "material": 0
+    }
+   ]
+  },
+  {
+   "name": "niveau1",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 4,
+      "TEXCOORD_0": 5
+     },
+     "indices": 6,
+     "material": 4
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "fy_burnedtree_trunk_su",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Normal",
+     "_Flags": 20,
+     "_SrcBlend": "one",
+     "_DstBlend": "one",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "_Shininess": 22.627416610717773,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "FY_burnedtree_trunk_SU.tga",
+        "FY_burnedtree_trunk_SU.tga",
+        "FY_burnedtree_trunk_WI.tga",
+        "FY_burnedtree_trunk_WI.tga"
+       ],
+       "_CurrSelectedTexture": 0,
+       "NelType": "CTextureMultiFile"
+      },
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "FY_burnedtree_trunk_ad_SU.tga",
+        "FY_burnedtree_trunk_ad_SU.tga",
+        "FY_nothing.TGA",
+        "FY_nothing.TGA"
+       ],
+       "_CurrSelectedTexture": 0,
+       "NelType": "CTextureMultiFile"
+      },
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  },
+  {
+   "name": "fy_burnedtree_trunk_su#1",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Normal",
+     "_Flags": 788,
+     "_SrcBlend": "one",
+     "_DstBlend": "one",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "_Shininess": 4.0,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "FY_burnedtree_trunk_SU.tga",
+        "FY_burnedtree_trunk_SU.tga",
+        "FY_burnedtree_trunk_WI.tga",
+        "FY_burnedtree_trunk_WI.tga"
+       ],
+       "_CurrSelectedTexture": 0,
+       "NelType": "CTextureMultiFile"
+      },
+      null,
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  },
+  {
+   "name": "fy_nothing",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Normal",
+     "_Flags": 788,
+     "_SrcBlend": "one",
+     "_DstBlend": "one",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "_Shininess": 22.627416610717773,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "FY_nothing.TGA",
+        "FY_nothing.TGA",
+        "FY_burnedtree_growthleaf_WI.tga",
+        "FY_burnedtree_growthleaf_WI.tga"
+       ],
+       "_CurrSelectedTexture": 0,
+       "NelType": "CTextureMultiFile"
+      },
+      null,
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  },
+  {
+   "name": "fy_nothing#3",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Normal",
+     "_Flags": 788,
+     "_SrcBlend": "one",
+     "_DstBlend": "one",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "_Shininess": 22.627416610717773,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "FY_nothing.TGA",
+        "FY_nothing.TGA",
+        "FY_burnedtree_fruits_WI.tga",
+        "FY_burnedtree_fruits_WI.tga"
+       ],
+       "_CurrSelectedTexture": 0,
+       "NelType": "CTextureMultiFile"
+      },
+      null,
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  },
+  {
+   "name": "fy_burnedtree_a_su_x",
+   "doubleSided": true,
+   "alphaMode": "MASK",
+   "alphaCutoff": 0.5,
+   "pbrMetallicRoughness": {
+    "metallicFactor": 0.0,
+    "roughnessFactor": 1.0
+   },
+   "extras": {
+    "nel_materiau": {
+     "_ShaderType": "Normal",
+     "_Flags": 788,
+     "_SrcBlend": "one",
+     "_DstBlend": "one",
+     "_ZFunction": "lessequal",
+     "_ZBias": 0.0,
+     "_Color": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Emissive": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "_Ambient": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Diffuse": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "_Specular": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "_Shininess": 22.627416610717773,
+     "_AlphaTestThreshold": 0.5,
+     "_TexCoordGenMode": 0,
+     "_Textures": [
+      {
+       "_UploadFormat": "Auto",
+       "_WrapS": "Repeat",
+       "_WrapT": "Repeat",
+       "_MinFilter": "LinearMipMapLinear",
+       "_Magfilter": "Linear",
+       "_LoadGraysacleAsAlpha": true,
+       "_FileNames": [
+        "FY_burnedtree_A_SU_X.TGA",
+        "FY_burnedtree_A_SU_X.TGA",
+        "FY_burnedtree_A_WI_X.TGA",
+        "FY_burnedtree_A_WI_X.TGA"
+       ],
+       "_CurrSelectedTexture": 3,
+       "NelType": "CTextureMultiFile"
+      },
+      null,
+      null,
+      null
+     ],
+     "_TexEnvs": [
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "ConstantColor": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "_LightMaps": [],
+     "_LightMapsMulx2": false,
+     "_TexAddrMode": [],
+     "_TexUserMat": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "NelType": "CMaterial"
+    }
+   }
+  }
+ ],
+ "textures": [],
+ "images": [],
+ "samplers": [
+  {}
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 80,
+   "type": "VEC3",
+   "min": [
+    -4.3882293701171875,
+    -1.9439986944198608,
+    -5.213470458984375
+   ],
+   "max": [
+    4.877084255218506,
+    13.109749794006348,
+    5.164112567901611
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5126,
+   "count": 80,
+   "type": "VEC3"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 80,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 378,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 10,
+   "type": "VEC3",
+   "min": [
+    -4.399243354797363,
+    -1.9541994333267212,
+    -5.304957389831543
+   ],
+   "max": [
+    4.831417083740234,
+    13.158961296081543,
+    5.1295061111450195
+   ]
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5126,
+   "count": 10,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5125,
+   "count": 18,
+   "type": "SCALAR"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 960,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 960,
+   "byteLength": 960,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 1920,
+   "byteLength": 640,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 2560,
+   "byteLength": 1512,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4072,
+   "byteLength": 120,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4192,
+   "byteLength": 80,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 4272,
+   "byteLength": 72,
+   "target": 34963
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "tr_s2_palmtree_b.bin",
+   "byteLength": 4344
+  }
+ ]
+}

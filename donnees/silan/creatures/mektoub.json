@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "fiche": "chhfa3.creature",
+  "sheet_id": 8962857,
+  "etat": "converti",
+  "scene": "res://modeles/silan/creatures/mektoub/mektoub.gltf",
+  "sources": {
+    "sheet_id.bin": {
+      "archive": "leveldesign.bnp",
+      "entree": "sheet_id.bin",
+      "sha256": "7f9d212d3692be0346dd1e5e8a8ccfda05b7a2db069434c37b27886eae9b1e42",
+      "octets": 4148016
+    },
+    "creature.packed_sheets": {
+      "fichier": "creature.packed_sheets",
+      "sha256": "1ac2ecca8c8742b167bfff98a0c81628c7b6e51094007403e622c905d384c3da",
+      "octets": 48147820
+    },
+    "item.packed_sheets": {
+      "fichier": "item.packed_sheets",
+      "sha256": "d4d063c66f0a2e53c946285de7e4431fead966d617e8cb2013f195ec13bd61e9",
+      "octets": 455515
+    },
+    "tr_mo_mektoub.shape": {
+      "archive": "fauna_shapes.bnp",
+      "entree": "TR_MO_mektoub.shape",
+      "sha256": "88d9a912482c31b7c666c9a9ce2a3add2e0dc58f16837387fd5b6f9125c95c9d",
+      "octets": 151394
+    },
+    "tr_mo_mektoub.skel": {
+      "archive": "fauna_skeletons.bnp",
+      "entree": "TR_MO_mektoub.skel",
+      "sha256": "773a5e7b6bea243a563448cbe5ab561c611caa6d921e8bae4800c704c736a102",
+      "octets": 14877
+    },
+    "animset_list.packed_sheets": {
+      "fichier": "animset_list.packed_sheets",
+      "sha256": "1e2630fc56097a4f5a8ea3a02cc22957403612c306047112a0aef5466a910379",
+      "octets": 6595118
+    },
+    "tr_mo_mektoub_selle_idle.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_idle.anim",
+      "sha256": "7162c36576268231a995aa6ca1043fff2fc797b986ad19306e7de2fb56293bfb",
+      "octets": 16614
+    },
+    "tr_mo_mektoub_selle_marche.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_marche.anim",
+      "sha256": "698d6f19ec692d919a24ae224c763cbd9e181bca1953155c8e5641011bcb2c14",
+      "octets": 24810
+    },
+    "tr_mo_mektoub_selle_course.anim": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_mektoub_selle_course.anim",
+      "sha256": "5a4898b950d27e991d66d9918283be68e830b8d4f7b7ab87ea6e155b4892f3cc",
+      "octets": 17309
+    },
+    "ju_mo_mektoub.dds": {
+      "archive": "fauna_maps.bnp",
+      "entree": "ju_mo_mektoub.dds",
+      "sha256": "0279cceb3b39648ae418337dc16effe33d3409aada8a1da5ce3ed70a787cca1f",
+      "octets": 174904
+    }
+  },
+  "equipement": {
+    "body": {
+      "id_item": "mektoub_medium_slashing_chest.item",
+      "texture": 2,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "TR_MO_mektoub.shape"
+    },
+    "legs": {
+      "id_item": "medium_slashing_legs.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "arms": {
+      "id_item": "medium_slashing_arms.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "hands": {
+      "id_item": "medium_slashing_hands.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "feet": {
+      "id_item": "medium_slashing_feet.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    },
+    "head": {
+      "id_item": "medium_slashing_head.item",
+      "texture": 0,
+      "color": -1,
+      "id_bind_point": "",
+      "modele": "none.shape"
+    }
+  },
+  "echelle_fiche": 1.0,
+  "jeu_animations": "mektoub_default__.animation_set",
+  "animations": {
+    "repos": {
+      "source": "TR_MO_mektoub_selle_idle.anim",
+      "duree": 2.0
+    },
+    "marche": {
+      "source": "TR_MO_mektoub_selle_marche.anim",
+      "duree": 1.0666667222976685
+    },
+    "course": {
+      "source": "TR_MO_mektoub_selle_course.anim",
+      "duree": 0.6000000238418579
+    }
+  },
+  "os": 83,
+  "palette_maillage": 65,
+  "sommets": 848,
+  "triangles": 1234,
+  "materiaux": 1,
+  "texture_variante": 2,
+  "axes": "NeL (x,y,z) -> glTF/Godot (x,z,-y)",
+  "skin": "inverse-bind natifs ; poses globales Pynel -> TRS locaux, 240 Hz",
+  "verification": {
+    "poses": 12,
+    "sommets_par_pose": 848,
+    "erreur_max_metres": 4.556109043041182e-06,
+    "tolerance_metres": 0.002
+  },
+  "fichiers": {
+    "mektoub.gltf": {
+      "sha256": "eb4765ecc6c225175aa7cc7368e7650b7500e923cad94aae7e4d5be1d760715b",
+      "octets": 366804
+    },
+    "mektoub.bin": {
+      "sha256": "8fff37f63163cfbcbd68d2232b937cf351b04116dea722cd057fafa39c1ca156",
+      "octets": 2995296
+    },
+    "ju_mo_mektoub.png": {
+      "sha256": "963305c8dbfafe5d3c526e70045559757d6adba6ec8f8d034d6de8f286b4be9f",
+      "octets": 260781
+    }
+  },
+  "limites": [
+    "Scene isolee, aucun placement de population dans Silan",
+    "Trois clips sans IA, combat, son ou effets de pas",
+    "Textures natives ; aucune substitution HD pour ce premier controle"
+  ],
+  "licence_assets": "Ryzom / Nevrax / Winch Gate Properties, CC BY-SA 3.0"
+}

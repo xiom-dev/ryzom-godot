@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "fiche": "ccjja1.creature",
+  "scene": "res://modeles/silan/creatures/javing/javing.gltf",
+  "echelle_graphique": 0.800000011920929,
+  "avant_modele_godot": [
+    0,
+    0,
+    1
+  ],
+  "animations": {
+    "marche": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Yber_Avance.anim",
+      "sha256": "1eaa0db051aa6d5f46fe17c4a61354ac9a74225703f8c5ea1642bc1ccf1c2f7a",
+      "piste": "pos",
+      "duree": 0.6666666865348816,
+      "deplacement_cycle_nel": [
+        -1.9758021468918585e-09,
+        -2.168498028434267,
+        5.029789473809387e-09
+      ],
+      "vitesse_m_s": 2.602197595345355
+    },
+    "course": {
+      "archive": "fauna_animations.bnp",
+      "entree": "TR_MO_Yber_Avance.anim",
+      "sha256": "1eaa0db051aa6d5f46fe17c4a61354ac9a74225703f8c5ea1642bc1ccf1c2f7a",
+      "piste": "pos",
+      "duree": 0.6666666865348816,
+      "deplacement_cycle_nel": [
+        -1.9758021468918585e-09,
+        -2.168498028434267,
+        5.029789473809387e-09
+      ],
+      "vitesse_m_s": 2.602197595345355
+    }
+  },
+  "limite": "Vitesses des clips, sans comportement ni placement serveur"
+}

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/yubo_silan.gd" id="1"]
+[ext_resource type="PackedScene" path="res://modeles/silan/creatures/ocyx_dominant/ocyx_dominant.gltf" id="2"]
+
+[node name="OcyxDominant" type="CharacterBody3D"]
+script = ExtResource("1")
+nom_affiche = "Ocyx dominant"
+modele = ExtResource("2")
+deplacements = "res://donnees/silan/deplacements_ocyx_dominant.json"
+utiliser_complements_yubo = false
+rayon_collision = 1.1
+graine = 3002
+rayon_promenade = 3.0
